@@ -425,3 +425,15 @@ window.onhashchange = (e) => {
   else if (!e || new URL(e.oldURL).hash.split('/')[0] !== location.hash.split('/')[0]) scrollTo(0, 0)
 }
 window.onhashchange()
+const compactMarket = matchMedia('(max-width:480px)')
+function labelMarkets() {
+  for (const option of market.options) {
+    const [flag, code] = markets[option.value]
+    option.textContent = compactMarket.matches && option.selected
+      ? flag + ' ' + code
+      : flag + ' ' + option.value + ' · ' + code
+  }
+}
+compactMarket.addEventListener('change', labelMarkets)
+market.addEventListener('change', labelMarkets)
+labelMarkets()
