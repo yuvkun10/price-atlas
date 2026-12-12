@@ -1,0 +1,1685 @@
+{
+  "id": "iphone-16",
+  "name": "iPhone 16",
+  "category": "iPhone",
+  "path": "buy-iphone/iphone-16",
+  "url": "https://www.apple.com/shop/buy-iphone/iphone-16",
+  "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch_GEO_US?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1724710494447",
+  "dimensions": [
+    {
+      "key": "color",
+      "name": "Color",
+      "values": [
+        {
+          "key": "pink",
+          "label": "Pink"
+        },
+        {
+          "key": "white",
+          "label": "White"
+        },
+        {
+          "key": "black",
+          "label": "Black"
+        },
+        {
+          "key": "ultramarine",
+          "label": "Ultramarine"
+        },
+        {
+          "key": "teal",
+          "label": "Teal"
+        }
+      ]
+    }
+  ],
+  "fixed": {
+    "Size": "iPhone 16"
+  },
+  "variants": [
+    {
+      "id": "6.1-inch-display-128gb-pink",
+      "part": "MYAR3",
+      "specs": {
+        "screensize": "6_1inch",
+        "color": "pink"
+      },
+      "labels": {
+        "screensize": "iPhone 16",
+        "color": "Pink"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-pink-select-202409?wid=1200&hei=1200&fmt=png-alpha",
+      "label": "iPhone 16 · Pink",
+      "prices": [
+        {
+          "code": "us",
+          "local": 799,
+          "display": "$799",
+          "part": "MYAR3",
+          "at": "2026-12-11T22:59:28.982Z",
+          "url": "https://www.apple.com/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ae",
+          "local": 3399,
+          "display": "AED 3,399",
+          "part": "MYDT3",
+          "at": "2026-12-11T22:59:36.997Z",
+          "url": "https://www.apple.com/ae/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "at",
+          "local": 999,
+          "display": "999 €",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:00:01.030Z",
+          "url": "https://www.apple.com/at/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "au",
+          "local": 1349,
+          "display": "A$1,349 ",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:00:33.111Z",
+          "url": "https://www.apple.com/au/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "be",
+          "local": 1019,
+          "display": "€ 1.019",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:00:49.106Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "br",
+          "local": 6999,
+          "display": "R$ 6.999",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:01:05.104Z",
+          "url": "https://www.apple.com/br/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ca",
+          "local": 1149,
+          "display": "$1149",
+          "part": "MYDT3",
+          "at": "2026-12-11T23:01:21.068Z",
+          "url": "https://www.apple.com/ca/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ch",
+          "local": 799,
+          "display": "CHF 799.–",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:01:37.267Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "cl",
+          "local": 999990,
+          "display": "$999.990",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:01:53.161Z",
+          "url": "https://www.apple.com/cl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "cz",
+          "local": 22990,
+          "display": "22 990 Kč",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:02:09.242Z",
+          "url": "https://www.apple.com/cz/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "de",
+          "local": 999,
+          "display": "999 €",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:02:25.226Z",
+          "url": "https://www.apple.com/de/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "dk",
+          "local": 7499,
+          "display": "7.499 kr.",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:02:41.170Z",
+          "url": "https://www.apple.com/dk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "es",
+          "local": 1009,
+          "display": "1.009 € ",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:02:57.167Z",
+          "url": "https://www.apple.com/es/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "fi",
+          "local": 1049,
+          "display": "1 049 €",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:03:13.223Z",
+          "url": "https://www.apple.com/fi/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "fr",
+          "local": 1019,
+          "display": "1 019 €",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:03:29.210Z",
+          "url": "https://www.apple.com/fr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "gb",
+          "local": 799,
+          "display": "£799",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:03:45.216Z",
+          "url": "https://www.apple.com/uk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "hk",
+          "local": 6999,
+          "display": "HK$6,999",
+          "part": "MYEX3",
+          "at": "2026-12-11T23:04:01.248Z",
+          "url": "https://www.apple.com/hk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "hu",
+          "local": 379990,
+          "display": "379 990 Ft",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:04:33.238Z",
+          "url": "https://www.apple.com/hu/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ie",
+          "local": 1029,
+          "display": "€1,029",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:04:49.256Z",
+          "url": "https://www.apple.com/ie/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "in",
+          "local": 89900,
+          "display": "₹89900.00",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:05:05.274Z",
+          "url": "https://www.apple.com/in/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "it",
+          "local": 1029,
+          "display": "€ 1.029 ",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:05:21.429Z",
+          "url": "https://www.apple.com/it/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "jp",
+          "local": 139800,
+          "display": "139,800円",
+          "part": "MYDT3",
+          "at": "2026-12-11T23:05:37.340Z",
+          "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "kr",
+          "local": 1290000,
+          "display": "₩1,290,000",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:05:53.320Z",
+          "url": "https://www.apple.com/kr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "lu",
+          "local": 985.32,
+          "display": "985,32 €",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:06:09.308Z",
+          "url": "https://www.apple.com/lu/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "mx",
+          "local": 18999,
+          "display": "$18,999",
+          "part": "MYDT3",
+          "at": "2026-12-11T23:06:25.394Z",
+          "url": "https://www.apple.com/mx/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "my",
+          "local": 3799,
+          "display": "RM 3,799",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:06:41.387Z",
+          "url": "https://www.apple.com/my/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "nl",
+          "local": 1019,
+          "display": "€ 1.019",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:06:57.526Z",
+          "url": "https://www.apple.com/nl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "no",
+          "local": 10990,
+          "display": "kr 10 990",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:07:13.394Z",
+          "url": "https://www.apple.com/no/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "nz",
+          "local": 1699,
+          "display": "NZ$1,699",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:07:29.439Z",
+          "url": "https://www.apple.com/nz/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ph",
+          "local": 62990,
+          "display": "₱62,990",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:07:45.545Z",
+          "url": "https://www.apple.com/ph/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "pl",
+          "local": 3999,
+          "display": "3999 zł",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:08:01.488Z",
+          "url": "https://www.apple.com/pl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "pt",
+          "local": 1039,
+          "display": "1039 €",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:08:17.496Z",
+          "url": "https://www.apple.com/pt/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "sa",
+          "local": 3799,
+          "display": "SAR 3,799",
+          "part": "MYDT3",
+          "at": "2026-12-11T23:08:33.501Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "se",
+          "local": 10995,
+          "display": "10 995 kr",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:08:49.569Z",
+          "url": "https://www.apple.com/se/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "sg",
+          "local": 1249,
+          "display": "S$1,249",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:09:05.491Z",
+          "url": "https://www.apple.com/sg/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "th",
+          "local": 30900,
+          "display": "฿30,900",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:09:21.502Z",
+          "url": "https://www.apple.com/th/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "tr",
+          "local": 85999,
+          "display": "85.999 TL",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:09:37.562Z",
+          "url": "https://www.apple.com/tr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "tw",
+          "local": 29900,
+          "display": "NT$29,900",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:09:53.566Z",
+          "url": "https://www.apple.com/tw/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "vn",
+          "local": 24999000,
+          "display": "24.999.000đ",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:10:09.654Z",
+          "url": "https://www.apple.com/vn/shop/buy-iphone/iphone-16"
+        }
+      ]
+    },
+    {
+      "id": "6.1-inch-display-128gb-white",
+      "part": "MYAQ3",
+      "specs": {
+        "screensize": "6_1inch",
+        "color": "white"
+      },
+      "labels": {
+        "screensize": "iPhone 16",
+        "color": "White"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-white-select-202409?wid=1200&hei=1200&fmt=png-alpha",
+      "label": "iPhone 16 · White",
+      "prices": [
+        {
+          "code": "us",
+          "local": 799,
+          "display": "$799",
+          "part": "MYAQ3",
+          "at": "2026-12-11T22:59:28.982Z",
+          "url": "https://www.apple.com/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ae",
+          "local": 3399,
+          "display": "AED 3,399",
+          "part": "MYDR3",
+          "at": "2026-12-11T22:59:36.997Z",
+          "url": "https://www.apple.com/ae/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "at",
+          "local": 999,
+          "display": "999 €",
+          "part": "MYE93",
+          "at": "2026-12-11T23:00:01.030Z",
+          "url": "https://www.apple.com/at/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "au",
+          "local": 1349,
+          "display": "A$1,349 ",
+          "part": "MYE93",
+          "at": "2026-12-11T23:00:33.111Z",
+          "url": "https://www.apple.com/au/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "be",
+          "local": 1019,
+          "display": "€ 1.019",
+          "part": "MYE93",
+          "at": "2026-12-11T23:00:49.106Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "br",
+          "local": 6999,
+          "display": "R$ 6.999",
+          "part": "MYE93",
+          "at": "2026-12-11T23:01:05.104Z",
+          "url": "https://www.apple.com/br/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ca",
+          "local": 1149,
+          "display": "$1149",
+          "part": "MYDR3",
+          "at": "2026-12-11T23:01:21.068Z",
+          "url": "https://www.apple.com/ca/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ch",
+          "local": 799,
+          "display": "CHF 799.–",
+          "part": "MYE93",
+          "at": "2026-12-11T23:01:37.267Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "cl",
+          "local": 999990,
+          "display": "$999.990",
+          "part": "MYE93",
+          "at": "2026-12-11T23:01:53.161Z",
+          "url": "https://www.apple.com/cl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "cz",
+          "local": 22990,
+          "display": "22 990 Kč",
+          "part": "MYE93",
+          "at": "2026-12-11T23:02:09.242Z",
+          "url": "https://www.apple.com/cz/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "de",
+          "local": 999,
+          "display": "999 €",
+          "part": "MYE93",
+          "at": "2026-12-11T23:02:25.226Z",
+          "url": "https://www.apple.com/de/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "dk",
+          "local": 7499,
+          "display": "7.499 kr.",
+          "part": "MYE93",
+          "at": "2026-12-11T23:02:41.170Z",
+          "url": "https://www.apple.com/dk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "es",
+          "local": 1009,
+          "display": "1.009 € ",
+          "part": "MYE93",
+          "at": "2026-12-11T23:02:57.167Z",
+          "url": "https://www.apple.com/es/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "fi",
+          "local": 1049,
+          "display": "1 049 €",
+          "part": "MYE93",
+          "at": "2026-12-11T23:03:13.223Z",
+          "url": "https://www.apple.com/fi/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "fr",
+          "local": 1019,
+          "display": "1 019 €",
+          "part": "MYE93",
+          "at": "2026-12-11T23:03:29.210Z",
+          "url": "https://www.apple.com/fr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "gb",
+          "local": 799,
+          "display": "£799",
+          "part": "MYE93",
+          "at": "2026-12-11T23:03:45.216Z",
+          "url": "https://www.apple.com/uk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "hk",
+          "local": 6999,
+          "display": "HK$6,999",
+          "part": "MYEW3",
+          "at": "2026-12-11T23:04:01.248Z",
+          "url": "https://www.apple.com/hk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "hu",
+          "local": 379990,
+          "display": "379 990 Ft",
+          "part": "MYE93",
+          "at": "2026-12-11T23:04:33.238Z",
+          "url": "https://www.apple.com/hu/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ie",
+          "local": 1029,
+          "display": "€1,029",
+          "part": "MYE93",
+          "at": "2026-12-11T23:04:49.256Z",
+          "url": "https://www.apple.com/ie/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "in",
+          "local": 89900,
+          "display": "₹89900.00",
+          "part": "MYE93",
+          "at": "2026-12-11T23:05:05.274Z",
+          "url": "https://www.apple.com/in/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "it",
+          "local": 1029,
+          "display": "€ 1.029 ",
+          "part": "MYE93",
+          "at": "2026-12-11T23:05:21.429Z",
+          "url": "https://www.apple.com/it/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "jp",
+          "local": 139800,
+          "display": "139,800円",
+          "part": "MYDR3",
+          "at": "2026-12-11T23:05:37.340Z",
+          "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "kr",
+          "local": 1290000,
+          "display": "₩1,290,000",
+          "part": "MYE93",
+          "at": "2026-12-11T23:05:53.320Z",
+          "url": "https://www.apple.com/kr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "lu",
+          "local": 985.32,
+          "display": "985,32 €",
+          "part": "MYE93",
+          "at": "2026-12-11T23:06:09.308Z",
+          "url": "https://www.apple.com/lu/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "mx",
+          "local": 18999,
+          "display": "$18,999",
+          "part": "MYDR3",
+          "at": "2026-12-11T23:06:25.394Z",
+          "url": "https://www.apple.com/mx/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "my",
+          "local": 3799,
+          "display": "RM 3,799",
+          "part": "MYE93",
+          "at": "2026-12-11T23:06:41.387Z",
+          "url": "https://www.apple.com/my/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "nl",
+          "local": 1019,
+          "display": "€ 1.019",
+          "part": "MYE93",
+          "at": "2026-12-11T23:06:57.526Z",
+          "url": "https://www.apple.com/nl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "no",
+          "local": 10990,
+          "display": "kr 10 990",
+          "part": "MYE93",
+          "at": "2026-12-11T23:07:13.394Z",
+          "url": "https://www.apple.com/no/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "nz",
+          "local": 1699,
+          "display": "NZ$1,699",
+          "part": "MYE93",
+          "at": "2026-12-11T23:07:29.439Z",
+          "url": "https://www.apple.com/nz/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ph",
+          "local": 62990,
+          "display": "₱62,990",
+          "part": "MYE93",
+          "at": "2026-12-11T23:07:45.545Z",
+          "url": "https://www.apple.com/ph/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "pl",
+          "local": 3999,
+          "display": "3999 zł",
+          "part": "MYE93",
+          "at": "2026-12-11T23:08:01.488Z",
+          "url": "https://www.apple.com/pl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "pt",
+          "local": 1039,
+          "display": "1039 €",
+          "part": "MYE93",
+          "at": "2026-12-11T23:08:17.496Z",
+          "url": "https://www.apple.com/pt/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "sa",
+          "local": 3799,
+          "display": "SAR 3,799",
+          "part": "MYDR3",
+          "at": "2026-12-11T23:08:33.501Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "se",
+          "local": 10995,
+          "display": "10 995 kr",
+          "part": "MYE93",
+          "at": "2026-12-11T23:08:49.569Z",
+          "url": "https://www.apple.com/se/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "sg",
+          "local": 1249,
+          "display": "S$1,249",
+          "part": "MYE93",
+          "at": "2026-12-11T23:09:05.491Z",
+          "url": "https://www.apple.com/sg/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "th",
+          "local": 30900,
+          "display": "฿30,900",
+          "part": "MYE93",
+          "at": "2026-12-11T23:09:21.502Z",
+          "url": "https://www.apple.com/th/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "tr",
+          "local": 85999,
+          "display": "85.999 TL",
+          "part": "MYE93",
+          "at": "2026-12-11T23:09:37.562Z",
+          "url": "https://www.apple.com/tr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "tw",
+          "local": 29900,
+          "display": "NT$29,900",
+          "part": "MYE93",
+          "at": "2026-12-11T23:09:53.566Z",
+          "url": "https://www.apple.com/tw/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "vn",
+          "local": 24999000,
+          "display": "24.999.000đ",
+          "part": "MYE93",
+          "at": "2026-12-11T23:10:09.654Z",
+          "url": "https://www.apple.com/vn/shop/buy-iphone/iphone-16"
+        }
+      ]
+    },
+    {
+      "id": "6.1-inch-display-128gb-black",
+      "part": "MYAP3",
+      "specs": {
+        "screensize": "6_1inch",
+        "color": "black"
+      },
+      "labels": {
+        "screensize": "iPhone 16",
+        "color": "Black"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-black-select-202409?wid=1200&hei=1200&fmt=png-alpha",
+      "label": "iPhone 16 · Black",
+      "prices": [
+        {
+          "code": "us",
+          "local": 799,
+          "display": "$799",
+          "part": "MYAP3",
+          "at": "2026-12-11T22:59:28.982Z",
+          "url": "https://www.apple.com/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ae",
+          "local": 3399,
+          "display": "AED 3,399",
+          "part": "MYDQ3",
+          "at": "2026-12-11T22:59:36.997Z",
+          "url": "https://www.apple.com/ae/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "at",
+          "local": 999,
+          "display": "999 €",
+          "part": "MYE73",
+          "at": "2026-12-11T23:00:01.030Z",
+          "url": "https://www.apple.com/at/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "au",
+          "local": 1349,
+          "display": "A$1,349 ",
+          "part": "MYE73",
+          "at": "2026-12-11T23:00:33.111Z",
+          "url": "https://www.apple.com/au/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "be",
+          "local": 1019,
+          "display": "€ 1.019",
+          "part": "MYE73",
+          "at": "2026-12-11T23:00:49.106Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "br",
+          "local": 6999,
+          "display": "R$ 6.999",
+          "part": "MYE73",
+          "at": "2026-12-11T23:01:05.104Z",
+          "url": "https://www.apple.com/br/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ca",
+          "local": 1149,
+          "display": "$1149",
+          "part": "MYDQ3",
+          "at": "2026-12-11T23:01:21.068Z",
+          "url": "https://www.apple.com/ca/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ch",
+          "local": 799,
+          "display": "CHF 799.–",
+          "part": "MYE73",
+          "at": "2026-12-11T23:01:37.267Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "cl",
+          "local": 999990,
+          "display": "$999.990",
+          "part": "MYE73",
+          "at": "2026-12-11T23:01:53.161Z",
+          "url": "https://www.apple.com/cl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "cz",
+          "local": 22990,
+          "display": "22 990 Kč",
+          "part": "MYE73",
+          "at": "2026-12-11T23:02:09.242Z",
+          "url": "https://www.apple.com/cz/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "de",
+          "local": 999,
+          "display": "999 €",
+          "part": "MYE73",
+          "at": "2026-12-11T23:02:25.226Z",
+          "url": "https://www.apple.com/de/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "dk",
+          "local": 7499,
+          "display": "7.499 kr.",
+          "part": "MYE73",
+          "at": "2026-12-11T23:02:41.170Z",
+          "url": "https://www.apple.com/dk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "es",
+          "local": 1009,
+          "display": "1.009 € ",
+          "part": "MYE73",
+          "at": "2026-12-11T23:02:57.167Z",
+          "url": "https://www.apple.com/es/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "fi",
+          "local": 1049,
+          "display": "1 049 €",
+          "part": "MYE73",
+          "at": "2026-12-11T23:03:13.223Z",
+          "url": "https://www.apple.com/fi/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "fr",
+          "local": 1019,
+          "display": "1 019 €",
+          "part": "MYE73",
+          "at": "2026-12-11T23:03:29.210Z",
+          "url": "https://www.apple.com/fr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "gb",
+          "local": 799,
+          "display": "£799",
+          "part": "MYE73",
+          "at": "2026-12-11T23:03:45.216Z",
+          "url": "https://www.apple.com/uk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "hk",
+          "local": 6999,
+          "display": "HK$6,999",
+          "part": "MYEV3",
+          "at": "2026-12-11T23:04:01.248Z",
+          "url": "https://www.apple.com/hk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "hu",
+          "local": 379990,
+          "display": "379 990 Ft",
+          "part": "MYE73",
+          "at": "2026-12-11T23:04:33.238Z",
+          "url": "https://www.apple.com/hu/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ie",
+          "local": 1029,
+          "display": "€1,029",
+          "part": "MYE73",
+          "at": "2026-12-11T23:04:49.256Z",
+          "url": "https://www.apple.com/ie/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "in",
+          "local": 89900,
+          "display": "₹89900.00",
+          "part": "MYE73",
+          "at": "2026-12-11T23:05:05.274Z",
+          "url": "https://www.apple.com/in/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "it",
+          "local": 1029,
+          "display": "€ 1.029 ",
+          "part": "MYE73",
+          "at": "2026-12-11T23:05:21.429Z",
+          "url": "https://www.apple.com/it/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "jp",
+          "local": 139800,
+          "display": "139,800円",
+          "part": "MYDQ3",
+          "at": "2026-12-11T23:05:37.340Z",
+          "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "kr",
+          "local": 1290000,
+          "display": "₩1,290,000",
+          "part": "MYE73",
+          "at": "2026-12-11T23:05:53.320Z",
+          "url": "https://www.apple.com/kr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "lu",
+          "local": 985.32,
+          "display": "985,32 €",
+          "part": "MYE73",
+          "at": "2026-12-11T23:06:09.308Z",
+          "url": "https://www.apple.com/lu/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "mx",
+          "local": 18999,
+          "display": "$18,999",
+          "part": "MYDQ3",
+          "at": "2026-12-11T23:06:25.394Z",
+          "url": "https://www.apple.com/mx/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "my",
+          "local": 3799,
+          "display": "RM 3,799",
+          "part": "MYE73",
+          "at": "2026-12-11T23:06:41.387Z",
+          "url": "https://www.apple.com/my/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "nl",
+          "local": 1019,
+          "display": "€ 1.019",
+          "part": "MYE73",
+          "at": "2026-12-11T23:06:57.526Z",
+          "url": "https://www.apple.com/nl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "no",
+          "local": 10990,
+          "display": "kr 10 990",
+          "part": "MYE73",
+          "at": "2026-12-11T23:07:13.394Z",
+          "url": "https://www.apple.com/no/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "nz",
+          "local": 1699,
+          "display": "NZ$1,699",
+          "part": "MYE73",
+          "at": "2026-12-11T23:07:29.439Z",
+          "url": "https://www.apple.com/nz/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ph",
+          "local": 62990,
+          "display": "₱62,990",
+          "part": "MYE73",
+          "at": "2026-12-11T23:07:45.545Z",
+          "url": "https://www.apple.com/ph/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "pl",
+          "local": 3999,
+          "display": "3999 zł",
+          "part": "MYE73",
+          "at": "2026-12-11T23:08:01.488Z",
+          "url": "https://www.apple.com/pl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "pt",
+          "local": 1039,
+          "display": "1039 €",
+          "part": "MYE73",
+          "at": "2026-12-11T23:08:17.496Z",
+          "url": "https://www.apple.com/pt/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "sa",
+          "local": 3799,
+          "display": "SAR 3,799",
+          "part": "MYDQ3",
+          "at": "2026-12-11T23:08:33.501Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "se",
+          "local": 10995,
+          "display": "10 995 kr",
+          "part": "MYE73",
+          "at": "2026-12-11T23:08:49.569Z",
+          "url": "https://www.apple.com/se/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "sg",
+          "local": 1249,
+          "display": "S$1,249",
+          "part": "MYE73",
+          "at": "2026-12-11T23:09:05.491Z",
+          "url": "https://www.apple.com/sg/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "th",
+          "local": 30900,
+          "display": "฿30,900",
+          "part": "MYE73",
+          "at": "2026-12-11T23:09:21.502Z",
+          "url": "https://www.apple.com/th/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "tr",
+          "local": 85999,
+          "display": "85.999 TL",
+          "part": "MYE73",
+          "at": "2026-12-11T23:09:37.562Z",
+          "url": "https://www.apple.com/tr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "tw",
+          "local": 29900,
+          "display": "NT$29,900",
+          "part": "MYE73",
+          "at": "2026-12-11T23:09:53.566Z",
+          "url": "https://www.apple.com/tw/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "vn",
+          "local": 24999000,
+          "display": "24.999.000đ",
+          "part": "MYE73",
+          "at": "2026-12-11T23:10:09.654Z",
+          "url": "https://www.apple.com/vn/shop/buy-iphone/iphone-16"
+        }
+      ]
+    },
+    {
+      "id": "6.1-inch-display-128gb-ultramarine",
+      "part": "MYAT3",
+      "specs": {
+        "screensize": "6_1inch",
+        "color": "ultramarine"
+      },
+      "labels": {
+        "screensize": "iPhone 16",
+        "color": "Ultramarine"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-ultramarine-select-202409?wid=1200&hei=1200&fmt=png-alpha",
+      "label": "iPhone 16 · Ultramarine",
+      "prices": [
+        {
+          "code": "us",
+          "local": 799,
+          "display": "$799",
+          "part": "MYAT3",
+          "at": "2026-12-11T22:59:28.982Z",
+          "url": "https://www.apple.com/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ae",
+          "local": 3399,
+          "display": "AED 3,399",
+          "part": "MYDU3",
+          "at": "2026-12-11T22:59:36.997Z",
+          "url": "https://www.apple.com/ae/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "at",
+          "local": 999,
+          "display": "999 €",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:00:01.030Z",
+          "url": "https://www.apple.com/at/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "au",
+          "local": 1349,
+          "display": "A$1,349 ",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:00:33.111Z",
+          "url": "https://www.apple.com/au/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "be",
+          "local": 1019,
+          "display": "€ 1.019",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:00:49.106Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "br",
+          "local": 6999,
+          "display": "R$ 6.999",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:01:05.104Z",
+          "url": "https://www.apple.com/br/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ca",
+          "local": 1149,
+          "display": "$1149",
+          "part": "MYDU3",
+          "at": "2026-12-11T23:01:21.068Z",
+          "url": "https://www.apple.com/ca/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ch",
+          "local": 799,
+          "display": "CHF 799.–",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:01:37.267Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "cl",
+          "local": 999990,
+          "display": "$999.990",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:01:53.161Z",
+          "url": "https://www.apple.com/cl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "cz",
+          "local": 22990,
+          "display": "22 990 Kč",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:02:09.242Z",
+          "url": "https://www.apple.com/cz/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "de",
+          "local": 999,
+          "display": "999 €",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:02:25.226Z",
+          "url": "https://www.apple.com/de/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "dk",
+          "local": 7499,
+          "display": "7.499 kr.",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:02:41.170Z",
+          "url": "https://www.apple.com/dk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "es",
+          "local": 1009,
+          "display": "1.009 € ",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:02:57.167Z",
+          "url": "https://www.apple.com/es/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "fi",
+          "local": 1049,
+          "display": "1 049 €",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:03:13.223Z",
+          "url": "https://www.apple.com/fi/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "fr",
+          "local": 1019,
+          "display": "1 019 €",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:03:29.210Z",
+          "url": "https://www.apple.com/fr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "gb",
+          "local": 799,
+          "display": "£799",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:03:45.216Z",
+          "url": "https://www.apple.com/uk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "hk",
+          "local": 6999,
+          "display": "HK$6,999",
+          "part": "MYEY3",
+          "at": "2026-12-11T23:04:01.248Z",
+          "url": "https://www.apple.com/hk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "hu",
+          "local": 379990,
+          "display": "379 990 Ft",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:04:33.238Z",
+          "url": "https://www.apple.com/hu/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ie",
+          "local": 1029,
+          "display": "€1,029",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:04:49.256Z",
+          "url": "https://www.apple.com/ie/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "in",
+          "local": 89900,
+          "display": "₹89900.00",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:05:05.274Z",
+          "url": "https://www.apple.com/in/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "it",
+          "local": 1029,
+          "display": "€ 1.029 ",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:05:21.429Z",
+          "url": "https://www.apple.com/it/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "jp",
+          "local": 139800,
+          "display": "139,800円",
+          "part": "MYDU3",
+          "at": "2026-12-11T23:05:37.340Z",
+          "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "kr",
+          "local": 1290000,
+          "display": "₩1,290,000",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:05:53.320Z",
+          "url": "https://www.apple.com/kr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "lu",
+          "local": 985.32,
+          "display": "985,32 €",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:06:09.308Z",
+          "url": "https://www.apple.com/lu/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "mx",
+          "local": 18999,
+          "display": "$18,999",
+          "part": "MYDU3",
+          "at": "2026-12-11T23:06:25.394Z",
+          "url": "https://www.apple.com/mx/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "my",
+          "local": 3799,
+          "display": "RM 3,799",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:06:41.387Z",
+          "url": "https://www.apple.com/my/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "nl",
+          "local": 1019,
+          "display": "€ 1.019",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:06:57.526Z",
+          "url": "https://www.apple.com/nl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "no",
+          "local": 10990,
+          "display": "kr 10 990",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:07:13.394Z",
+          "url": "https://www.apple.com/no/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "nz",
+          "local": 1699,
+          "display": "NZ$1,699",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:07:29.439Z",
+          "url": "https://www.apple.com/nz/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ph",
+          "local": 62990,
+          "display": "₱62,990",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:07:45.545Z",
+          "url": "https://www.apple.com/ph/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "pl",
+          "local": 3999,
+          "display": "3999 zł",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:08:01.488Z",
+          "url": "https://www.apple.com/pl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "pt",
+          "local": 1039,
+          "display": "1039 €",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:08:17.496Z",
+          "url": "https://www.apple.com/pt/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "sa",
+          "local": 3799,
+          "display": "SAR 3,799",
+          "part": "MYDU3",
+          "at": "2026-12-11T23:08:33.501Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "se",
+          "local": 10995,
+          "display": "10 995 kr",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:08:49.569Z",
+          "url": "https://www.apple.com/se/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "sg",
+          "local": 1249,
+          "display": "S$1,249",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:09:05.491Z",
+          "url": "https://www.apple.com/sg/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "th",
+          "local": 30900,
+          "display": "฿30,900",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:09:21.502Z",
+          "url": "https://www.apple.com/th/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "tr",
+          "local": 85999,
+          "display": "85.999 TL",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:09:37.562Z",
+          "url": "https://www.apple.com/tr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "tw",
+          "local": 29900,
+          "display": "NT$29,900",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:09:53.566Z",
+          "url": "https://www.apple.com/tw/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "vn",
+          "local": 24999000,
+          "display": "24.999.000đ",
+          "part": "MYEC3",
+          "at": "2026-12-11T23:10:09.654Z",
+          "url": "https://www.apple.com/vn/shop/buy-iphone/iphone-16"
+        }
+      ]
+    },
+    {
+      "id": "6.1-inch-display-128gb-teal",
+      "part": "MYAW3",
+      "specs": {
+        "screensize": "6_1inch",
+        "color": "teal"
+      },
+      "labels": {
+        "screensize": "iPhone 16",
+        "color": "Teal"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-teal-select-202409?wid=1200&hei=1200&fmt=png-alpha",
+      "label": "iPhone 16 · Teal",
+      "prices": [
+        {
+          "code": "us",
+          "local": 799,
+          "display": "$799",
+          "part": "MYAW3",
+          "at": "2026-12-11T22:59:28.982Z",
+          "url": "https://www.apple.com/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ae",
+          "local": 3399,
+          "display": "AED 3,399",
+          "part": "MYDV3",
+          "at": "2026-12-11T22:59:36.997Z",
+          "url": "https://www.apple.com/ae/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "at",
+          "local": 999,
+          "display": "999 €",
+          "part": "MYED3",
+          "at": "2026-12-11T23:00:01.030Z",
+          "url": "https://www.apple.com/at/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "au",
+          "local": 1349,
+          "display": "A$1,349 ",
+          "part": "MYED3",
+          "at": "2026-12-11T23:00:33.111Z",
+          "url": "https://www.apple.com/au/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "be",
+          "local": 1019,
+          "display": "€ 1.019",
+          "part": "MYED3",
+          "at": "2026-12-11T23:00:49.106Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "br",
+          "local": 6999,
+          "display": "R$ 6.999",
+          "part": "MYED3",
+          "at": "2026-12-11T23:01:05.104Z",
+          "url": "https://www.apple.com/br/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ca",
+          "local": 1149,
+          "display": "$1149",
+          "part": "MYDV3",
+          "at": "2026-12-11T23:01:21.068Z",
+          "url": "https://www.apple.com/ca/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ch",
+          "local": 799,
+          "display": "CHF 799.–",
+          "part": "MYED3",
+          "at": "2026-12-11T23:01:37.267Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "cl",
+          "local": 999990,
+          "display": "$999.990",
+          "part": "MYED3",
+          "at": "2026-12-11T23:01:53.161Z",
+          "url": "https://www.apple.com/cl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "cz",
+          "local": 22990,
+          "display": "22 990 Kč",
+          "part": "MYED3",
+          "at": "2026-12-11T23:02:09.242Z",
+          "url": "https://www.apple.com/cz/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "de",
+          "local": 999,
+          "display": "999 €",
+          "part": "MYED3",
+          "at": "2026-12-11T23:02:25.226Z",
+          "url": "https://www.apple.com/de/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "dk",
+          "local": 7499,
+          "display": "7.499 kr.",
+          "part": "MYED3",
+          "at": "2026-12-11T23:02:41.170Z",
+          "url": "https://www.apple.com/dk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "es",
+          "local": 1009,
+          "display": "1.009 € ",
+          "part": "MYED3",
+          "at": "2026-12-11T23:02:57.167Z",
+          "url": "https://www.apple.com/es/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "fi",
+          "local": 1049,
+          "display": "1 049 €",
+          "part": "MYED3",
+          "at": "2026-12-11T23:03:13.223Z",
+          "url": "https://www.apple.com/fi/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "fr",
+          "local": 1019,
+          "display": "1 019 €",
+          "part": "MYED3",
+          "at": "2026-12-11T23:03:29.210Z",
+          "url": "https://www.apple.com/fr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "gb",
+          "local": 799,
+          "display": "£799",
+          "part": "MYED3",
+          "at": "2026-12-11T23:03:45.216Z",
+          "url": "https://www.apple.com/uk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "hk",
+          "local": 6999,
+          "display": "HK$6,999",
+          "part": "MYF03",
+          "at": "2026-12-11T23:04:01.248Z",
+          "url": "https://www.apple.com/hk/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "hu",
+          "local": 379990,
+          "display": "379 990 Ft",
+          "part": "MYED3",
+          "at": "2026-12-11T23:04:33.238Z",
+          "url": "https://www.apple.com/hu/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ie",
+          "local": 1029,
+          "display": "€1,029",
+          "part": "MYED3",
+          "at": "2026-12-11T23:04:49.256Z",
+          "url": "https://www.apple.com/ie/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "in",
+          "local": 89900,
+          "display": "₹89900.00",
+          "part": "MYED3",
+          "at": "2026-12-11T23:05:05.274Z",
+          "url": "https://www.apple.com/in/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "it",
+          "local": 1029,
+          "display": "€ 1.029 ",
+          "part": "MYED3",
+          "at": "2026-12-11T23:05:21.429Z",
+          "url": "https://www.apple.com/it/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "jp",
+          "local": 139800,
+          "display": "139,800円",
+          "part": "MYDV3",
+          "at": "2026-12-11T23:05:37.340Z",
+          "url": "https://www.apple.com/jp/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "kr",
+          "local": 1290000,
+          "display": "₩1,290,000",
+          "part": "MYED3",
+          "at": "2026-12-11T23:05:53.320Z",
+          "url": "https://www.apple.com/kr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "lu",
+          "local": 985.32,
+          "display": "985,32 €",
+          "part": "MYED3",
+          "at": "2026-12-11T23:06:09.308Z",
+          "url": "https://www.apple.com/lu/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "mx",
+          "local": 18999,
+          "display": "$18,999",
+          "part": "MYDV3",
+          "at": "2026-12-11T23:06:25.394Z",
+          "url": "https://www.apple.com/mx/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "my",
+          "local": 3799,
+          "display": "RM 3,799",
+          "part": "MYED3",
+          "at": "2026-12-11T23:06:41.387Z",
+          "url": "https://www.apple.com/my/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "nl",
+          "local": 1019,
+          "display": "€ 1.019",
+          "part": "MYED3",
+          "at": "2026-12-11T23:06:57.526Z",
+          "url": "https://www.apple.com/nl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "no",
+          "local": 10990,
+          "display": "kr 10 990",
+          "part": "MYED3",
+          "at": "2026-12-11T23:07:13.394Z",
+          "url": "https://www.apple.com/no/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "nz",
+          "local": 1699,
+          "display": "NZ$1,699",
+          "part": "MYED3",
+          "at": "2026-12-11T23:07:29.439Z",
+          "url": "https://www.apple.com/nz/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "ph",
+          "local": 62990,
+          "display": "₱62,990",
+          "part": "MYED3",
+          "at": "2026-12-11T23:07:45.545Z",
+          "url": "https://www.apple.com/ph/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "pl",
+          "local": 3999,
+          "display": "3999 zł",
+          "part": "MYED3",
+          "at": "2026-12-11T23:08:01.488Z",
+          "url": "https://www.apple.com/pl/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "pt",
+          "local": 1039,
+          "display": "1039 €",
+          "part": "MYED3",
+          "at": "2026-12-11T23:08:17.496Z",
+          "url": "https://www.apple.com/pt/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "sa",
+          "local": 3799,
+          "display": "SAR 3,799",
+          "part": "MYDV3",
+          "at": "2026-12-11T23:08:33.501Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "se",
+          "local": 10995,
+          "display": "10 995 kr",
+          "part": "MYED3",
+          "at": "2026-12-11T23:08:49.569Z",
+          "url": "https://www.apple.com/se/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "sg",
+          "local": 1249,
+          "display": "S$1,249",
+          "part": "MYED3",
+          "at": "2026-12-11T23:09:05.491Z",
+          "url": "https://www.apple.com/sg/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "th",
+          "local": 30900,
+          "display": "฿30,900",
+          "part": "MYED3",
+          "at": "2026-12-11T23:09:21.502Z",
+          "url": "https://www.apple.com/th/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "tr",
+          "local": 85999,
+          "display": "85.999 TL",
+          "part": "MYED3",
+          "at": "2026-12-11T23:09:37.562Z",
+          "url": "https://www.apple.com/tr/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "tw",
+          "local": 29900,
+          "display": "NT$29,900",
+          "part": "MYED3",
+          "at": "2026-12-11T23:09:53.566Z",
+          "url": "https://www.apple.com/tw/shop/buy-iphone/iphone-16"
+        },
+        {
+          "code": "vn",
+          "local": 24999000,
+          "display": "24.999.000đ",
+          "part": "MYED3",
+          "at": "2026-12-11T23:10:09.654Z",
+          "url": "https://www.apple.com/vn/shop/buy-iphone/iphone-16"
+        }
+      ]
+    }
+  ],
+  "discoveredAt": "2026-12-11T22:59:28.982Z",
+  "defaultVariant": "6.1-inch-display-128gb-pink",
+  "pricedAt": "2026-12-11T23:10:25.597Z",
+  "failedStores": []
+}

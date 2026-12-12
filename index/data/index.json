@@ -1,0 +1,7494 @@
+{
+  "ready": true,
+  "products": [
+    {
+      "id": "macbook-air",
+      "name": "MacBook Air",
+      "category": "Mac",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/macbook-air-specs-select-202601-13inch-silver?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1767641114848",
+      "variant": {
+        "id": "13-inch-silver-m5-chip-10-core-cpu-8-core-gpu-16gb-memory-512gb-storage",
+        "label": "13-inch · M5 · 10-core · 8-core · Silver · 16GB · 512GB"
+      },
+      "configurations": 30,
+      "prices": [
+        {
+          "code": "us",
+          "local": 1299,
+          "display": "$1299",
+          "part": "MDH74",
+          "at": "2026-12-11T20:42:43.621Z"
+        },
+        {
+          "code": "ae",
+          "local": 5499,
+          "display": "AED 5,499",
+          "part": "MDH74",
+          "at": "2026-12-11T20:42:59.585Z"
+        },
+        {
+          "code": "at",
+          "local": 1399,
+          "display": "1.399 €",
+          "part": "MDH74",
+          "at": "2026-12-11T20:43:15.571Z"
+        },
+        {
+          "code": "au",
+          "local": 2099,
+          "display": "A$2,099 ",
+          "part": "MDH74",
+          "at": "2026-12-11T20:43:31.624Z"
+        },
+        {
+          "code": "be",
+          "local": 1429,
+          "display": "€ 1.429",
+          "part": "MDH74",
+          "at": "2026-12-11T20:43:47.726Z"
+        },
+        {
+          "code": "br",
+          "local": 15999,
+          "display": "R$ 15.999",
+          "part": "MDH74",
+          "at": "2026-12-11T20:44:03.557Z"
+        },
+        {
+          "code": "ca",
+          "local": 1799,
+          "display": "$1799",
+          "part": "MDH74",
+          "at": "2026-12-11T20:44:19.615Z"
+        },
+        {
+          "code": "ch",
+          "local": 1249,
+          "display": "CHF 1249.–",
+          "part": "MDH74",
+          "at": "2026-12-11T20:44:35.653Z"
+        },
+        {
+          "code": "cl",
+          "local": 1599990,
+          "display": "$1.599.990",
+          "part": "MDH74",
+          "at": "2026-12-11T20:44:51.596Z"
+        },
+        {
+          "code": "cz",
+          "local": 36990,
+          "display": "36 990 Kč",
+          "part": "MDH74",
+          "at": "2026-12-11T20:45:07.730Z"
+        },
+        {
+          "code": "de",
+          "local": 1399,
+          "display": "1.399 €",
+          "part": "MDH74",
+          "at": "2026-12-11T20:45:23.691Z"
+        },
+        {
+          "code": "dk",
+          "local": 11999,
+          "display": "11.999 kr.",
+          "part": "MDH74",
+          "at": "2026-12-11T20:45:39.716Z"
+        },
+        {
+          "code": "es",
+          "local": 1429,
+          "display": "1.429 € ",
+          "part": "MDH74",
+          "at": "2026-12-11T20:45:55.603Z"
+        },
+        {
+          "code": "fi",
+          "local": 1469,
+          "display": "1 469 €",
+          "part": "MDH74",
+          "at": "2026-12-11T20:46:11.823Z"
+        },
+        {
+          "code": "fr",
+          "local": 1399,
+          "display": "1 399 €",
+          "part": "MDH74",
+          "at": "2026-12-11T20:46:27.699Z"
+        },
+        {
+          "code": "gb",
+          "local": 1299,
+          "display": "£1,299",
+          "part": "MDH74",
+          "at": "2026-12-11T20:46:43.775Z"
+        },
+        {
+          "code": "hk",
+          "local": 10499,
+          "display": "HK$10,499",
+          "part": "MDH74",
+          "at": "2026-12-11T20:46:59.787Z"
+        },
+        {
+          "code": "hu",
+          "local": 599990,
+          "display": "599 990 Ft",
+          "part": "MDH74",
+          "at": "2026-12-11T20:47:15.696Z"
+        },
+        {
+          "code": "ie",
+          "local": 1449,
+          "display": "€1,449",
+          "part": "MDH74",
+          "at": "2026-12-11T20:47:31.725Z"
+        },
+        {
+          "code": "in",
+          "local": 149900,
+          "display": "₹149900.00",
+          "part": "MDH74",
+          "at": "2026-12-11T20:47:47.800Z"
+        },
+        {
+          "code": "it",
+          "local": 1449,
+          "display": "€ 1.449 ",
+          "part": "MDH74",
+          "at": "2026-12-11T20:48:03.903Z"
+        },
+        {
+          "code": "jp",
+          "local": 224800,
+          "display": "224,800円",
+          "part": "MDH74",
+          "at": "2026-12-11T20:48:19.951Z"
+        },
+        {
+          "code": "kr",
+          "local": 2190000,
+          "display": "₩2,190,000",
+          "part": "MDH74",
+          "at": "2026-12-11T20:48:35.853Z"
+        },
+        {
+          "code": "lu",
+          "local": 1381.76,
+          "display": "1 381,76 €",
+          "part": "MDH74",
+          "at": "2026-12-11T20:48:51.763Z"
+        },
+        {
+          "code": "mx",
+          "local": 29999,
+          "display": "$29,999",
+          "part": "MDH74",
+          "at": "2026-12-11T20:49:07.750Z"
+        },
+        {
+          "code": "my",
+          "local": 5499,
+          "display": "RM 5,499",
+          "part": "MDH74",
+          "at": "2026-12-11T20:49:23.865Z"
+        },
+        {
+          "code": "nl",
+          "local": 1429,
+          "display": "€ 1.429",
+          "part": "MDH74",
+          "at": "2026-12-11T20:49:40.052Z"
+        },
+        {
+          "code": "no",
+          "local": 17490,
+          "display": "kr 17 490",
+          "part": "MDH74",
+          "at": "2026-12-11T20:49:55.823Z"
+        },
+        {
+          "code": "nz",
+          "local": 2599,
+          "display": "NZ$2,599",
+          "part": "MDH74",
+          "at": "2026-12-11T20:50:11.841Z"
+        },
+        {
+          "code": "ph",
+          "local": 89990,
+          "display": "₱89,990",
+          "part": "MDH74",
+          "at": "2026-12-11T20:50:27.891Z"
+        },
+        {
+          "code": "pl",
+          "local": 6799,
+          "display": "6799 zł",
+          "part": "MDH74",
+          "at": "2026-12-11T20:50:43.978Z"
+        },
+        {
+          "code": "pt",
+          "local": 1449,
+          "display": "1449 €",
+          "part": "MDH74",
+          "at": "2026-12-11T20:50:59.916Z"
+        },
+        {
+          "code": "sa",
+          "local": 5999,
+          "display": "SAR 5,999",
+          "part": "MDH74",
+          "at": "2026-12-11T20:51:15.892Z"
+        },
+        {
+          "code": "se",
+          "local": 17995,
+          "display": "17 995 kr",
+          "part": "MDH74",
+          "at": "2026-12-11T20:51:31.908Z"
+        },
+        {
+          "code": "sg",
+          "local": 1899,
+          "display": "S$1,899",
+          "part": "MDH74",
+          "at": "2026-12-11T20:51:48.017Z"
+        },
+        {
+          "code": "th",
+          "local": 44900,
+          "display": "฿44,900",
+          "part": "MDH74",
+          "at": "2026-12-11T20:52:03.957Z"
+        },
+        {
+          "code": "tr",
+          "local": 89999,
+          "display": "89.999 TL",
+          "part": "MDH74",
+          "at": "2026-12-11T20:52:20.136Z"
+        },
+        {
+          "code": "tw",
+          "local": 42900,
+          "display": "NT$42,900",
+          "part": "MDH74",
+          "at": "2026-12-11T20:52:36.049Z"
+        },
+        {
+          "code": "vn",
+          "local": 35999000,
+          "display": "35.999.000đ",
+          "part": "MDH74",
+          "at": "2026-12-11T20:52:52.161Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T20:53:08.204Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "macbook-neo",
+      "name": "MacBook Neo",
+      "category": "Mac",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/macbook-neo-color-select-202603-blush-256gb?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1770944488689",
+      "variant": {
+        "id": "blush-256gb",
+        "label": "Blush · 256GB"
+      },
+      "configurations": 8,
+      "prices": [
+        {
+          "code": "us",
+          "local": 699,
+          "display": "$699",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:54:21.329Z"
+        },
+        {
+          "code": "ae",
+          "local": 2999,
+          "display": "AED 2,999",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:54:28.049Z"
+        },
+        {
+          "code": "at",
+          "local": 799,
+          "display": "799 €",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:54:36.025Z"
+        },
+        {
+          "code": "au",
+          "local": 1049,
+          "display": "A$1,049 ",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:54:43.900Z"
+        },
+        {
+          "code": "be",
+          "local": 799,
+          "display": "€ 799",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:54:52.012Z"
+        },
+        {
+          "code": "br",
+          "local": 8499,
+          "display": "R$ 8.499",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:54:59.951Z"
+        },
+        {
+          "code": "ca",
+          "local": 949,
+          "display": "$949",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:55:08.118Z"
+        },
+        {
+          "code": "ch",
+          "local": 679,
+          "display": "CHF 679.–",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:55:16.050Z"
+        },
+        {
+          "code": "cl",
+          "local": 879990,
+          "display": "$879.990",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:55:23.976Z"
+        },
+        {
+          "code": "cz",
+          "local": 19990,
+          "display": "19 990 Kč",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:55:32.056Z"
+        },
+        {
+          "code": "de",
+          "local": 799,
+          "display": "799 €",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:55:39.956Z"
+        },
+        {
+          "code": "dk",
+          "local": 6499,
+          "display": "6.499 kr.",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:55:48.128Z"
+        },
+        {
+          "code": "es",
+          "local": 799,
+          "display": "799 € ",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:55:55.985Z"
+        },
+        {
+          "code": "fi",
+          "local": 819,
+          "display": "819 €",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:56:04.090Z"
+        },
+        {
+          "code": "fr",
+          "local": 799,
+          "display": "799 €",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:56:11.961Z"
+        },
+        {
+          "code": "gb",
+          "local": 699,
+          "display": "£699",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:56:20.077Z"
+        },
+        {
+          "code": "hk",
+          "local": 5499,
+          "display": "HK$5,499",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:56:28.073Z"
+        },
+        {
+          "code": "hu",
+          "local": 319990,
+          "display": "319 990 Ft",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:56:36.057Z"
+        },
+        {
+          "code": "ie",
+          "local": 799,
+          "display": "€799",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:56:44.063Z"
+        },
+        {
+          "code": "in",
+          "local": 79900,
+          "display": "₹79900.00",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:56:52.015Z"
+        },
+        {
+          "code": "it",
+          "local": 799,
+          "display": "€ 799 ",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:57:00.192Z"
+        },
+        {
+          "code": "jp",
+          "local": 119800,
+          "display": "119,800円",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:57:08.191Z"
+        },
+        {
+          "code": "kr",
+          "local": 1190000,
+          "display": "₩1,190,000",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:57:16.123Z"
+        },
+        {
+          "code": "lu",
+          "local": 772.59,
+          "display": "772,59 €",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:57:24.061Z"
+        },
+        {
+          "code": "mx",
+          "local": 15999,
+          "display": "$15,999",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:57:32.093Z"
+        },
+        {
+          "code": "my",
+          "local": 2999,
+          "display": "RM 2,999",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:57:40.358Z"
+        },
+        {
+          "code": "nl",
+          "local": 799,
+          "display": "€ 799",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:57:48.275Z"
+        },
+        {
+          "code": "no",
+          "local": 8990,
+          "display": "kr 8 990",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:57:56.050Z"
+        },
+        {
+          "code": "nz",
+          "local": 1399,
+          "display": "NZ$1,399",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:58:04.076Z"
+        },
+        {
+          "code": "ph",
+          "local": 49990,
+          "display": "₱49,990",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:58:12.171Z"
+        },
+        {
+          "code": "pl",
+          "local": 3699,
+          "display": "3699 zł",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:58:20.176Z"
+        },
+        {
+          "code": "pt",
+          "local": 799,
+          "display": "799 €",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:58:28.087Z"
+        },
+        {
+          "code": "sa",
+          "local": 3299,
+          "display": "SAR 3,299",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:58:36.175Z"
+        },
+        {
+          "code": "se",
+          "local": 9495,
+          "display": "9 495 kr",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:58:44.079Z"
+        },
+        {
+          "code": "sg",
+          "local": 999,
+          "display": "S$999",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:58:52.088Z"
+        },
+        {
+          "code": "th",
+          "local": 24900,
+          "display": "฿24,900",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:59:00.300Z"
+        },
+        {
+          "code": "tr",
+          "local": 49999,
+          "display": "49.999 TL",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:59:08.268Z"
+        },
+        {
+          "code": "tw",
+          "local": 23900,
+          "display": "NT$23,900",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:59:16.169Z"
+        },
+        {
+          "code": "vn",
+          "local": 19499000,
+          "display": "19.499.000đ",
+          "part": "MHFH4",
+          "at": "2026-12-11T20:59:24.211Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T20:59:32.440Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "macbook-pro",
+      "name": "MacBook Pro",
+      "category": "Mac",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-spaceblack?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791280428475",
+      "variant": {
+        "id": "14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-16gb-memory-1tb-storage",
+        "label": "14-inch · M6 · 12-core · 12-core · Space Black · Standard display · 16GB · 1TB"
+      },
+      "configurations": 15,
+      "prices": [
+        {
+          "code": "us",
+          "local": 1999,
+          "display": "$1999",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:01:41.486Z"
+        },
+        {
+          "code": "ae",
+          "local": 8499,
+          "display": "AED 8,499",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:01:48.556Z"
+        },
+        {
+          "code": "at",
+          "local": 2299,
+          "display": "2.299 €",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:01:56.252Z"
+        },
+        {
+          "code": "au",
+          "local": 3199,
+          "display": "A$3,199 ",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:04.209Z"
+        },
+        {
+          "code": "be",
+          "local": 2329,
+          "display": "€ 2.329",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:12.467Z"
+        },
+        {
+          "code": "br",
+          "local": 24999,
+          "display": "R$ 24.999",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:20.301Z"
+        },
+        {
+          "code": "ca",
+          "local": 2799,
+          "display": "$2799",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:28.447Z"
+        },
+        {
+          "code": "ch",
+          "local": 1899,
+          "display": "CHF 1899.–",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:36.409Z"
+        },
+        {
+          "code": "cl",
+          "local": 2499990,
+          "display": "$2.499.990",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:44.244Z"
+        },
+        {
+          "code": "cz",
+          "local": 57990,
+          "display": "57 990 Kč",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:52.331Z"
+        },
+        {
+          "code": "de",
+          "local": 2299,
+          "display": "2.299 €",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:00.325Z"
+        },
+        {
+          "code": "dk",
+          "local": 17999,
+          "display": "17.999 kr.",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:08.334Z"
+        },
+        {
+          "code": "es",
+          "local": 2329,
+          "display": "2.329 € ",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:16.271Z"
+        },
+        {
+          "code": "fi",
+          "local": 2399,
+          "display": "2 399 €",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:24.482Z"
+        },
+        {
+          "code": "fr",
+          "local": 2299,
+          "display": "2 299 €",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:32.371Z"
+        },
+        {
+          "code": "gb",
+          "local": 1999,
+          "display": "£1,999",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:40.455Z"
+        },
+        {
+          "code": "hk",
+          "local": 15999,
+          "display": "HK$15,999",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:48.388Z"
+        },
+        {
+          "code": "hu",
+          "local": 899990,
+          "display": "899 990 Ft",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:56.335Z"
+        },
+        {
+          "code": "ie",
+          "local": 2349,
+          "display": "€2,349",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:04.399Z"
+        },
+        {
+          "code": "in",
+          "local": 239900,
+          "display": "₹239900.00",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:12.610Z"
+        },
+        {
+          "code": "it",
+          "local": 2349,
+          "display": "€ 2.349 ",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:20.745Z"
+        },
+        {
+          "code": "jp",
+          "local": 339800,
+          "display": "339,800円",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:28.777Z"
+        },
+        {
+          "code": "kr",
+          "local": 3290000,
+          "display": "₩3,290,000",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:36.388Z"
+        },
+        {
+          "code": "lu",
+          "local": 2252,
+          "display": "2 252 €",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:44.419Z"
+        },
+        {
+          "code": "mx",
+          "local": 44999,
+          "display": "$44,999",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:52.432Z"
+        },
+        {
+          "code": "my",
+          "local": 8299,
+          "display": "RM 8,299",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:00.443Z"
+        },
+        {
+          "code": "nl",
+          "local": 2329,
+          "display": "€ 2.329",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:08.944Z"
+        },
+        {
+          "code": "no",
+          "local": 27490,
+          "display": "kr 27 490",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:16.697Z"
+        },
+        {
+          "code": "nz",
+          "local": 3999,
+          "display": "NZ$3,999",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:24.389Z"
+        },
+        {
+          "code": "ph",
+          "local": 144990,
+          "display": "₱144,990",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:32.464Z"
+        },
+        {
+          "code": "pl",
+          "local": 10499,
+          "display": "10 499 zł",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:40.534Z"
+        },
+        {
+          "code": "pt",
+          "local": 2349,
+          "display": "2349 €",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:48.380Z"
+        },
+        {
+          "code": "sa",
+          "local": 9499,
+          "display": "SAR 9,499",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:56.664Z"
+        },
+        {
+          "code": "se",
+          "local": 26995,
+          "display": "26 995 kr",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:06:04.480Z"
+        },
+        {
+          "code": "sg",
+          "local": 2699,
+          "display": "S$2,699",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:06:12.451Z"
+        },
+        {
+          "code": "th",
+          "local": 69900,
+          "display": "฿69,900",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:06:20.506Z"
+        },
+        {
+          "code": "tr",
+          "local": 137999,
+          "display": "137.999 TL",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:06:28.731Z"
+        },
+        {
+          "code": "tw",
+          "local": 64900,
+          "display": "NT$64,900",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:06:36.600Z"
+        },
+        {
+          "code": "vn",
+          "local": 54999000,
+          "display": "54.999.000đ",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:06:44.613Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T21:06:52.737Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "imac",
+      "name": "iMac",
+      "category": "Mac",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/imac-specs-select-202610-green-10-10?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791427465818",
+      "variant": {
+        "id": "24-inch-green-m6-chip-10-core-cpu-10-core-gpu-16gb-memory-256gb-storage-stand",
+        "label": "24-inch · M6 · 10-core · 10-core · Green · Stand · 16GB · 256GB"
+      },
+      "configurations": 26,
+      "prices": [
+        {
+          "code": "us",
+          "local": 1499,
+          "display": "$1499",
+          "part": "MH084",
+          "at": "2026-12-11T21:10:28.419Z"
+        },
+        {
+          "code": "ae",
+          "local": 6499,
+          "display": "AED 6,499",
+          "part": "MH084",
+          "at": "2026-12-11T21:10:44.649Z"
+        },
+        {
+          "code": "at",
+          "local": 1799,
+          "display": "1.799 €",
+          "part": "MH084",
+          "at": "2026-12-11T21:11:00.433Z"
+        },
+        {
+          "code": "au",
+          "local": 2399,
+          "display": "A$2,399 ",
+          "part": "MH084",
+          "at": "2026-12-11T21:11:16.466Z"
+        },
+        {
+          "code": "be",
+          "local": 1819,
+          "display": "€ 1.819",
+          "part": "MH084",
+          "at": "2026-12-11T21:11:32.526Z"
+        },
+        {
+          "code": "br",
+          "local": 17999,
+          "display": "R$ 17.999",
+          "part": "MH084",
+          "at": "2026-12-11T21:11:48.494Z"
+        },
+        {
+          "code": "ca",
+          "local": 2099,
+          "display": "$2099",
+          "part": "MH084",
+          "at": "2026-12-11T21:12:04.465Z"
+        },
+        {
+          "code": "ch",
+          "local": 1499,
+          "display": "CHF 1499.–",
+          "part": "MH084",
+          "at": "2026-12-11T21:12:20.629Z"
+        },
+        {
+          "code": "cl",
+          "local": 1849990,
+          "display": "$1.849.990",
+          "part": "MH084",
+          "at": "2026-12-11T21:12:36.584Z"
+        },
+        {
+          "code": "cz",
+          "local": 44990,
+          "display": "44 990 Kč",
+          "part": "MH084",
+          "at": "2026-12-11T21:12:52.585Z"
+        },
+        {
+          "code": "de",
+          "local": 1799,
+          "display": "1.799 €",
+          "part": "MH084",
+          "at": "2026-12-11T21:13:08.519Z"
+        },
+        {
+          "code": "dk",
+          "local": 13499,
+          "display": "13.499 kr.",
+          "part": "MH084",
+          "at": "2026-12-11T21:13:24.560Z"
+        },
+        {
+          "code": "es",
+          "local": 1819,
+          "display": "1.819 € ",
+          "part": "MH084",
+          "at": "2026-12-11T21:13:40.565Z"
+        },
+        {
+          "code": "fi",
+          "local": 1899,
+          "display": "1 899 €",
+          "part": "MH084",
+          "at": "2026-12-11T21:13:56.675Z"
+        },
+        {
+          "code": "fr",
+          "local": 1799,
+          "display": "1 799 €",
+          "part": "MH084",
+          "at": "2026-12-11T21:14:12.631Z"
+        },
+        {
+          "code": "gb",
+          "local": 1499,
+          "display": "£1,499",
+          "part": "MH084",
+          "at": "2026-12-11T21:14:28.644Z"
+        },
+        {
+          "code": "hk",
+          "local": 11499,
+          "display": "HK$11,499",
+          "part": "MH084",
+          "at": "2026-12-11T21:14:44.620Z"
+        },
+        {
+          "code": "hu",
+          "local": 699990,
+          "display": "699 990 Ft",
+          "part": "MH084",
+          "at": "2026-12-11T21:15:00.755Z"
+        },
+        {
+          "code": "ie",
+          "local": 1829,
+          "display": "€1,829",
+          "part": "MH084",
+          "at": "2026-12-11T21:15:16.814Z"
+        },
+        {
+          "code": "in",
+          "local": 174900,
+          "display": "₹174900.00",
+          "part": "MH084",
+          "at": "2026-12-11T21:15:32.638Z"
+        },
+        {
+          "code": "it",
+          "local": 1829,
+          "display": "€ 1.829 ",
+          "part": "MH084",
+          "at": "2026-12-11T21:15:48.742Z"
+        },
+        {
+          "code": "jp",
+          "local": 249800,
+          "display": "249,800円",
+          "part": "MH084",
+          "at": "2026-12-11T21:16:04.790Z"
+        },
+        {
+          "code": "kr",
+          "local": 2490000,
+          "display": "₩2,490,000",
+          "part": "MH084",
+          "at": "2026-12-11T21:16:20.628Z"
+        },
+        {
+          "code": "lu",
+          "local": 1758.87,
+          "display": "1 758,87 €",
+          "part": "MH084",
+          "at": "2026-12-11T21:16:36.832Z"
+        },
+        {
+          "code": "mx",
+          "local": 35999,
+          "display": "$35,999",
+          "part": "MH084",
+          "at": "2026-12-11T21:16:52.645Z"
+        },
+        {
+          "code": "my",
+          "local": 6499,
+          "display": "RM 6,499",
+          "part": "MH084",
+          "at": "2026-12-11T21:17:08.893Z"
+        },
+        {
+          "code": "nl",
+          "local": 1819,
+          "display": "€ 1.819",
+          "part": "MH084",
+          "at": "2026-12-11T21:17:24.800Z"
+        },
+        {
+          "code": "no",
+          "local": 19990,
+          "display": "kr 19 990",
+          "part": "MH084",
+          "at": "2026-12-11T21:17:40.736Z"
+        },
+        {
+          "code": "nz",
+          "local": 2999,
+          "display": "NZ$2,999",
+          "part": "MH084",
+          "at": "2026-12-11T21:17:56.736Z"
+        },
+        {
+          "code": "ph",
+          "local": 109990,
+          "display": "₱109,990",
+          "part": "MH084",
+          "at": "2026-12-11T21:18:12.790Z"
+        },
+        {
+          "code": "pl",
+          "local": 7999,
+          "display": "7999 zł",
+          "part": "MH084",
+          "at": "2026-12-11T21:18:28.754Z"
+        },
+        {
+          "code": "pt",
+          "local": 1829,
+          "display": "1829 €",
+          "part": "MH084",
+          "at": "2026-12-11T21:18:44.747Z"
+        },
+        {
+          "code": "sa",
+          "local": 6999,
+          "display": "SAR 6,999",
+          "part": "MH084",
+          "at": "2026-12-11T21:19:00.744Z"
+        },
+        {
+          "code": "se",
+          "local": 20995,
+          "display": "20 995 kr",
+          "part": "MH084",
+          "at": "2026-12-11T21:19:16.744Z"
+        },
+        {
+          "code": "sg",
+          "local": 2099,
+          "display": "S$2,099",
+          "part": "MH084",
+          "at": "2026-12-11T21:19:32.758Z"
+        },
+        {
+          "code": "th",
+          "local": 52900,
+          "display": "฿52,900",
+          "part": "MH084",
+          "at": "2026-12-11T21:19:48.932Z"
+        },
+        {
+          "code": "tr",
+          "local": 104999,
+          "display": "104.999 TL",
+          "part": "MH084",
+          "at": "2026-12-11T21:20:04.872Z"
+        },
+        {
+          "code": "tw",
+          "local": 49900,
+          "display": "NT$49,900",
+          "part": "MH084",
+          "at": "2026-12-11T21:20:21.000Z"
+        },
+        {
+          "code": "vn",
+          "local": 41499000,
+          "display": "41.499.000đ",
+          "part": "MH084",
+          "at": "2026-12-11T21:20:36.927Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T21:20:52.941Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "mac-mini",
+      "name": "Mac mini",
+      "category": "Mac",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-mini-chip-unselect-202608-gallery-1?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1785998455498",
+      "variant": {
+        "id": "m6-chip-12-core-cpu-12-core-gpu-16gb-memory-256gb-storage",
+        "label": "M6 · 12-core · 12-core · 16GB · 256GB"
+      },
+      "configurations": 6,
+      "prices": [
+        {
+          "code": "us",
+          "local": 899,
+          "display": "$899",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:21:48.971Z"
+        },
+        {
+          "code": "ae",
+          "local": 3799,
+          "display": "AED 3,799",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:21:56.994Z"
+        },
+        {
+          "code": "at",
+          "local": 1049,
+          "display": "1.049 €",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:22:04.843Z"
+        },
+        {
+          "code": "au",
+          "local": 1449,
+          "display": "A$1,449 ",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:22:12.883Z"
+        },
+        {
+          "code": "be",
+          "local": 1069,
+          "display": "€ 1.069",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:22:21.003Z"
+        },
+        {
+          "code": "br",
+          "local": 10799,
+          "display": "R$ 10.799",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:22:29.091Z"
+        },
+        {
+          "code": "ca",
+          "local": 1249,
+          "display": "$1249",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:22:36.962Z"
+        },
+        {
+          "code": "ch",
+          "local": 899,
+          "display": "CHF 899.–",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:22:44.950Z"
+        },
+        {
+          "code": "cl",
+          "local": 1099990,
+          "display": "$1.099.990",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:22:52.919Z"
+        },
+        {
+          "code": "cz",
+          "local": 25990,
+          "display": "25 990 Kč",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:23:00.934Z"
+        },
+        {
+          "code": "de",
+          "local": 1049,
+          "display": "1.049 €",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:23:08.917Z"
+        },
+        {
+          "code": "dk",
+          "local": 7999,
+          "display": "7.999 kr.",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:23:16.969Z"
+        },
+        {
+          "code": "es",
+          "local": 1069,
+          "display": "1.069 € ",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:23:24.876Z"
+        },
+        {
+          "code": "fi",
+          "local": 1099,
+          "display": "1 099 €",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:23:33.096Z"
+        },
+        {
+          "code": "fr",
+          "local": 1049,
+          "display": "1 049 €",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:23:40.882Z"
+        },
+        {
+          "code": "gb",
+          "local": 899,
+          "display": "£899",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:23:48.934Z"
+        },
+        {
+          "code": "hk",
+          "local": 7299,
+          "display": "HK$7,299",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:23:56.954Z"
+        },
+        {
+          "code": "hu",
+          "local": 399990,
+          "display": "399 990 Ft",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:24:05.165Z"
+        },
+        {
+          "code": "ie",
+          "local": 1079,
+          "display": "€1,079",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:24:12.938Z"
+        },
+        {
+          "code": "in",
+          "local": 99900,
+          "display": "₹99900.00",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:24:20.958Z"
+        },
+        {
+          "code": "it",
+          "local": 1079,
+          "display": "€ 1.079 ",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:24:29.067Z"
+        },
+        {
+          "code": "jp",
+          "local": 149800,
+          "display": "149,800円",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:24:37.098Z"
+        },
+        {
+          "code": "kr",
+          "local": 1499000,
+          "display": "₩1,499,000",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:24:45.093Z"
+        },
+        {
+          "code": "lu",
+          "local": 1033.66,
+          "display": "1 033,66 €",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:24:53.077Z"
+        },
+        {
+          "code": "mx",
+          "local": 19999,
+          "display": "$19,999",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:25:00.980Z"
+        },
+        {
+          "code": "my",
+          "local": 3799,
+          "display": "RM 3,799",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:25:09.054Z"
+        },
+        {
+          "code": "nl",
+          "local": 1069,
+          "display": "€ 1.069",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:25:17.075Z"
+        },
+        {
+          "code": "no",
+          "local": 11990,
+          "display": "kr 11 990",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:25:25.025Z"
+        },
+        {
+          "code": "nz",
+          "local": 1799,
+          "display": "NZ$1,799",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:25:32.980Z"
+        },
+        {
+          "code": "ph",
+          "local": 64990,
+          "display": "₱64,990",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:25:40.968Z"
+        },
+        {
+          "code": "pl",
+          "local": 4499,
+          "display": "4499 zł",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:25:49.121Z"
+        },
+        {
+          "code": "pt",
+          "local": 1079,
+          "display": "1079 €",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:25:56.995Z"
+        },
+        {
+          "code": "sa",
+          "local": 4299,
+          "display": "SAR 4,299",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:26:05.079Z"
+        },
+        {
+          "code": "se",
+          "local": 11995,
+          "display": "11 995 kr",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:26:13.182Z"
+        },
+        {
+          "code": "sg",
+          "local": 1299,
+          "display": "S$1,299",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:26:21.034Z"
+        },
+        {
+          "code": "th",
+          "local": 32900,
+          "display": "฿32,900",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:26:29.132Z"
+        },
+        {
+          "code": "tr",
+          "local": 62499,
+          "display": "62.499 TL",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:26:37.147Z"
+        },
+        {
+          "code": "tw",
+          "local": 29900,
+          "display": "NT$29,900",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:26:45.090Z"
+        },
+        {
+          "code": "vn",
+          "local": 24999000,
+          "display": "24.999.000đ",
+          "part": "MHQK4",
+          "at": "2026-12-11T21:26:53.164Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T21:27:01.197Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "mac-studio",
+      "name": "Mac Studio",
+      "category": "Mac",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-studio-chip-unselect-202608-gallery-1?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1786042910172",
+      "variant": {
+        "id": "m5-max-chip-18-core-cpu-32-core-gpu-36gb-memory-512gb-storage",
+        "label": "M5 Max · 18-core · 32-core · 36GB · 512GB"
+      },
+      "configurations": 3,
+      "prices": [
+        {
+          "code": "us",
+          "local": 2499,
+          "display": "$2499",
+          "part": "MHL64",
+          "at": "2026-12-11T21:27:33.089Z"
+        },
+        {
+          "code": "ae",
+          "local": 10499,
+          "display": "AED 10,499",
+          "part": "MHL64",
+          "at": "2026-12-11T21:27:41.099Z"
+        },
+        {
+          "code": "at",
+          "local": 2999,
+          "display": "2.999 €",
+          "part": "MHL64",
+          "at": "2026-12-11T21:27:49.122Z"
+        },
+        {
+          "code": "au",
+          "local": 4299,
+          "display": "A$4,299 ",
+          "part": "MHL64",
+          "at": "2026-12-11T21:27:57.046Z"
+        },
+        {
+          "code": "be",
+          "local": 3029,
+          "display": "€ 3.029",
+          "part": "MHL64",
+          "at": "2026-12-11T21:28:05.456Z"
+        },
+        {
+          "code": "br",
+          "local": 30999,
+          "display": "R$ 30.999",
+          "part": "MHL64",
+          "at": "2026-12-11T21:28:13.046Z"
+        },
+        {
+          "code": "ca",
+          "local": 3499,
+          "display": "$3499",
+          "part": "MHL64",
+          "at": "2026-12-11T21:28:21.234Z"
+        },
+        {
+          "code": "ch",
+          "local": 2499,
+          "display": "CHF 2499.–",
+          "part": "MHL64",
+          "at": "2026-12-11T21:28:29.104Z"
+        },
+        {
+          "code": "cl",
+          "local": 2999990,
+          "display": "$2.999.990",
+          "part": "MHL64",
+          "at": "2026-12-11T21:28:37.086Z"
+        },
+        {
+          "code": "cz",
+          "local": 69990,
+          "display": "69 990 Kč",
+          "part": "MHL64",
+          "at": "2026-12-11T21:28:45.115Z"
+        },
+        {
+          "code": "de",
+          "local": 2999,
+          "display": "2.999 €",
+          "part": "MHL64",
+          "at": "2026-12-11T21:28:53.100Z"
+        },
+        {
+          "code": "dk",
+          "local": 21999,
+          "display": "21.999 kr.",
+          "part": "MHL64",
+          "at": "2026-12-11T21:29:01.108Z"
+        },
+        {
+          "code": "es",
+          "local": 3029,
+          "display": "3.029 € ",
+          "part": "MHL64",
+          "at": "2026-12-11T21:29:09.092Z"
+        },
+        {
+          "code": "fi",
+          "local": 3099,
+          "display": "3 099 €",
+          "part": "MHL64",
+          "at": "2026-12-11T21:29:17.161Z"
+        },
+        {
+          "code": "fr",
+          "local": 2999,
+          "display": "2 999 €",
+          "part": "MHL64",
+          "at": "2026-12-11T21:29:25.159Z"
+        },
+        {
+          "code": "gb",
+          "local": 2499,
+          "display": "£2,499",
+          "part": "MHL64",
+          "at": "2026-12-11T21:29:33.133Z"
+        },
+        {
+          "code": "hk",
+          "local": 19999,
+          "display": "HK$19,999",
+          "part": "MHL64",
+          "at": "2026-12-11T21:29:41.163Z"
+        },
+        {
+          "code": "hu",
+          "local": 1099990,
+          "display": "1 099 990 Ft",
+          "part": "MHL64",
+          "at": "2026-12-11T21:29:49.529Z"
+        },
+        {
+          "code": "ie",
+          "local": 3049,
+          "display": "€3,049",
+          "part": "MHL64",
+          "at": "2026-12-11T21:29:57.129Z"
+        },
+        {
+          "code": "in",
+          "local": 279900,
+          "display": "₹279900.00",
+          "part": "MHL64",
+          "at": "2026-12-11T21:30:05.142Z"
+        },
+        {
+          "code": "it",
+          "local": 3049,
+          "display": "€ 3.049 ",
+          "part": "MHL64",
+          "at": "2026-12-11T21:30:13.238Z"
+        },
+        {
+          "code": "jp",
+          "local": 419800,
+          "display": "419,800円",
+          "part": "MHL64",
+          "at": "2026-12-11T21:30:21.216Z"
+        },
+        {
+          "code": "kr",
+          "local": 4290000,
+          "display": "₩4,290,000",
+          "part": "MHL64",
+          "at": "2026-12-11T21:30:29.180Z"
+        },
+        {
+          "code": "lu",
+          "local": 2928.87,
+          "display": "2 928,87 €",
+          "part": "MHL64",
+          "at": "2026-12-11T21:30:37.196Z"
+        },
+        {
+          "code": "mx",
+          "local": 57999,
+          "display": "$57,999",
+          "part": "MHL64",
+          "at": "2026-12-11T21:30:45.222Z"
+        },
+        {
+          "code": "my",
+          "local": 10999,
+          "display": "RM 10,999",
+          "part": "MHL64",
+          "at": "2026-12-11T21:30:53.198Z"
+        },
+        {
+          "code": "nl",
+          "local": 3029,
+          "display": "€ 3.029",
+          "part": "MHL64",
+          "at": "2026-12-11T21:31:01.386Z"
+        },
+        {
+          "code": "no",
+          "local": 32990,
+          "display": "kr 32 990",
+          "part": "MHL64",
+          "at": "2026-12-11T21:31:09.237Z"
+        },
+        {
+          "code": "nz",
+          "local": 4999,
+          "display": "NZ$4,999",
+          "part": "MHL64",
+          "at": "2026-12-11T21:31:17.186Z"
+        },
+        {
+          "code": "ph",
+          "local": 169990,
+          "display": "₱169,990",
+          "part": "MHL64",
+          "at": "2026-12-11T21:31:25.346Z"
+        },
+        {
+          "code": "pl",
+          "local": 12499,
+          "display": "12 499 zł",
+          "part": "MHL64",
+          "at": "2026-12-11T21:31:33.246Z"
+        },
+        {
+          "code": "pt",
+          "local": 3049,
+          "display": "3049 €",
+          "part": "MHL64",
+          "at": "2026-12-11T21:31:41.441Z"
+        },
+        {
+          "code": "sa",
+          "local": 11999,
+          "display": "SAR 11,999",
+          "part": "MHL64",
+          "at": "2026-12-11T21:31:49.368Z"
+        },
+        {
+          "code": "se",
+          "local": 32995,
+          "display": "32 995 kr",
+          "part": "MHL64",
+          "at": "2026-12-11T21:31:57.241Z"
+        },
+        {
+          "code": "sg",
+          "local": 3499,
+          "display": "S$3,499",
+          "part": "MHL64",
+          "at": "2026-12-11T21:32:05.254Z"
+        },
+        {
+          "code": "th",
+          "local": 89900,
+          "display": "฿89,900",
+          "part": "MHL64",
+          "at": "2026-12-11T21:32:13.303Z"
+        },
+        {
+          "code": "tr",
+          "local": 174999,
+          "display": "174.999 TL",
+          "part": "MHL64",
+          "at": "2026-12-11T21:32:21.304Z"
+        },
+        {
+          "code": "tw",
+          "local": 84900,
+          "display": "NT$84,900",
+          "part": "MHL64",
+          "at": "2026-12-11T21:32:29.403Z"
+        },
+        {
+          "code": "vn",
+          "local": 69999000,
+          "display": "69.999.000đ",
+          "part": "MHL64",
+          "at": "2026-12-11T21:32:37.359Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T21:32:45.499Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "studio-display",
+      "name": "Studio Display",
+      "category": "Mac",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MFEX4?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1772563833736",
+      "variant": {
+        "id": "standard-glass-tilt-adjustable-stand",
+        "label": "599.00"
+      },
+      "configurations": 6,
+      "prices": [
+        {
+          "code": "us",
+          "local": 1599,
+          "display": "$1599",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:33:41.618Z"
+        },
+        {
+          "code": "ae",
+          "local": 6499,
+          "display": "AED 6,499",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:33:49.400Z"
+        },
+        {
+          "code": "at",
+          "local": 1699,
+          "display": "1.699 €",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:33:57.307Z"
+        },
+        {
+          "code": "au",
+          "local": 2599,
+          "display": "A$2,599 ",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:34:05.298Z"
+        },
+        {
+          "code": "be",
+          "local": 1699,
+          "display": "€ 1.699",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:34:13.347Z"
+        },
+        {
+          "code": "br",
+          "local": 18999,
+          "display": "R$ 18.999",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:34:21.375Z"
+        },
+        {
+          "code": "ca",
+          "local": 2099,
+          "display": "$2099",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:34:29.387Z"
+        },
+        {
+          "code": "ch",
+          "local": 1399,
+          "display": "CHF 1399.–",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:34:37.402Z"
+        },
+        {
+          "code": "cl",
+          "local": 1849990,
+          "display": "$1.849.990",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:34:45.398Z"
+        },
+        {
+          "code": "cz",
+          "local": 42990,
+          "display": "42 990 Kč",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:34:53.566Z"
+        },
+        {
+          "code": "de",
+          "local": 1699,
+          "display": "1.699 €",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:35:01.726Z"
+        },
+        {
+          "code": "dk",
+          "local": 12999,
+          "display": "12.999 kr.",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:35:09.454Z"
+        },
+        {
+          "code": "es",
+          "local": 1699,
+          "display": "1.699 € ",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:35:17.345Z"
+        },
+        {
+          "code": "fi",
+          "local": 1799,
+          "display": "1 799 €",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:35:25.510Z"
+        },
+        {
+          "code": "fr",
+          "local": 1699,
+          "display": "1 699 €",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:35:33.397Z"
+        },
+        {
+          "code": "gb",
+          "local": 1499,
+          "display": "£1,499",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:35:41.420Z"
+        },
+        {
+          "code": "hk",
+          "local": 12499,
+          "display": "HK$12,499",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:35:49.411Z"
+        },
+        {
+          "code": "hu",
+          "local": 699990,
+          "display": "699 990 Ft",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:35:57.421Z"
+        },
+        {
+          "code": "ie",
+          "local": 1699,
+          "display": "€1,699",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:36:05.431Z"
+        },
+        {
+          "code": "in",
+          "local": 189900,
+          "display": "₹189900.00",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:36:13.412Z"
+        },
+        {
+          "code": "it",
+          "local": 1699,
+          "display": "€ 1.699 ",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:36:21.523Z"
+        },
+        {
+          "code": "jp",
+          "local": 269800,
+          "display": "269,800円",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:36:29.494Z"
+        },
+        {
+          "code": "kr",
+          "local": 2499000,
+          "display": "₩2,499,000",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:36:37.442Z"
+        },
+        {
+          "code": "lu",
+          "local": 1642.83,
+          "display": "1 642,83 €",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:36:45.425Z"
+        },
+        {
+          "code": "mx",
+          "local": 34999,
+          "display": "$34,999",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:36:53.468Z"
+        },
+        {
+          "code": "my",
+          "local": 6499,
+          "display": "RM 6,499",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:37:01.509Z"
+        },
+        {
+          "code": "nl",
+          "local": 1699,
+          "display": "€ 1.699",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:37:09.583Z"
+        },
+        {
+          "code": "no",
+          "local": 19990,
+          "display": "kr 19 990",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:37:17.444Z"
+        },
+        {
+          "code": "nz",
+          "local": 3299,
+          "display": "NZ$3,299",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:37:25.499Z"
+        },
+        {
+          "code": "ph",
+          "local": 104999,
+          "display": "₱104,999",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:37:33.446Z"
+        },
+        {
+          "code": "pl",
+          "local": 7499,
+          "display": "7499 zł",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:37:41.472Z"
+        },
+        {
+          "code": "pt",
+          "local": 1699,
+          "display": "1699 €",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:37:49.546Z"
+        },
+        {
+          "code": "sa",
+          "local": 7299,
+          "display": "SAR 7,299",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:37:57.496Z"
+        },
+        {
+          "code": "se",
+          "local": 18995,
+          "display": "18 995 kr",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:38:05.466Z"
+        },
+        {
+          "code": "sg",
+          "local": 2199,
+          "display": "S$2,199",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:38:13.460Z"
+        },
+        {
+          "code": "th",
+          "local": 52900,
+          "display": "฿52,900",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:38:21.475Z"
+        },
+        {
+          "code": "tr",
+          "local": 99999,
+          "display": "99.999 TL",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:38:29.538Z"
+        },
+        {
+          "code": "tw",
+          "local": 52900,
+          "display": "NT$52,900",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:38:37.593Z"
+        },
+        {
+          "code": "vn",
+          "local": 44999000,
+          "display": "44.999.000đ",
+          "part": "MFEX4",
+          "at": "2026-12-11T21:38:45.635Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T21:38:53.589Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "studio-display-xdr",
+      "name": "Studio Display XDR",
+      "category": "Mac",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MFEN4?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1771433101273",
+      "variant": {
+        "id": "standard-glass-vesa-mount-adapter",
+        "label": "899.00"
+      },
+      "configurations": 4,
+      "prices": [
+        {
+          "code": "us",
+          "local": 2899,
+          "display": "$2899",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:39:33.973Z"
+        },
+        {
+          "code": "ae",
+          "local": 11999,
+          "display": "AED 11,999",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:39:41.615Z"
+        },
+        {
+          "code": "at",
+          "local": 3099,
+          "display": "3.099 €",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:39:49.603Z"
+        },
+        {
+          "code": "au",
+          "local": 4799,
+          "display": "A$4,799 ",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:39:57.543Z"
+        },
+        {
+          "code": "be",
+          "local": 3099,
+          "display": "€ 3.099",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:40:05.570Z"
+        },
+        {
+          "code": "br",
+          "local": 33999,
+          "display": "R$ 33.999",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:40:13.518Z"
+        },
+        {
+          "code": "ca",
+          "local": 3949,
+          "display": "$3949",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:40:21.813Z"
+        },
+        {
+          "code": "ch",
+          "local": 2549,
+          "display": "CHF 2549.–",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:40:29.599Z"
+        },
+        {
+          "code": "cl",
+          "local": 3349990,
+          "display": "$3.349.990",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:40:37.629Z"
+        },
+        {
+          "code": "cz",
+          "local": 74990,
+          "display": "74 990 Kč",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:40:45.590Z"
+        },
+        {
+          "code": "de",
+          "local": 3099,
+          "display": "3.099 €",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:40:53.552Z"
+        },
+        {
+          "code": "dk",
+          "local": 23499,
+          "display": "23.499 kr.",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:41:01.572Z"
+        },
+        {
+          "code": "es",
+          "local": 3099,
+          "display": "3.099 € ",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:41:09.577Z"
+        },
+        {
+          "code": "fi",
+          "local": 3199,
+          "display": "3 199 €",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:41:17.595Z"
+        },
+        {
+          "code": "fr",
+          "local": 3099,
+          "display": "3 099 €",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:41:25.634Z"
+        },
+        {
+          "code": "gb",
+          "local": 2599,
+          "display": "£2,599",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:41:33.625Z"
+        },
+        {
+          "code": "hk",
+          "local": 21999,
+          "display": "HK$21,999",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:41:41.670Z"
+        },
+        {
+          "code": "hu",
+          "local": 1229990,
+          "display": "1 229 990 Ft",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:41:49.632Z"
+        },
+        {
+          "code": "ie",
+          "local": 3099,
+          "display": "€3,099",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:41:57.717Z"
+        },
+        {
+          "code": "in",
+          "local": 349900,
+          "display": "₹349900.00",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:42:05.624Z"
+        },
+        {
+          "code": "it",
+          "local": 3099,
+          "display": "€ 3.099 ",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:42:13.728Z"
+        },
+        {
+          "code": "jp",
+          "local": 479800,
+          "display": "479,800円",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:42:21.717Z"
+        },
+        {
+          "code": "kr",
+          "local": 4599000,
+          "display": "₩4,599,000",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:42:29.828Z"
+        },
+        {
+          "code": "lu",
+          "local": 2996.56,
+          "display": "2 996,56 €",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:42:37.680Z"
+        },
+        {
+          "code": "mx",
+          "local": 62999,
+          "display": "$62,999",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:42:45.767Z"
+        },
+        {
+          "code": "my",
+          "local": 11999,
+          "display": "RM 11,999",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:42:53.743Z"
+        },
+        {
+          "code": "nl",
+          "local": 3099,
+          "display": "€ 3.099",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:43:01.808Z"
+        },
+        {
+          "code": "no",
+          "local": 35990,
+          "display": "kr 35 990",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:43:09.720Z"
+        },
+        {
+          "code": "nz",
+          "local": 6099,
+          "display": "NZ$6,099",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:43:17.664Z"
+        },
+        {
+          "code": "ph",
+          "local": 194999,
+          "display": "₱194,999",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:43:25.728Z"
+        },
+        {
+          "code": "pl",
+          "local": 13299,
+          "display": "13 299 zł",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:43:33.745Z"
+        },
+        {
+          "code": "pt",
+          "local": 3099,
+          "display": "3099 €",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:43:41.831Z"
+        },
+        {
+          "code": "sa",
+          "local": 13299,
+          "display": "SAR 13,299",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:43:49.950Z"
+        },
+        {
+          "code": "se",
+          "local": 34995,
+          "display": "34 995 kr",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:43:57.739Z"
+        },
+        {
+          "code": "sg",
+          "local": 3999,
+          "display": "S$3,999",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:44:05.767Z"
+        },
+        {
+          "code": "th",
+          "local": 97900,
+          "display": "฿97,900",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:44:13.755Z"
+        },
+        {
+          "code": "tr",
+          "local": 174999,
+          "display": "174.999 TL",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:44:21.790Z"
+        },
+        {
+          "code": "tw",
+          "local": 97900,
+          "display": "NT$97,900",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:44:29.845Z"
+        },
+        {
+          "code": "vn",
+          "local": 79999000,
+          "display": "79.999.000đ",
+          "part": "MFEN4",
+          "at": "2026-12-11T21:44:37.812Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T21:44:45.831Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "iphone-18-pro",
+      "name": "iPhone 18 Pro",
+      "category": "iPhone",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-glacier-202609?wid=1200&hei=1200&fmt=png-alpha",
+      "variant": {
+        "id": "6.3-inch-display-256gb-glacier",
+        "label": "256GB · iPhone 18 Pro · Glacier"
+      },
+      "configurations": 32,
+      "prices": [
+        {
+          "code": "us",
+          "local": 1199,
+          "display": "$1199",
+          "part": "MJQ64",
+          "at": "2026-12-11T21:44:53.715Z"
+        },
+        {
+          "code": "ae",
+          "local": 5099,
+          "display": "AED 5,099",
+          "part": "MJR84",
+          "at": "2026-12-11T21:45:09.945Z"
+        },
+        {
+          "code": "at",
+          "local": 1449,
+          "display": "1.449 €",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:45:49.799Z"
+        },
+        {
+          "code": "au",
+          "local": 2099,
+          "display": "A$2,099 ",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:46:45.855Z"
+        },
+        {
+          "code": "be",
+          "local": 1479,
+          "display": "€ 1.479",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:47:33.905Z"
+        },
+        {
+          "code": "br",
+          "local": 11999,
+          "display": "R$ 11.999",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:48:21.873Z"
+        },
+        {
+          "code": "ca",
+          "local": 1749,
+          "display": "$1749",
+          "part": "MJR84",
+          "at": "2026-12-11T21:49:09.980Z"
+        },
+        {
+          "code": "ch",
+          "local": 1199,
+          "display": "CHF 1199.–",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:49:58.098Z"
+        },
+        {
+          "code": "cl",
+          "local": 1549990,
+          "display": "$1.549.990",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:50:46.020Z"
+        },
+        {
+          "code": "cz",
+          "local": 34990,
+          "display": "34 990 Kč",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:51:34.062Z"
+        },
+        {
+          "code": "de",
+          "local": 1449,
+          "display": "1.449 €",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:52:22.157Z"
+        },
+        {
+          "code": "dk",
+          "local": 10999,
+          "display": "10.999 kr.",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:53:10.194Z"
+        },
+        {
+          "code": "es",
+          "local": 1469,
+          "display": "1.469 € ",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:53:58.136Z"
+        },
+        {
+          "code": "fi",
+          "local": 1509,
+          "display": "1 509 €",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:54:46.386Z"
+        },
+        {
+          "code": "fr",
+          "local": 1479,
+          "display": "1 479 €",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:55:34.225Z"
+        },
+        {
+          "code": "gb",
+          "local": 1199,
+          "display": "£1,199",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:56:22.204Z"
+        },
+        {
+          "code": "hk",
+          "local": 10499,
+          "display": "HK$10,499",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:57:10.283Z"
+        },
+        {
+          "code": "hu",
+          "local": 549990,
+          "display": "549 990 Ft",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:57:58.302Z"
+        },
+        {
+          "code": "ie",
+          "local": 1489,
+          "display": "€1,489",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:58:46.341Z"
+        },
+        {
+          "code": "in",
+          "local": 164900,
+          "display": "₹164900.00",
+          "part": "MJRT4",
+          "at": "2026-12-11T21:59:34.354Z"
+        },
+        {
+          "code": "it",
+          "local": 1489,
+          "display": "€ 1.489 ",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:00:22.484Z"
+        },
+        {
+          "code": "jp",
+          "local": 219800,
+          "display": "219,800円",
+          "part": "MJR84",
+          "at": "2026-12-11T22:01:10.439Z"
+        },
+        {
+          "code": "kr",
+          "local": 1990000,
+          "display": "₩1,990,000",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:01:58.571Z"
+        },
+        {
+          "code": "lu",
+          "local": 1430.1,
+          "display": "1 430,10 €",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:02:46.644Z"
+        },
+        {
+          "code": "mx",
+          "local": 29999,
+          "display": "$29,999",
+          "part": "MJR84",
+          "at": "2026-12-11T22:03:34.517Z"
+        },
+        {
+          "code": "my",
+          "local": 5499,
+          "display": "RM 5,499",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:04:22.540Z"
+        },
+        {
+          "code": "nl",
+          "local": 1479,
+          "display": "€ 1.479",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:05:10.582Z"
+        },
+        {
+          "code": "no",
+          "local": 15990,
+          "display": "kr 15 990",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:05:58.621Z"
+        },
+        {
+          "code": "nz",
+          "local": 2549,
+          "display": "NZ$2,549",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:06:46.649Z"
+        },
+        {
+          "code": "ph",
+          "local": 94990,
+          "display": "₱94,990",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:07:34.673Z"
+        },
+        {
+          "code": "pl",
+          "local": 6299,
+          "display": "6299 zł",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:08:22.729Z"
+        },
+        {
+          "code": "pt",
+          "local": 1499,
+          "display": "1499 €",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:09:10.736Z"
+        },
+        {
+          "code": "sa",
+          "local": 5699,
+          "display": "SAR 5,699",
+          "part": "MJR84",
+          "at": "2026-12-11T22:09:58.773Z"
+        },
+        {
+          "code": "se",
+          "local": 16495,
+          "display": "16 495 kr",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:10:46.810Z"
+        },
+        {
+          "code": "sg",
+          "local": 1899,
+          "display": "S$1,899",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:11:34.842Z"
+        },
+        {
+          "code": "th",
+          "local": 48900,
+          "display": "฿48,900",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:12:22.948Z"
+        },
+        {
+          "code": "tr",
+          "local": 137999,
+          "display": "137.999 TL",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:13:11.073Z"
+        },
+        {
+          "code": "tw",
+          "local": 44900,
+          "display": "NT$44,900",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:13:59.104Z"
+        },
+        {
+          "code": "vn",
+          "local": 38999000,
+          "display": "38.999.000đ",
+          "part": "MJRT4",
+          "at": "2026-12-11T22:14:47.207Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T22:15:35.058Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "iphone-air",
+      "name": "iPhone Air",
+      "category": "iPhone",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-air-finish-select-lightgold-202509?wid=1200&hei=1200&fmt=png-alpha",
+      "variant": {
+        "id": "6.5-inch-display-256gb-light-gold",
+        "label": "256GB · Light Gold"
+      },
+      "configurations": 12,
+      "prices": [
+        {
+          "code": "us",
+          "local": 1099,
+          "display": "$1099",
+          "part": "MG1A4",
+          "at": "2026-12-11T22:15:43.003Z"
+        },
+        {
+          "code": "ae",
+          "local": 4699,
+          "display": "AED 4,699",
+          "part": "MG1A4",
+          "at": "2026-12-11T22:15:51.244Z"
+        },
+        {
+          "code": "at",
+          "local": 1299,
+          "display": "1.299 €",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:15:59.173Z"
+        },
+        {
+          "code": "au",
+          "local": 1899,
+          "display": "A$1,899 ",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:16:23.222Z"
+        },
+        {
+          "code": "be",
+          "local": 1329,
+          "display": "€ 1.329",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:16:39.356Z"
+        },
+        {
+          "code": "br",
+          "local": 10999,
+          "display": "R$ 10.999",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:16:55.110Z"
+        },
+        {
+          "code": "ca",
+          "local": 1599,
+          "display": "$1599",
+          "part": "MG1A4",
+          "at": "2026-12-11T22:17:11.282Z"
+        },
+        {
+          "code": "ch",
+          "local": 1099,
+          "display": "CHF 1099.–",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:17:19.283Z"
+        },
+        {
+          "code": "cl",
+          "local": 1399990,
+          "display": "$1.399.990",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:17:35.195Z"
+        },
+        {
+          "code": "cz",
+          "local": 31990,
+          "display": "31 990 Kč",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:17:51.424Z"
+        },
+        {
+          "code": "de",
+          "local": 1299,
+          "display": "1.299 €",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:18:07.259Z"
+        },
+        {
+          "code": "dk",
+          "local": 9999,
+          "display": "9.999 kr.",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:18:23.318Z"
+        },
+        {
+          "code": "es",
+          "local": 1319,
+          "display": "1.319 € ",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:18:39.359Z"
+        },
+        {
+          "code": "fi",
+          "local": 1359,
+          "display": "1 359 €",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:18:55.334Z"
+        },
+        {
+          "code": "fr",
+          "local": 1329,
+          "display": "1 329 €",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:19:11.303Z"
+        },
+        {
+          "code": "gb",
+          "local": 1099,
+          "display": "£1,099",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:19:27.288Z"
+        },
+        {
+          "code": "hk",
+          "local": 9499,
+          "display": "HK$9,499",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:19:43.418Z"
+        },
+        {
+          "code": "hu",
+          "local": 499990,
+          "display": "499 990 Ft",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:19:59.363Z"
+        },
+        {
+          "code": "ie",
+          "local": 1339,
+          "display": "€1,339",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:20:15.451Z"
+        },
+        {
+          "code": "in",
+          "local": 149900,
+          "display": "₹149900.00",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:20:31.342Z"
+        },
+        {
+          "code": "it",
+          "local": 1339,
+          "display": "€ 1.339 ",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:20:47.858Z"
+        },
+        {
+          "code": "jp",
+          "local": 189800,
+          "display": "189,800円",
+          "part": "MG294",
+          "at": "2026-12-11T22:21:03.384Z"
+        },
+        {
+          "code": "kr",
+          "local": 1790000,
+          "display": "₩1,790,000",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:21:35.419Z"
+        },
+        {
+          "code": "lu",
+          "local": 1285.07,
+          "display": "1 285,07 €",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:21:59.318Z"
+        },
+        {
+          "code": "mx",
+          "local": 25999,
+          "display": "$25,999",
+          "part": "MG1A4",
+          "at": "2026-12-11T22:22:23.387Z"
+        },
+        {
+          "code": "my",
+          "local": 5299,
+          "display": "RM 5,299",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:22:31.406Z"
+        },
+        {
+          "code": "nl",
+          "local": 1329,
+          "display": "€ 1.329",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:22:55.441Z"
+        },
+        {
+          "code": "no",
+          "local": 14990,
+          "display": "kr 14 990",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:23:19.361Z"
+        },
+        {
+          "code": "nz",
+          "local": 2299,
+          "display": "NZ$2,299",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:23:43.353Z"
+        },
+        {
+          "code": "ph",
+          "local": 84990,
+          "display": "₱84,990",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:24:07.407Z"
+        },
+        {
+          "code": "pl",
+          "local": 5799,
+          "display": "5799 zł",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:24:31.412Z"
+        },
+        {
+          "code": "pt",
+          "local": 1349,
+          "display": "1349 €",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:24:55.414Z"
+        },
+        {
+          "code": "sa",
+          "local": 5199,
+          "display": "SAR 5,199",
+          "part": "MG1A4",
+          "at": "2026-12-11T22:25:19.448Z"
+        },
+        {
+          "code": "se",
+          "local": 15495,
+          "display": "15 495 kr",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:25:27.529Z"
+        },
+        {
+          "code": "sg",
+          "local": 1749,
+          "display": "S$1,749",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:25:51.487Z"
+        },
+        {
+          "code": "th",
+          "local": 43900,
+          "display": "฿43,900",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:26:15.603Z"
+        },
+        {
+          "code": "tr",
+          "local": 122999,
+          "display": "122.999 TL",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:26:39.589Z"
+        },
+        {
+          "code": "tw",
+          "local": 39900,
+          "display": "NT$39,900",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:27:03.584Z"
+        },
+        {
+          "code": "vn",
+          "local": 34999000,
+          "display": "34.999.000đ",
+          "part": "MG2N4",
+          "at": "2026-12-11T22:27:27.569Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T22:27:51.750Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "iphone-duo",
+      "name": "iPhone Duo",
+      "category": "iPhone",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-duo-finish-select-night-sky-202609?wid=1200&hei=1200&fmt=png-alpha",
+      "variant": {
+        "id": "7.6-inch-display-256gb-night-sky",
+        "label": "256GB · Night Sky"
+      },
+      "configurations": 8,
+      "prices": [
+        {
+          "code": "us",
+          "local": 1999,
+          "display": "$1999",
+          "part": "MK1F4",
+          "at": "2026-12-11T22:27:59.502Z"
+        },
+        {
+          "code": "ae",
+          "local": 8499,
+          "display": "AED 8,499",
+          "part": "MK254",
+          "at": "2026-12-11T22:28:07.720Z"
+        },
+        {
+          "code": "at",
+          "local": 2319,
+          "display": "2.319 €",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:28:31.603Z"
+        },
+        {
+          "code": "au",
+          "local": 3499,
+          "display": "A$3,499 ",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:29:03.687Z"
+        },
+        {
+          "code": "be",
+          "local": 2339,
+          "display": "€ 2.339",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:29:19.823Z"
+        },
+        {
+          "code": "br",
+          "local": 21999,
+          "display": "R$ 21.999",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:29:35.668Z"
+        },
+        {
+          "code": "ca",
+          "local": 2999,
+          "display": "$2999",
+          "part": "MK254",
+          "at": "2026-12-11T22:29:51.784Z"
+        },
+        {
+          "code": "ch",
+          "local": 1999,
+          "display": "CHF 1999.–",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:30:07.904Z"
+        },
+        {
+          "code": "cl",
+          "local": 2499990,
+          "display": "$2.499.990",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:30:23.734Z"
+        },
+        {
+          "code": "cz",
+          "local": 54990,
+          "display": "54 990 Kč",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:30:39.879Z"
+        },
+        {
+          "code": "de",
+          "local": 2299,
+          "display": "2.299 €",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:30:55.765Z"
+        },
+        {
+          "code": "dk",
+          "local": 17999,
+          "display": "17.999 kr.",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:31:11.862Z"
+        },
+        {
+          "code": "es",
+          "local": 2339,
+          "display": "2.339 € ",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:31:27.776Z"
+        },
+        {
+          "code": "fi",
+          "local": 2419,
+          "display": "2 419 €",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:31:43.881Z"
+        },
+        {
+          "code": "fr",
+          "local": 2339,
+          "display": "2 339 €",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:31:59.852Z"
+        },
+        {
+          "code": "gb",
+          "local": 1999,
+          "display": "£1,999",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:32:15.822Z"
+        },
+        {
+          "code": "hk",
+          "local": 17499,
+          "display": "HK$17,499",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:32:31.855Z"
+        },
+        {
+          "code": "hu",
+          "local": 899990,
+          "display": "899 990 Ft",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:32:47.881Z"
+        },
+        {
+          "code": "ie",
+          "local": 2369,
+          "display": "€2,369",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:33:03.928Z"
+        },
+        {
+          "code": "in",
+          "local": 299900,
+          "display": "₹299900.00",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:33:20.040Z"
+        },
+        {
+          "code": "it",
+          "local": 2369,
+          "display": "€ 2.369 ",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:33:35.927Z"
+        },
+        {
+          "code": "jp",
+          "local": 364800,
+          "display": "364,800円",
+          "part": "MK254",
+          "at": "2026-12-11T22:33:51.991Z"
+        },
+        {
+          "code": "kr",
+          "local": 3290000,
+          "display": "₩3,290,000",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:34:08.083Z"
+        },
+        {
+          "code": "lu",
+          "local": 2261.68,
+          "display": "2 261,68 €",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:34:23.908Z"
+        },
+        {
+          "code": "mx",
+          "local": 47999,
+          "display": "$47,999",
+          "part": "MK254",
+          "at": "2026-12-11T22:34:40.028Z"
+        },
+        {
+          "code": "my",
+          "local": 9499,
+          "display": "RM 9,499",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:34:55.975Z"
+        },
+        {
+          "code": "nl",
+          "local": 2339,
+          "display": "€ 2.339",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:35:11.962Z"
+        },
+        {
+          "code": "no",
+          "local": 25990,
+          "display": "kr 25 990",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:35:28.051Z"
+        },
+        {
+          "code": "nz",
+          "local": 4199,
+          "display": "NZ$4,199",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:35:43.949Z"
+        },
+        {
+          "code": "ph",
+          "local": 159990,
+          "display": "₱159,990",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:36:00.060Z"
+        },
+        {
+          "code": "pl",
+          "local": 9999,
+          "display": "9999 zł",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:36:16.054Z"
+        },
+        {
+          "code": "pt",
+          "local": 2399,
+          "display": "2399 €",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:36:31.963Z"
+        },
+        {
+          "code": "sa",
+          "local": 9499,
+          "display": "SAR 9,499",
+          "part": "MK254",
+          "at": "2026-12-11T22:36:48.072Z"
+        },
+        {
+          "code": "se",
+          "local": 26995,
+          "display": "26 995 kr",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:37:03.992Z"
+        },
+        {
+          "code": "sg",
+          "local": 3099,
+          "display": "S$3,099",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:37:20.005Z"
+        },
+        {
+          "code": "th",
+          "local": 79900,
+          "display": "฿79,900",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:37:36.033Z"
+        },
+        {
+          "code": "tr",
+          "local": 229999,
+          "display": "229.999 TL",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:37:52.175Z"
+        },
+        {
+          "code": "tw",
+          "local": 74900,
+          "display": "NT$74,900",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:38:08.310Z"
+        },
+        {
+          "code": "vn",
+          "local": 64999000,
+          "display": "64.999.000đ",
+          "part": "MK2E4",
+          "at": "2026-12-11T22:38:24.161Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T22:38:40.249Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "iphone-17",
+      "name": "iPhone 17",
+      "category": "iPhone",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-mistblue-202509?wid=1200&hei=1200&fmt=png-alpha",
+      "variant": {
+        "id": "6.3-inch-display-256gb-mist-blue",
+        "label": "256GB · Mist Blue"
+      },
+      "configurations": 10,
+      "prices": [
+        {
+          "code": "us",
+          "local": 899,
+          "display": "$899",
+          "part": "MG484",
+          "at": "2026-12-11T22:38:48.183Z"
+        },
+        {
+          "code": "ae",
+          "local": 3799,
+          "display": "AED 3,799",
+          "part": "MG694",
+          "at": "2026-12-11T22:38:56.246Z"
+        },
+        {
+          "code": "at",
+          "local": 1099,
+          "display": "1.099 €",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:39:20.284Z"
+        },
+        {
+          "code": "au",
+          "local": 1549,
+          "display": "A$1,549 ",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:39:52.203Z"
+        },
+        {
+          "code": "be",
+          "local": 1119,
+          "display": "€ 1.119",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:40:08.323Z"
+        },
+        {
+          "code": "br",
+          "local": 8299,
+          "display": "R$ 8.299",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:40:24.166Z"
+        },
+        {
+          "code": "ca",
+          "local": 1299,
+          "display": "$1299",
+          "part": "MG694",
+          "at": "2026-12-11T22:40:40.270Z"
+        },
+        {
+          "code": "ch",
+          "local": 899,
+          "display": "CHF 899.–",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:40:56.253Z"
+        },
+        {
+          "code": "cl",
+          "local": 1099990,
+          "display": "$1.099.990",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:41:12.196Z"
+        },
+        {
+          "code": "cz",
+          "local": 25990,
+          "display": "25 990 Kč",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:41:28.482Z"
+        },
+        {
+          "code": "de",
+          "local": 1099,
+          "display": "1.099 €",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:41:44.475Z"
+        },
+        {
+          "code": "dk",
+          "local": 8499,
+          "display": "8.499 kr.",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:42:00.330Z"
+        },
+        {
+          "code": "es",
+          "local": 1109,
+          "display": "1.109 € ",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:42:16.248Z"
+        },
+        {
+          "code": "fi",
+          "local": 1149,
+          "display": "1 149 €",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:42:32.448Z"
+        },
+        {
+          "code": "fr",
+          "local": 1119,
+          "display": "1 119 €",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:42:48.336Z"
+        },
+        {
+          "code": "gb",
+          "local": 899,
+          "display": "£899",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:43:04.347Z"
+        },
+        {
+          "code": "hk",
+          "local": 7799,
+          "display": "HK$7,799",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:43:20.291Z"
+        },
+        {
+          "code": "hu",
+          "local": 419990,
+          "display": "419 990 Ft",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:43:36.313Z"
+        },
+        {
+          "code": "ie",
+          "local": 1129,
+          "display": "€1,129",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:43:52.403Z"
+        },
+        {
+          "code": "in",
+          "local": 99900,
+          "display": "₹99900.00",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:44:08.334Z"
+        },
+        {
+          "code": "it",
+          "local": 1129,
+          "display": "€ 1.129 ",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:44:24.345Z"
+        },
+        {
+          "code": "jp",
+          "local": 159800,
+          "display": "159,800円",
+          "part": "MG694",
+          "at": "2026-12-11T22:44:40.440Z"
+        },
+        {
+          "code": "kr",
+          "local": 1450000,
+          "display": "₩1,450,000",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:44:56.421Z"
+        },
+        {
+          "code": "lu",
+          "local": 1082,
+          "display": "1 082 €",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:45:12.478Z"
+        },
+        {
+          "code": "mx",
+          "local": 21999,
+          "display": "$21,999",
+          "part": "MG694",
+          "at": "2026-12-11T22:45:28.455Z"
+        },
+        {
+          "code": "my",
+          "local": 4299,
+          "display": "RM 4,299",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:45:44.765Z"
+        },
+        {
+          "code": "nl",
+          "local": 1119,
+          "display": "€ 1.119",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:46:00.539Z"
+        },
+        {
+          "code": "no",
+          "local": 12490,
+          "display": "kr 12 490",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:46:16.672Z"
+        },
+        {
+          "code": "nz",
+          "local": 1899,
+          "display": "NZ$1,899",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:46:32.420Z"
+        },
+        {
+          "code": "ph",
+          "local": 69990,
+          "display": "₱69,990",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:46:48.639Z"
+        },
+        {
+          "code": "pl",
+          "local": 4499,
+          "display": "4499 zł",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:47:04.612Z"
+        },
+        {
+          "code": "pt",
+          "local": 1139,
+          "display": "1139 €",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:47:20.524Z"
+        },
+        {
+          "code": "sa",
+          "local": 4299,
+          "display": "SAR 4,299",
+          "part": "MG694",
+          "at": "2026-12-11T22:47:36.615Z"
+        },
+        {
+          "code": "se",
+          "local": 12495,
+          "display": "12 495 kr",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:47:52.543Z"
+        },
+        {
+          "code": "sg",
+          "local": 1449,
+          "display": "S$1,449",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:48:08.528Z"
+        },
+        {
+          "code": "th",
+          "local": 34900,
+          "display": "฿34,900",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:48:24.520Z"
+        },
+        {
+          "code": "tr",
+          "local": 99999,
+          "display": "99.999 TL",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:48:40.658Z"
+        },
+        {
+          "code": "tw",
+          "local": 32900,
+          "display": "NT$32,900",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:48:56.795Z"
+        },
+        {
+          "code": "vn",
+          "local": 28999000,
+          "display": "28.999.000đ",
+          "part": "MG6L4",
+          "at": "2026-12-11T22:49:12.666Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T22:49:28.766Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "iphone-17e",
+      "name": "iPhone 17e",
+      "category": "iPhone",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17e-finish-select-softpink-202603?wid=1200&hei=1200&fmt=png-alpha",
+      "variant": {
+        "id": "6.1-inch-display-256gb-soft-pink",
+        "label": "256GB · Soft Pink"
+      },
+      "configurations": 6,
+      "prices": [
+        {
+          "code": "us",
+          "local": 699,
+          "display": "$699",
+          "part": "MHRQ4",
+          "at": "2026-12-11T22:49:36.607Z"
+        },
+        {
+          "code": "ae",
+          "local": 2999,
+          "display": "AED 2,999",
+          "part": "MHRQ4",
+          "at": "2026-12-11T22:49:44.725Z"
+        },
+        {
+          "code": "at",
+          "local": 859,
+          "display": "859 €",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:49:52.639Z"
+        },
+        {
+          "code": "au",
+          "local": 1149,
+          "display": "A$1,149 ",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:50:16.596Z"
+        },
+        {
+          "code": "be",
+          "local": 869,
+          "display": "€ 869",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:50:32.682Z"
+        },
+        {
+          "code": "br",
+          "local": 5999,
+          "display": "R$ 5.999",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:50:48.636Z"
+        },
+        {
+          "code": "ca",
+          "local": 999,
+          "display": "$999",
+          "part": "MHRQ4",
+          "at": "2026-12-11T22:51:04.806Z"
+        },
+        {
+          "code": "ch",
+          "local": 699,
+          "display": "CHF 699.–",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:51:12.802Z"
+        },
+        {
+          "code": "cl",
+          "local": 849990,
+          "display": "$849.990",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:51:28.789Z"
+        },
+        {
+          "code": "cz",
+          "local": 19990,
+          "display": "19 990 Kč",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:51:44.823Z"
+        },
+        {
+          "code": "de",
+          "local": 849,
+          "display": "849 €",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:52:00.827Z"
+        },
+        {
+          "code": "dk",
+          "local": 6499,
+          "display": "6.499 kr.",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:52:16.733Z"
+        },
+        {
+          "code": "es",
+          "local": 859,
+          "display": "859 € ",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:52:32.702Z"
+        },
+        {
+          "code": "fi",
+          "local": 889,
+          "display": "889 €",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:52:48.836Z"
+        },
+        {
+          "code": "fr",
+          "local": 869,
+          "display": "869 €",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:53:04.792Z"
+        },
+        {
+          "code": "gb",
+          "local": 699,
+          "display": "£699",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:53:20.749Z"
+        },
+        {
+          "code": "hk",
+          "local": 5999,
+          "display": "HK$5,999",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:53:36.739Z"
+        },
+        {
+          "code": "hu",
+          "local": 319990,
+          "display": "319 990 Ft",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:53:52.816Z"
+        },
+        {
+          "code": "ie",
+          "local": 879,
+          "display": "€879",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:54:08.775Z"
+        },
+        {
+          "code": "in",
+          "local": 79900,
+          "display": "₹79900.00",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:54:24.968Z"
+        },
+        {
+          "code": "it",
+          "local": 879,
+          "display": "€ 879 ",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:54:40.942Z"
+        },
+        {
+          "code": "jp",
+          "local": 124800,
+          "display": "124,800円",
+          "part": "MHRQ4",
+          "at": "2026-12-11T22:54:56.899Z"
+        },
+        {
+          "code": "kr",
+          "local": 1150000,
+          "display": "₩1,150,000",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:55:05.108Z"
+        },
+        {
+          "code": "lu",
+          "local": 840.27,
+          "display": "840,27 €",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:55:20.846Z"
+        },
+        {
+          "code": "mx",
+          "local": 16999,
+          "display": "$16,999",
+          "part": "MHRQ4",
+          "at": "2026-12-11T22:55:37.002Z"
+        },
+        {
+          "code": "my",
+          "local": 3299,
+          "display": "RM 3,299",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:55:44.890Z"
+        },
+        {
+          "code": "nl",
+          "local": 869,
+          "display": "€ 869",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:56:00.909Z"
+        },
+        {
+          "code": "no",
+          "local": 9490,
+          "display": "kr 9 490",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:56:16.882Z"
+        },
+        {
+          "code": "nz",
+          "local": 1449,
+          "display": "NZ$1,449",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:56:32.905Z"
+        },
+        {
+          "code": "ph",
+          "local": 54990,
+          "display": "₱54,990",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:56:49.028Z"
+        },
+        {
+          "code": "pl",
+          "local": 3499,
+          "display": "3499 zł",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:57:04.927Z"
+        },
+        {
+          "code": "pt",
+          "local": 889,
+          "display": "889 €",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:57:20.912Z"
+        },
+        {
+          "code": "sa",
+          "local": 3299,
+          "display": "SAR 3,299",
+          "part": "MHRQ4",
+          "at": "2026-12-11T22:57:36.990Z"
+        },
+        {
+          "code": "se",
+          "local": 9995,
+          "display": "9 995 kr",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:57:45.077Z"
+        },
+        {
+          "code": "sg",
+          "local": 1099,
+          "display": "S$1,099",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:58:00.946Z"
+        },
+        {
+          "code": "th",
+          "local": 26900,
+          "display": "฿26,900",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:58:17.088Z"
+        },
+        {
+          "code": "tr",
+          "local": 72999,
+          "display": "72.999 TL",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:58:33.052Z"
+        },
+        {
+          "code": "tw",
+          "local": 25900,
+          "display": "NT$25,900",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:58:49.080Z"
+        },
+        {
+          "code": "vn",
+          "local": 21999000,
+          "display": "21.999.000đ",
+          "part": "MHRX4",
+          "at": "2026-12-11T22:59:05.138Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T22:59:21.171Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "iphone-16",
+      "name": "iPhone 16",
+      "category": "iPhone",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-pink-select-202409?wid=1200&hei=1200&fmt=png-alpha",
+      "variant": {
+        "id": "6.1-inch-display-128gb-pink",
+        "label": "iPhone 16 · Pink"
+      },
+      "configurations": 5,
+      "prices": [
+        {
+          "code": "us",
+          "local": 799,
+          "display": "$799",
+          "part": "MYAR3",
+          "at": "2026-12-11T22:59:28.982Z"
+        },
+        {
+          "code": "ae",
+          "local": 3399,
+          "display": "AED 3,399",
+          "part": "MYDT3",
+          "at": "2026-12-11T22:59:36.997Z"
+        },
+        {
+          "code": "at",
+          "local": 999,
+          "display": "999 €",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:00:01.030Z"
+        },
+        {
+          "code": "au",
+          "local": 1349,
+          "display": "A$1,349 ",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:00:33.111Z"
+        },
+        {
+          "code": "be",
+          "local": 1019,
+          "display": "€ 1.019",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:00:49.106Z"
+        },
+        {
+          "code": "br",
+          "local": 6999,
+          "display": "R$ 6.999",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:01:05.104Z"
+        },
+        {
+          "code": "ca",
+          "local": 1149,
+          "display": "$1149",
+          "part": "MYDT3",
+          "at": "2026-12-11T23:01:21.068Z"
+        },
+        {
+          "code": "ch",
+          "local": 799,
+          "display": "CHF 799.–",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:01:37.267Z"
+        },
+        {
+          "code": "cl",
+          "local": 999990,
+          "display": "$999.990",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:01:53.161Z"
+        },
+        {
+          "code": "cz",
+          "local": 22990,
+          "display": "22 990 Kč",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:02:09.242Z"
+        },
+        {
+          "code": "de",
+          "local": 999,
+          "display": "999 €",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:02:25.226Z"
+        },
+        {
+          "code": "dk",
+          "local": 7499,
+          "display": "7.499 kr.",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:02:41.170Z"
+        },
+        {
+          "code": "es",
+          "local": 1009,
+          "display": "1.009 € ",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:02:57.167Z"
+        },
+        {
+          "code": "fi",
+          "local": 1049,
+          "display": "1 049 €",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:03:13.223Z"
+        },
+        {
+          "code": "fr",
+          "local": 1019,
+          "display": "1 019 €",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:03:29.210Z"
+        },
+        {
+          "code": "gb",
+          "local": 799,
+          "display": "£799",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:03:45.216Z"
+        },
+        {
+          "code": "hk",
+          "local": 6999,
+          "display": "HK$6,999",
+          "part": "MYEX3",
+          "at": "2026-12-11T23:04:01.248Z"
+        },
+        {
+          "code": "hu",
+          "local": 379990,
+          "display": "379 990 Ft",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:04:33.238Z"
+        },
+        {
+          "code": "ie",
+          "local": 1029,
+          "display": "€1,029",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:04:49.256Z"
+        },
+        {
+          "code": "in",
+          "local": 89900,
+          "display": "₹89900.00",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:05:05.274Z"
+        },
+        {
+          "code": "it",
+          "local": 1029,
+          "display": "€ 1.029 ",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:05:21.429Z"
+        },
+        {
+          "code": "jp",
+          "local": 139800,
+          "display": "139,800円",
+          "part": "MYDT3",
+          "at": "2026-12-11T23:05:37.340Z"
+        },
+        {
+          "code": "kr",
+          "local": 1290000,
+          "display": "₩1,290,000",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:05:53.320Z"
+        },
+        {
+          "code": "lu",
+          "local": 985.32,
+          "display": "985,32 €",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:06:09.308Z"
+        },
+        {
+          "code": "mx",
+          "local": 18999,
+          "display": "$18,999",
+          "part": "MYDT3",
+          "at": "2026-12-11T23:06:25.394Z"
+        },
+        {
+          "code": "my",
+          "local": 3799,
+          "display": "RM 3,799",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:06:41.387Z"
+        },
+        {
+          "code": "nl",
+          "local": 1019,
+          "display": "€ 1.019",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:06:57.526Z"
+        },
+        {
+          "code": "no",
+          "local": 10990,
+          "display": "kr 10 990",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:07:13.394Z"
+        },
+        {
+          "code": "nz",
+          "local": 1699,
+          "display": "NZ$1,699",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:07:29.439Z"
+        },
+        {
+          "code": "ph",
+          "local": 62990,
+          "display": "₱62,990",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:07:45.545Z"
+        },
+        {
+          "code": "pl",
+          "local": 3999,
+          "display": "3999 zł",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:08:01.488Z"
+        },
+        {
+          "code": "pt",
+          "local": 1039,
+          "display": "1039 €",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:08:17.496Z"
+        },
+        {
+          "code": "sa",
+          "local": 3799,
+          "display": "SAR 3,799",
+          "part": "MYDT3",
+          "at": "2026-12-11T23:08:33.501Z"
+        },
+        {
+          "code": "se",
+          "local": 10995,
+          "display": "10 995 kr",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:08:49.569Z"
+        },
+        {
+          "code": "sg",
+          "local": 1249,
+          "display": "S$1,249",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:09:05.491Z"
+        },
+        {
+          "code": "th",
+          "local": 30900,
+          "display": "฿30,900",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:09:21.502Z"
+        },
+        {
+          "code": "tr",
+          "local": 85999,
+          "display": "85.999 TL",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:09:37.562Z"
+        },
+        {
+          "code": "tw",
+          "local": 29900,
+          "display": "NT$29,900",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:09:53.566Z"
+        },
+        {
+          "code": "vn",
+          "local": 24999000,
+          "display": "24.999.000đ",
+          "part": "MYEA3",
+          "at": "2026-12-11T23:10:09.654Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T23:10:25.597Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "ipad-pro",
+      "name": "iPad Pro",
+      "category": "iPad",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-pro-11-select-wifi-spaceblack-202405?wid=1200&hei=1200&fmt=png-alpha",
+      "variant": {
+        "id": "256gb-11-inch-standard-glass-wi-fi-space-black",
+        "label": "256GB · 11-inch · Standard glass · Wi-Fi · Space Black"
+      },
+      "configurations": 48,
+      "prices": [
+        {
+          "code": "us",
+          "local": 1199,
+          "display": "$1199",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:10:33.539Z"
+        },
+        {
+          "code": "ae",
+          "local": 4999,
+          "display": "AED 4,999",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:10:57.738Z"
+        },
+        {
+          "code": "at",
+          "local": 1299,
+          "display": "1.299 €",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:11:21.574Z"
+        },
+        {
+          "code": "au",
+          "local": 1999,
+          "display": "A$1,999 ",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:11:45.679Z"
+        },
+        {
+          "code": "be",
+          "local": 1319,
+          "display": "€ 1.319",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:12:09.692Z"
+        },
+        {
+          "code": "br",
+          "local": 14999,
+          "display": "R$ 14.999",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:12:33.560Z"
+        },
+        {
+          "code": "ca",
+          "local": 1699,
+          "display": "$1699",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:12:57.642Z"
+        },
+        {
+          "code": "ch",
+          "local": 1149,
+          "display": "CHF 1149.–",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:13:21.873Z"
+        },
+        {
+          "code": "cl",
+          "local": 1579990,
+          "display": "$1.579.990",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:13:45.935Z"
+        },
+        {
+          "code": "cz",
+          "local": 32990,
+          "display": "32 990 Kč",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:14:09.802Z"
+        },
+        {
+          "code": "de",
+          "local": 1299,
+          "display": "1.299 €",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:14:33.696Z"
+        },
+        {
+          "code": "dk",
+          "local": 10499,
+          "display": "10.499 kr.",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:14:57.844Z"
+        },
+        {
+          "code": "es",
+          "local": 1299,
+          "display": "1.299 € ",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:15:21.710Z"
+        },
+        {
+          "code": "fi",
+          "local": 1369,
+          "display": "1 369 €",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:15:45.812Z"
+        },
+        {
+          "code": "fr",
+          "local": 1319,
+          "display": "1 319 €",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:16:09.774Z"
+        },
+        {
+          "code": "gb",
+          "local": 1199,
+          "display": "£1,199",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:16:33.787Z"
+        },
+        {
+          "code": "hk",
+          "local": 9499,
+          "display": "HK$9,499",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:16:57.844Z"
+        },
+        {
+          "code": "hu",
+          "local": 549990,
+          "display": "549 990 Ft",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:17:21.862Z"
+        },
+        {
+          "code": "ie",
+          "local": 1329,
+          "display": "€1,329",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:17:45.857Z"
+        },
+        {
+          "code": "in",
+          "local": 139900,
+          "display": "₹139900.00",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:18:09.828Z"
+        },
+        {
+          "code": "it",
+          "local": 1319,
+          "display": "€ 1.319 ",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:18:33.817Z"
+        },
+        {
+          "code": "jp",
+          "local": 209800,
+          "display": "209,800円",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:18:57.909Z"
+        },
+        {
+          "code": "kr",
+          "local": 1999000,
+          "display": "₩1,999,000",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:19:21.970Z"
+        },
+        {
+          "code": "lu",
+          "local": 1275.39,
+          "display": "1 275,39 €",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:19:45.935Z"
+        },
+        {
+          "code": "mx",
+          "local": 29999,
+          "display": "$29,999",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:20:09.948Z"
+        },
+        {
+          "code": "my",
+          "local": 5499,
+          "display": "RM 5,499",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:20:33.973Z"
+        },
+        {
+          "code": "nl",
+          "local": 1319,
+          "display": "€ 1.319",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:20:58.186Z"
+        },
+        {
+          "code": "no",
+          "local": 15990,
+          "display": "kr 15 990",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:21:22.010Z"
+        },
+        {
+          "code": "nz",
+          "local": 2399,
+          "display": "NZ$2,399",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:21:46.008Z"
+        },
+        {
+          "code": "ph",
+          "local": 89990,
+          "display": "₱89,990",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:22:10.041Z"
+        },
+        {
+          "code": "pl",
+          "local": 5999,
+          "display": "5999 zł",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:22:34.050Z"
+        },
+        {
+          "code": "pt",
+          "local": 1329,
+          "display": "1329 €",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:22:58.131Z"
+        },
+        {
+          "code": "sa",
+          "local": 5599,
+          "display": "SAR 5,599",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:23:22.089Z"
+        },
+        {
+          "code": "se",
+          "local": 15495,
+          "display": "15 495 kr",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:23:46.036Z"
+        },
+        {
+          "code": "sg",
+          "local": 1799,
+          "display": "S$1,799",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:24:10.128Z"
+        },
+        {
+          "code": "th",
+          "local": 42900,
+          "display": "฿42,900",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:24:34.154Z"
+        },
+        {
+          "code": "tr",
+          "local": 85999,
+          "display": "85.999 TL",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:24:58.219Z"
+        },
+        {
+          "code": "tw",
+          "local": 39900,
+          "display": "NT$39,900",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:25:22.251Z"
+        },
+        {
+          "code": "vn",
+          "local": 35599000,
+          "display": "35.599.000đ",
+          "part": "MDWK4",
+          "at": "2026-12-11T23:25:46.427Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T23:26:10.407Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "ipad-air",
+      "name": "iPad Air",
+      "category": "iPad",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-select-11in-wifi-spacegray-202405?wid=1200&hei=1200&fmt=png-alpha",
+      "variant": {
+        "id": "128gb-11-inch-wi-fi-space-gray",
+        "label": "128GB · 11-inch · Wi-Fi · Space Gray"
+      },
+      "configurations": 64,
+      "prices": [
+        {
+          "code": "us",
+          "local": 749,
+          "display": "$749",
+          "part": "MH304",
+          "at": "2026-12-11T23:26:18.310Z"
+        },
+        {
+          "code": "ae",
+          "local": 2999,
+          "display": "AED 2,999",
+          "part": "MH304",
+          "at": "2026-12-11T23:26:50.420Z"
+        },
+        {
+          "code": "at",
+          "local": 799,
+          "display": "799 €",
+          "part": "MH304",
+          "at": "2026-12-11T23:27:22.216Z"
+        },
+        {
+          "code": "au",
+          "local": 1249,
+          "display": "A$1,249 ",
+          "part": "MH304",
+          "at": "2026-12-11T23:27:54.253Z"
+        },
+        {
+          "code": "be",
+          "local": 829,
+          "display": "€ 829",
+          "part": "MH304",
+          "at": "2026-12-11T23:28:26.320Z"
+        },
+        {
+          "code": "br",
+          "local": 8999,
+          "display": "R$ 8.999",
+          "part": "MH304",
+          "at": "2026-12-11T23:28:58.265Z"
+        },
+        {
+          "code": "ca",
+          "local": 999,
+          "display": "$999",
+          "part": "MH304",
+          "at": "2026-12-11T23:29:30.341Z"
+        },
+        {
+          "code": "ch",
+          "local": 729,
+          "display": "CHF 729.–",
+          "part": "MH304",
+          "at": "2026-12-11T23:30:02.331Z"
+        },
+        {
+          "code": "cl",
+          "local": 939990,
+          "display": "$939.990",
+          "part": "MH304",
+          "at": "2026-12-11T23:30:34.413Z"
+        },
+        {
+          "code": "cz",
+          "local": 20990,
+          "display": "20 990 Kč",
+          "part": "MH304",
+          "at": "2026-12-11T23:31:06.480Z"
+        },
+        {
+          "code": "de",
+          "local": 799,
+          "display": "799 €",
+          "part": "MH304",
+          "at": "2026-12-11T23:31:38.625Z"
+        },
+        {
+          "code": "dk",
+          "local": 6799,
+          "display": "6.799 kr.",
+          "part": "MH304",
+          "at": "2026-12-11T23:32:10.457Z"
+        },
+        {
+          "code": "es",
+          "local": 799,
+          "display": "799 € ",
+          "part": "MH304",
+          "at": "2026-12-11T23:32:42.913Z"
+        },
+        {
+          "code": "fi",
+          "local": 849,
+          "display": "849 €",
+          "part": "MH304",
+          "at": "2026-12-11T23:33:14.607Z"
+        },
+        {
+          "code": "fr",
+          "local": 819,
+          "display": "819 €",
+          "part": "MH304",
+          "at": "2026-12-11T23:33:46.545Z"
+        },
+        {
+          "code": "gb",
+          "local": 749,
+          "display": "£749",
+          "part": "MH304",
+          "at": "2026-12-11T23:34:18.700Z"
+        },
+        {
+          "code": "hk",
+          "local": 5999,
+          "display": "HK$5,999",
+          "part": "MH304",
+          "at": "2026-12-11T23:34:50.547Z"
+        },
+        {
+          "code": "hu",
+          "local": 349990,
+          "display": "349 990 Ft",
+          "part": "MH304",
+          "at": "2026-12-11T23:35:22.552Z"
+        },
+        {
+          "code": "ie",
+          "local": 839,
+          "display": "€839",
+          "part": "MH304",
+          "at": "2026-12-11T23:35:54.617Z"
+        },
+        {
+          "code": "in",
+          "local": 89900,
+          "display": "₹89900.00",
+          "part": "MH304",
+          "at": "2026-12-11T23:36:26.638Z"
+        },
+        {
+          "code": "it",
+          "local": 829,
+          "display": "€ 829 ",
+          "part": "MH304",
+          "at": "2026-12-11T23:36:58.818Z"
+        },
+        {
+          "code": "jp",
+          "local": 129800,
+          "display": "129,800円",
+          "part": "MH304",
+          "at": "2026-12-11T23:37:30.767Z"
+        },
+        {
+          "code": "kr",
+          "local": 1249000,
+          "display": "₩1,249,000",
+          "part": "MH304",
+          "at": "2026-12-11T23:38:02.824Z"
+        },
+        {
+          "code": "lu",
+          "local": 801.59,
+          "display": "801,59 €",
+          "part": "MH304",
+          "at": "2026-12-11T23:38:35.079Z"
+        },
+        {
+          "code": "mx",
+          "local": 18799,
+          "display": "$18,799",
+          "part": "MH304",
+          "at": "2026-12-11T23:39:06.831Z"
+        },
+        {
+          "code": "my",
+          "local": 3499,
+          "display": "RM 3,499",
+          "part": "MH304",
+          "at": "2026-12-11T23:39:38.922Z"
+        },
+        {
+          "code": "nl",
+          "local": 829,
+          "display": "€ 829",
+          "part": "MH304",
+          "at": "2026-12-11T23:40:10.884Z"
+        },
+        {
+          "code": "no",
+          "local": 9990,
+          "display": "kr 9 990",
+          "part": "MH304",
+          "at": "2026-12-11T23:40:42.863Z"
+        },
+        {
+          "code": "nz",
+          "local": 1499,
+          "display": "NZ$1,499",
+          "part": "MH304",
+          "at": "2026-12-11T23:41:14.927Z"
+        },
+        {
+          "code": "ph",
+          "local": 54990,
+          "display": "₱54,990",
+          "part": "MH304",
+          "at": "2026-12-11T23:41:47.069Z"
+        },
+        {
+          "code": "pl",
+          "local": 3699,
+          "display": "3699 zł",
+          "part": "MH304",
+          "at": "2026-12-11T23:42:18.886Z"
+        },
+        {
+          "code": "pt",
+          "local": 829,
+          "display": "829 €",
+          "part": "MH304",
+          "at": "2026-12-11T23:42:51.037Z"
+        },
+        {
+          "code": "sa",
+          "local": 3499,
+          "display": "SAR 3,499",
+          "part": "MH304",
+          "at": "2026-12-11T23:43:22.925Z"
+        },
+        {
+          "code": "se",
+          "local": 9795,
+          "display": "9 795 kr",
+          "part": "MH304",
+          "at": "2026-12-11T23:43:55.008Z"
+        },
+        {
+          "code": "sg",
+          "local": 1149,
+          "display": "S$1,149",
+          "part": "MH304",
+          "at": "2026-12-11T23:44:26.968Z"
+        },
+        {
+          "code": "th",
+          "local": 27900,
+          "display": "฿27,900",
+          "part": "MH304",
+          "at": "2026-12-11T23:44:59.031Z"
+        },
+        {
+          "code": "tr",
+          "local": 52499,
+          "display": "52.499 TL",
+          "part": "MH304",
+          "at": "2026-12-11T23:45:31.069Z"
+        },
+        {
+          "code": "tw",
+          "local": 24900,
+          "display": "NT$24,900",
+          "part": "MH304",
+          "at": "2026-12-11T23:46:03.155Z"
+        },
+        {
+          "code": "vn",
+          "local": 20999000,
+          "display": "20.999.000đ",
+          "part": "MH304",
+          "at": "2026-12-11T23:46:35.137Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T23:47:07.157Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "ipad",
+      "name": "iPad",
+      "category": "iPad",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-2022-hero-blue-wifi-select?wid=1200&hei=1200&fmt=png-alpha",
+      "variant": {
+        "id": "128gb-wi-fi-blue",
+        "label": "128GB · Wi-Fi · Blue"
+      },
+      "configurations": 24,
+      "prices": [
+        {
+          "code": "us",
+          "local": 449,
+          "display": "$449",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:47:15.011Z"
+        },
+        {
+          "code": "ae",
+          "local": 1899,
+          "display": "AED 1,899",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:47:31.312Z"
+        },
+        {
+          "code": "at",
+          "local": 499,
+          "display": "499 €",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:47:47.167Z"
+        },
+        {
+          "code": "au",
+          "local": 749,
+          "display": "A$749 ",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:48:03.145Z"
+        },
+        {
+          "code": "be",
+          "local": 509,
+          "display": "€ 509",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:48:19.269Z"
+        },
+        {
+          "code": "br",
+          "local": 5499,
+          "display": "R$ 5.499",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:48:35.283Z"
+        },
+        {
+          "code": "ca",
+          "local": 649,
+          "display": "$649",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:48:51.265Z"
+        },
+        {
+          "code": "ch",
+          "local": 429,
+          "display": "CHF 429.–",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:49:07.227Z"
+        },
+        {
+          "code": "cl",
+          "local": 574990,
+          "display": "$574.990",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:49:23.232Z"
+        },
+        {
+          "code": "cz",
+          "local": 11990,
+          "display": "11 990 Kč",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:49:39.344Z"
+        },
+        {
+          "code": "de",
+          "local": 499,
+          "display": "499 €",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:49:55.445Z"
+        },
+        {
+          "code": "dk",
+          "local": 3999,
+          "display": "3.999 kr.",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:50:11.401Z"
+        },
+        {
+          "code": "es",
+          "local": 499,
+          "display": "499 € ",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:50:27.346Z"
+        },
+        {
+          "code": "fi",
+          "local": 529,
+          "display": "529 €",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:50:43.508Z"
+        },
+        {
+          "code": "fr",
+          "local": 509,
+          "display": "509 €",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:50:59.480Z"
+        },
+        {
+          "code": "gb",
+          "local": 429,
+          "display": "£429",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:51:15.375Z"
+        },
+        {
+          "code": "hk",
+          "local": 3599,
+          "display": "HK$3,599",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:51:31.333Z"
+        },
+        {
+          "code": "hu",
+          "local": 209990,
+          "display": "209 990 Ft",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:51:47.332Z"
+        },
+        {
+          "code": "ie",
+          "local": 519,
+          "display": "€519",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:52:03.395Z"
+        },
+        {
+          "code": "in",
+          "local": 49900,
+          "display": "₹49900.00",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:52:19.384Z"
+        },
+        {
+          "code": "it",
+          "local": 509,
+          "display": "€ 509 ",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:52:35.545Z"
+        },
+        {
+          "code": "jp",
+          "local": 74800,
+          "display": "74,800円",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:52:51.703Z"
+        },
+        {
+          "code": "kr",
+          "local": 749000,
+          "display": "₩749,000",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:53:07.599Z"
+        },
+        {
+          "code": "lu",
+          "local": 492.17,
+          "display": "492,17 €",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:53:23.488Z"
+        },
+        {
+          "code": "mx",
+          "local": 10999,
+          "display": "$10,999",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:53:39.507Z"
+        },
+        {
+          "code": "my",
+          "local": 2049,
+          "display": "RM 2,049",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:53:55.477Z"
+        },
+        {
+          "code": "nl",
+          "local": 509,
+          "display": "€ 509",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:54:11.571Z"
+        },
+        {
+          "code": "no",
+          "local": 5990,
+          "display": "kr 5 990",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:54:27.521Z"
+        },
+        {
+          "code": "nz",
+          "local": 899,
+          "display": "NZ$899",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:54:43.485Z"
+        },
+        {
+          "code": "ph",
+          "local": 32990,
+          "display": "₱32,990",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:54:59.586Z"
+        },
+        {
+          "code": "pl",
+          "local": 2199,
+          "display": "2199 zł",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:55:15.551Z"
+        },
+        {
+          "code": "pt",
+          "local": 519,
+          "display": "519 €",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:55:31.530Z"
+        },
+        {
+          "code": "sa",
+          "local": 2099,
+          "display": "SAR 2,099",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:55:47.602Z"
+        },
+        {
+          "code": "se",
+          "local": 5795,
+          "display": "5 795 kr",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:56:03.737Z"
+        },
+        {
+          "code": "sg",
+          "local": 649,
+          "display": "S$649",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:56:19.611Z"
+        },
+        {
+          "code": "th",
+          "local": 16900,
+          "display": "฿16,900",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:56:35.781Z"
+        },
+        {
+          "code": "tr",
+          "local": 31999,
+          "display": "31.999 TL",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:56:51.672Z"
+        },
+        {
+          "code": "tw",
+          "local": 14900,
+          "display": "NT$14,900",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:57:07.677Z"
+        },
+        {
+          "code": "vn",
+          "local": 12790000,
+          "display": "12.790.000đ",
+          "part": "MD4A4",
+          "at": "2026-12-11T23:57:23.618Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T23:57:39.740Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "ipad-mini",
+      "name": "iPad mini",
+      "category": "iPad",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-mini-finish-select-wifi-midnight-202610?wid=1200&hei=1200&fmt=png-alpha",
+      "variant": {
+        "id": "128gb-standard-glass-wi-fi-midnight",
+        "label": "128GB · Standard glass · Wi-Fi · Midnight"
+      },
+      "configurations": 20,
+      "prices": [
+        {
+          "code": "us",
+          "local": 699,
+          "display": "$699",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:57:47.506Z"
+        },
+        {
+          "code": "ae",
+          "local": 2849,
+          "display": "AED 2,849",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:57:56.267Z"
+        },
+        {
+          "code": "at",
+          "local": 749,
+          "display": "749 €",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:58:03.881Z"
+        },
+        {
+          "code": "au",
+          "local": 1099,
+          "display": "A$1,099 ",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:58:12.064Z"
+        },
+        {
+          "code": "be",
+          "local": 759,
+          "display": "€ 759",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:58:20.021Z"
+        },
+        {
+          "code": "br",
+          "local": 8499,
+          "display": "R$ 8.499",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:58:27.813Z"
+        },
+        {
+          "code": "ca",
+          "local": 949,
+          "display": "$949",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:58:36.009Z"
+        },
+        {
+          "code": "ch",
+          "local": 679,
+          "display": "CHF 679.–",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:58:43.958Z"
+        },
+        {
+          "code": "cl",
+          "local": 899990,
+          "display": "$899.990",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:58:52.066Z"
+        },
+        {
+          "code": "cz",
+          "local": 19990,
+          "display": "19 990 Kč",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:59:00.376Z"
+        },
+        {
+          "code": "de",
+          "local": 749,
+          "display": "749 €",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:59:07.992Z"
+        },
+        {
+          "code": "dk",
+          "local": 6299,
+          "display": "6.299 kr.",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:59:16.121Z"
+        },
+        {
+          "code": "es",
+          "local": 749,
+          "display": "749 € ",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:59:23.913Z"
+        },
+        {
+          "code": "fi",
+          "local": 779,
+          "display": "779 €",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:59:32.236Z"
+        },
+        {
+          "code": "fr",
+          "local": 759,
+          "display": "759 €",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:59:39.956Z"
+        },
+        {
+          "code": "gb",
+          "local": 699,
+          "display": "£699",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:59:48.174Z"
+        },
+        {
+          "code": "hk",
+          "local": 5299,
+          "display": "HK$5,299",
+          "part": "MJ6F4",
+          "at": "2026-12-11T23:59:56.025Z"
+        },
+        {
+          "code": "hu",
+          "local": 329990,
+          "display": "329 990 Ft",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:00:03.977Z"
+        },
+        {
+          "code": "ie",
+          "local": 769,
+          "display": "€769",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:00:12.066Z"
+        },
+        {
+          "code": "in",
+          "local": 82900,
+          "display": "₹82900.00",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:00:19.979Z"
+        },
+        {
+          "code": "it",
+          "local": 759,
+          "display": "€ 759 ",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:00:28.475Z"
+        },
+        {
+          "code": "jp",
+          "local": 119800,
+          "display": "119,800円",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:00:36.196Z"
+        },
+        {
+          "code": "kr",
+          "local": 1149000,
+          "display": "₩1,149,000",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:00:44.019Z"
+        },
+        {
+          "code": "lu",
+          "local": 733.91,
+          "display": "733,91 €",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:00:52.050Z"
+        },
+        {
+          "code": "mx",
+          "local": 16999,
+          "display": "$16,999",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:01:00.171Z"
+        },
+        {
+          "code": "my",
+          "local": 2999,
+          "display": "RM 2,999",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:01:08.127Z"
+        },
+        {
+          "code": "nl",
+          "local": 759,
+          "display": "€ 759",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:01:16.178Z"
+        },
+        {
+          "code": "no",
+          "local": 8990,
+          "display": "kr 8 990",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:01:23.946Z"
+        },
+        {
+          "code": "nz",
+          "local": 1399,
+          "display": "NZ$1,399",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:01:32.230Z"
+        },
+        {
+          "code": "ph",
+          "local": 49990,
+          "display": "₱49,990",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:01:40.250Z"
+        },
+        {
+          "code": "pl",
+          "local": 3499,
+          "display": "3499 zł",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:01:48.522Z"
+        },
+        {
+          "code": "pt",
+          "local": 769,
+          "display": "769 €",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:01:56.165Z"
+        },
+        {
+          "code": "sa",
+          "local": 3299,
+          "display": "SAR 3,299",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:02:04.238Z"
+        },
+        {
+          "code": "se",
+          "local": 9295,
+          "display": "9 295 kr",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:02:12.304Z"
+        },
+        {
+          "code": "sg",
+          "local": 999,
+          "display": "S$999",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:02:20.098Z"
+        },
+        {
+          "code": "th",
+          "local": 24900,
+          "display": "฿24,900",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:02:28.312Z"
+        },
+        {
+          "code": "tr",
+          "local": 48999,
+          "display": "48.999 TL",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:02:36.321Z"
+        },
+        {
+          "code": "tw",
+          "local": 22900,
+          "display": "NT$22,900",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:02:44.498Z"
+        },
+        {
+          "code": "vn",
+          "local": 19499000,
+          "display": "19.499.000đ",
+          "part": "MJ6F4",
+          "at": "2026-12-12T00:02:52.518Z"
+        }
+      ],
+      "pricedAt": "2026-12-12T00:03:00.510Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "apple-watch",
+      "name": "Apple Watch Series 12",
+      "category": "Watch",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/s12-case-unselect-gallery-1-202609?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1788867936144",
+      "variant": {
+        "id": "42mm-aluminum-space-gray-gps",
+        "label": "42mm · Aluminum · Space Gray · GPS"
+      },
+      "configurations": 26,
+      "prices": [
+        {
+          "code": "us",
+          "local": 350,
+          "display": "$350",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:34:00.536Z"
+        },
+        {
+          "code": "ae",
+          "local": 1400,
+          "display": "AED 1,400",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:34:16.870Z"
+        },
+        {
+          "code": "at",
+          "local": 400,
+          "display": "400 €",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:34:32.685Z"
+        },
+        {
+          "code": "au",
+          "local": 570,
+          "display": "A$570 ",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:34:48.681Z"
+        },
+        {
+          "code": "be",
+          "local": 400,
+          "display": "€ 400",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:35:04.887Z"
+        },
+        {
+          "code": "ca",
+          "local": 490,
+          "display": "$490",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:45:37.037Z"
+        },
+        {
+          "code": "ch",
+          "local": 320,
+          "display": "CHF 320.–",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:45:53.316Z"
+        },
+        {
+          "code": "cl",
+          "local": 440000,
+          "display": "$440.000",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:46:09.271Z"
+        },
+        {
+          "code": "cz",
+          "local": 9700,
+          "display": "9 700 Kč",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:46:25.402Z"
+        },
+        {
+          "code": "de",
+          "local": 400,
+          "display": "400 €",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:46:41.180Z"
+        },
+        {
+          "code": "dk",
+          "local": 3100,
+          "display": "3.100 kr.",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:46:57.334Z"
+        },
+        {
+          "code": "es",
+          "local": 400,
+          "display": "400 € ",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:47:13.322Z"
+        },
+        {
+          "code": "fi",
+          "local": 420,
+          "display": "420 €",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:47:29.328Z"
+        },
+        {
+          "code": "fr",
+          "local": 400,
+          "display": "400 €",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:47:45.361Z"
+        },
+        {
+          "code": "gb",
+          "local": 320,
+          "display": "£320",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:48:01.266Z"
+        },
+        {
+          "code": "hk",
+          "local": 2820,
+          "display": "HK$2,820",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:48:17.454Z"
+        },
+        {
+          "code": "hu",
+          "local": 150000,
+          "display": "150 000 Ft",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:48:33.276Z"
+        },
+        {
+          "code": "ie",
+          "local": 400,
+          "display": "€400",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:48:49.326Z"
+        },
+        {
+          "code": "it",
+          "local": 410,
+          "display": "€ 410 ",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:59:22.724Z"
+        },
+        {
+          "code": "jp",
+          "local": 64000,
+          "display": "64,000円",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:59:37.791Z"
+        },
+        {
+          "code": "kr",
+          "local": 524000,
+          "display": "₩524,000",
+          "part": "MJFN4",
+          "at": "2026-12-11T19:59:53.851Z"
+        },
+        {
+          "code": "lu",
+          "local": 386.78,
+          "display": "386,78 €",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:00:09.897Z"
+        },
+        {
+          "code": "mx",
+          "local": 7900,
+          "display": "$7,900",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:00:33.655Z"
+        },
+        {
+          "code": "my",
+          "local": 1600,
+          "display": "RM 1,600",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:00:49.924Z"
+        },
+        {
+          "code": "nl",
+          "local": 400,
+          "display": "€ 400",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:01:06.045Z"
+        },
+        {
+          "code": "no",
+          "local": 4400,
+          "display": "kr 4 400",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:01:21.773Z"
+        },
+        {
+          "code": "nz",
+          "local": 660,
+          "display": "NZ$660",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:01:38.176Z"
+        },
+        {
+          "code": "ph",
+          "local": 26000,
+          "display": "₱26,000",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:01:53.948Z"
+        },
+        {
+          "code": "pl",
+          "local": 1700,
+          "display": "1700 zł",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:02:09.834Z"
+        },
+        {
+          "code": "pt",
+          "local": 410,
+          "display": "410 €",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:02:25.918Z"
+        },
+        {
+          "code": "sa",
+          "local": 1600,
+          "display": "SAR 1,600",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:02:41.978Z"
+        },
+        {
+          "code": "se",
+          "local": 4400,
+          "display": "4 400 kr",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:02:57.892Z"
+        },
+        {
+          "code": "sg",
+          "local": 530,
+          "display": "S$530",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:03:13.961Z"
+        },
+        {
+          "code": "th",
+          "local": 13100,
+          "display": "฿13,100",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:03:29.936Z"
+        },
+        {
+          "code": "tr",
+          "local": 25500,
+          "display": "25.500 TL",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:03:45.968Z"
+        },
+        {
+          "code": "tw",
+          "local": 12300,
+          "display": "NT$12,300",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:04:02.013Z"
+        },
+        {
+          "code": "vn",
+          "local": 10000000,
+          "display": "10.000.000đ",
+          "part": "MJFN4",
+          "at": "2026-12-11T20:04:18.020Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T20:04:34.055Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "apple-watch-se",
+      "name": "Apple Watch SE",
+      "category": "Watch",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/se-case-unselect-gallery-1-202609?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1786074163493",
+      "variant": {
+        "id": "40mm-aluminum-midnight-gps",
+        "label": "40mm · Aluminum · Midnight · GPS"
+      },
+      "configurations": 8,
+      "prices": [
+        {
+          "code": "us",
+          "local": 200,
+          "display": "$200",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:04:41.777Z"
+        },
+        {
+          "code": "ae",
+          "local": 800,
+          "display": "AED 800",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:04:50.023Z"
+        },
+        {
+          "code": "at",
+          "local": 220,
+          "display": "220 €",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:04:58.127Z"
+        },
+        {
+          "code": "au",
+          "local": 320,
+          "display": "A$320 ",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:05:06.210Z"
+        },
+        {
+          "code": "be",
+          "local": 220,
+          "display": "€ 220",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:05:14.433Z"
+        },
+        {
+          "code": "ca",
+          "local": 270,
+          "display": "$270",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:08:34.023Z"
+        },
+        {
+          "code": "ch",
+          "local": 180,
+          "display": "CHF 180.–",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:08:42.398Z"
+        },
+        {
+          "code": "cl",
+          "local": 240000,
+          "display": "$240.000",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:08:50.381Z"
+        },
+        {
+          "code": "cz",
+          "local": 4700,
+          "display": "4 700 Kč",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:08:58.423Z"
+        },
+        {
+          "code": "de",
+          "local": 220,
+          "display": "220 €",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:09:06.314Z"
+        },
+        {
+          "code": "dk",
+          "local": 1600,
+          "display": "1.600 kr.",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:09:14.265Z"
+        },
+        {
+          "code": "es",
+          "local": 220,
+          "display": "220 € ",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:09:22.208Z"
+        },
+        {
+          "code": "fi",
+          "local": 230,
+          "display": "230 €",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:09:30.285Z"
+        },
+        {
+          "code": "fr",
+          "local": 220,
+          "display": "220 €",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:09:38.231Z"
+        },
+        {
+          "code": "gb",
+          "local": 170,
+          "display": "£170",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:09:46.387Z"
+        },
+        {
+          "code": "hk",
+          "local": 1620,
+          "display": "HK$1,620",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:09:54.316Z"
+        },
+        {
+          "code": "hu",
+          "local": 80000,
+          "display": "80 000 Ft",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:10:02.506Z"
+        },
+        {
+          "code": "ie",
+          "local": 220,
+          "display": "€220",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:10:10.274Z"
+        },
+        {
+          "code": "it",
+          "local": 230,
+          "display": "€ 230 ",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:10:34.149Z"
+        },
+        {
+          "code": "jp",
+          "local": 34000,
+          "display": "34,000円",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:10:42.465Z"
+        },
+        {
+          "code": "kr",
+          "local": 294000,
+          "display": "₩294,000",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:10:50.595Z"
+        },
+        {
+          "code": "lu",
+          "local": 212.73,
+          "display": "212,73 €",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:10:58.483Z"
+        },
+        {
+          "code": "mx",
+          "local": 4400,
+          "display": "$4,400",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:11:15.371Z"
+        },
+        {
+          "code": "my",
+          "local": 850,
+          "display": "RM 850",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:11:22.596Z"
+        },
+        {
+          "code": "nl",
+          "local": 220,
+          "display": "€ 220",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:11:30.663Z"
+        },
+        {
+          "code": "no",
+          "local": 2400,
+          "display": "kr 2 400",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:11:38.304Z"
+        },
+        {
+          "code": "nz",
+          "local": 380,
+          "display": "NZ$380",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:11:46.359Z"
+        },
+        {
+          "code": "ph",
+          "local": 15000,
+          "display": "₱15,000",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:11:54.393Z"
+        },
+        {
+          "code": "pl",
+          "local": 900,
+          "display": "900 zł",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:12:02.237Z"
+        },
+        {
+          "code": "pt",
+          "local": 230,
+          "display": "230 €",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:12:10.373Z"
+        },
+        {
+          "code": "sa",
+          "local": 900,
+          "display": "SAR 900",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:12:18.424Z"
+        },
+        {
+          "code": "se",
+          "local": 2400,
+          "display": "2 400 kr",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:12:26.505Z"
+        },
+        {
+          "code": "sg",
+          "local": 280,
+          "display": "S$280",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:12:34.372Z"
+        },
+        {
+          "code": "th",
+          "local": 6700,
+          "display": "฿6,700",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:12:42.371Z"
+        },
+        {
+          "code": "tr",
+          "local": 14500,
+          "display": "14.500 TL",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:12:50.876Z"
+        },
+        {
+          "code": "tw",
+          "local": 6300,
+          "display": "NT$6,300",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:12:58.569Z"
+        },
+        {
+          "code": "vn",
+          "local": 5500000,
+          "display": "5.500.000đ",
+          "part": "MEHX4",
+          "at": "2026-12-11T20:13:06.562Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T20:13:14.561Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "apple-watch-ultra",
+      "name": "Apple Watch Ultra",
+      "category": "Watch",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ultra-case-unselect-gallery-1-202609?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1787876542337",
+      "variant": {
+        "id": "49mm-natural",
+        "label": "49mm · Natural"
+      },
+      "configurations": 2,
+      "prices": [
+        {
+          "code": "us",
+          "local": 700,
+          "display": "$700",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:13:22.222Z"
+        },
+        {
+          "code": "ae",
+          "local": 2800,
+          "display": "AED 2,800",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:13:30.214Z"
+        },
+        {
+          "code": "at",
+          "local": 800,
+          "display": "800 €",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:13:38.234Z"
+        },
+        {
+          "code": "au",
+          "local": 1180,
+          "display": "A$1,180 ",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:13:46.258Z"
+        },
+        {
+          "code": "be",
+          "local": 800,
+          "display": "€ 800",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:13:54.323Z"
+        },
+        {
+          "code": "ca",
+          "local": 970,
+          "display": "$970",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:14:50.195Z"
+        },
+        {
+          "code": "ch",
+          "local": 650,
+          "display": "CHF 650.–",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:14:58.330Z"
+        },
+        {
+          "code": "cl",
+          "local": 880000,
+          "display": "$880.000",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:15:06.332Z"
+        },
+        {
+          "code": "cz",
+          "local": 19200,
+          "display": "19 200 Kč",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:15:14.409Z"
+        },
+        {
+          "code": "de",
+          "local": 800,
+          "display": "800 €",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:15:22.350Z"
+        },
+        {
+          "code": "dk",
+          "local": 6150,
+          "display": "6.150 kr.",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:15:30.393Z"
+        },
+        {
+          "code": "es",
+          "local": 800,
+          "display": "800 € ",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:15:38.386Z"
+        },
+        {
+          "code": "fi",
+          "local": 830,
+          "display": "830 €",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:15:46.504Z"
+        },
+        {
+          "code": "fr",
+          "local": 800,
+          "display": "800 €",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:15:54.344Z"
+        },
+        {
+          "code": "gb",
+          "local": 650,
+          "display": "£650",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:16:02.363Z"
+        },
+        {
+          "code": "hk",
+          "local": 5720,
+          "display": "HK$5,720",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:16:10.366Z"
+        },
+        {
+          "code": "hu",
+          "local": 305000,
+          "display": "305 000 Ft",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:16:18.687Z"
+        },
+        {
+          "code": "ie",
+          "local": 800,
+          "display": "€800",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:16:26.411Z"
+        },
+        {
+          "code": "it",
+          "local": 810,
+          "display": "€ 810 ",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:17:22.428Z"
+        },
+        {
+          "code": "jp",
+          "local": 126000,
+          "display": "126,000円",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:17:30.482Z"
+        },
+        {
+          "code": "kr",
+          "local": 1104000,
+          "display": "₩1,104,000",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:17:38.522Z"
+        },
+        {
+          "code": "lu",
+          "local": 773.56,
+          "display": "773,56 €",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:17:46.548Z"
+        },
+        {
+          "code": "mx",
+          "local": 17650,
+          "display": "$17,650",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:17:54.441Z"
+        },
+        {
+          "code": "my",
+          "local": 3250,
+          "display": "RM 3,250",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:18:02.532Z"
+        },
+        {
+          "code": "nl",
+          "local": 800,
+          "display": "€ 800",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:18:10.526Z"
+        },
+        {
+          "code": "no",
+          "local": 9200,
+          "display": "kr 9 200",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:18:18.512Z"
+        },
+        {
+          "code": "nz",
+          "local": 1410,
+          "display": "NZ$1,410",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:18:26.494Z"
+        },
+        {
+          "code": "ph",
+          "local": 54000,
+          "display": "₱54,000",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:18:34.550Z"
+        },
+        {
+          "code": "pl",
+          "local": 3300,
+          "display": "3300 zł",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:18:42.573Z"
+        },
+        {
+          "code": "pt",
+          "local": 810,
+          "display": "810 €",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:18:50.894Z"
+        },
+        {
+          "code": "sa",
+          "local": 3200,
+          "display": "SAR 3,200",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:18:58.549Z"
+        },
+        {
+          "code": "se",
+          "local": 8800,
+          "display": "8 800 kr",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:19:06.503Z"
+        },
+        {
+          "code": "sg",
+          "local": 1060,
+          "display": "S$1,060",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:19:14.655Z"
+        },
+        {
+          "code": "th",
+          "local": 26100,
+          "display": "฿26,100",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:19:22.526Z"
+        },
+        {
+          "code": "tr",
+          "local": 71000,
+          "display": "71.000 TL",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:19:30.559Z"
+        },
+        {
+          "code": "tw",
+          "local": 24800,
+          "display": "NT$24,800",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:19:38.559Z"
+        },
+        {
+          "code": "vn",
+          "local": 21000000,
+          "display": "21.000.000đ",
+          "part": "MJCR4",
+          "at": "2026-12-11T20:19:46.581Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T20:19:54.662Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "apple-tv-4k",
+      "name": "Apple TV 4K",
+      "category": "TV & Home",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/apple-tv-4k-hero-select-202610?wid=1200&hei=1200&fmt=png-alpha",
+      "variant": {
+        "id": "",
+        "label": ""
+      },
+      "configurations": 1,
+      "prices": [
+        {
+          "code": "us",
+          "local": 299,
+          "display": "$299",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:20:02.601Z"
+        },
+        {
+          "code": "ae",
+          "local": 1199,
+          "display": "AED 1,199",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:20:10.649Z"
+        },
+        {
+          "code": "at",
+          "local": 349,
+          "display": "349 €",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:20:18.510Z"
+        },
+        {
+          "code": "au",
+          "local": 449,
+          "display": "A$449 ",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:20:26.513Z"
+        },
+        {
+          "code": "be",
+          "local": 349,
+          "display": "€ 349",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:20:34.570Z"
+        },
+        {
+          "code": "br",
+          "local": 3599,
+          "display": "R$ 3.599",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:20:42.545Z"
+        },
+        {
+          "code": "ca",
+          "local": 429,
+          "display": "$429",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:20:50.552Z"
+        },
+        {
+          "code": "ch",
+          "local": 299,
+          "display": "CHF 299.–",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:20:58.613Z"
+        },
+        {
+          "code": "cl",
+          "local": 359990,
+          "display": "$359.990",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:21:06.549Z"
+        },
+        {
+          "code": "cz",
+          "local": 7990,
+          "display": "7 990 Kč",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:21:14.663Z"
+        },
+        {
+          "code": "de",
+          "local": 349,
+          "display": "349 €",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:21:22.663Z"
+        },
+        {
+          "code": "dk",
+          "local": 2699,
+          "display": "2.699 kr.",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:21:30.609Z"
+        },
+        {
+          "code": "es",
+          "local": 349,
+          "display": "349 € ",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:21:38.629Z"
+        },
+        {
+          "code": "fi",
+          "local": 349,
+          "display": "349 €",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:21:46.586Z"
+        },
+        {
+          "code": "fr",
+          "local": 349,
+          "display": "349 €",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:21:54.676Z"
+        },
+        {
+          "code": "gb",
+          "local": 299,
+          "display": "£299",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:22:02.571Z"
+        },
+        {
+          "code": "hk",
+          "local": 2399,
+          "display": "HK$2,399",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:22:10.622Z"
+        },
+        {
+          "code": "hu",
+          "local": 129990,
+          "display": "129 990 Ft",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:22:18.750Z"
+        },
+        {
+          "code": "ie",
+          "local": 349,
+          "display": "€349",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:22:26.609Z"
+        },
+        {
+          "code": "in",
+          "local": 39900,
+          "display": "₹39900.00",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:22:34.615Z"
+        },
+        {
+          "code": "it",
+          "local": 349,
+          "display": "€ 349 ",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:22:42.660Z"
+        },
+        {
+          "code": "jp",
+          "local": 49800,
+          "display": "49,800円",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:22:50.813Z"
+        },
+        {
+          "code": "kr",
+          "local": 449000,
+          "display": "₩449,000",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:22:58.626Z"
+        },
+        {
+          "code": "lu",
+          "local": 337.46,
+          "display": "337,46 €",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:23:06.650Z"
+        },
+        {
+          "code": "mx",
+          "local": 6299,
+          "display": "$6,299",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:23:14.679Z"
+        },
+        {
+          "code": "my",
+          "local": 1349,
+          "display": "RM 1,349",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:23:22.675Z"
+        },
+        {
+          "code": "nl",
+          "local": 349,
+          "display": "€ 349",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:23:30.671Z"
+        },
+        {
+          "code": "no",
+          "local": 3790,
+          "display": "kr 3 790",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:23:38.702Z"
+        },
+        {
+          "code": "nz",
+          "local": 599,
+          "display": "NZ$599",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:23:46.675Z"
+        },
+        {
+          "code": "ph",
+          "local": 21990,
+          "display": "₱21,990",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:23:54.697Z"
+        },
+        {
+          "code": "pl",
+          "local": 1499,
+          "display": "1499 zł",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:24:02.916Z"
+        },
+        {
+          "code": "pt",
+          "local": 349,
+          "display": "349 €",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:24:10.656Z"
+        },
+        {
+          "code": "sa",
+          "local": 1349,
+          "display": "SAR 1,349",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:24:18.675Z"
+        },
+        {
+          "code": "se",
+          "local": 3995,
+          "display": "3 995 kr",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:24:26.703Z"
+        },
+        {
+          "code": "sg",
+          "local": 399,
+          "display": "S$399",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:24:34.728Z"
+        },
+        {
+          "code": "th",
+          "local": 10900,
+          "display": "฿10,900",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:24:42.690Z"
+        },
+        {
+          "code": "tr",
+          "local": 22499,
+          "display": "22.499 TL",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:24:50.700Z"
+        },
+        {
+          "code": "tw",
+          "local": 9900,
+          "display": "NT$9,900",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:24:59.013Z"
+        },
+        {
+          "code": "vn",
+          "local": 8799000,
+          "display": "8.799.000đ",
+          "part": "MLFF4",
+          "at": "2026-12-11T20:25:06.711Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T20:25:14.735Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "homepod",
+      "name": "HomePod",
+      "category": "TV & Home",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/homepod-select-midnight-202610?wid=1200&hei=1200&fmt=png-alpha",
+      "variant": {
+        "id": "midnight",
+        "label": "Midnight"
+      },
+      "configurations": 2,
+      "prices": [
+        {
+          "code": "us",
+          "local": 349,
+          "display": "$349",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:25:22.793Z"
+        },
+        {
+          "code": "at",
+          "local": 399,
+          "display": "399 €",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:25:46.883Z"
+        },
+        {
+          "code": "au",
+          "local": 549,
+          "display": "A$549 ",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:25:54.737Z"
+        },
+        {
+          "code": "be",
+          "local": 399,
+          "display": "€ 399",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:26:02.750Z"
+        },
+        {
+          "code": "ca",
+          "local": 479,
+          "display": "$479",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:26:27.013Z"
+        },
+        {
+          "code": "ch",
+          "local": 329,
+          "display": "CHF 329.–",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:26:34.784Z"
+        },
+        {
+          "code": "cl",
+          "local": 399990,
+          "display": "$399.990",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:26:42.766Z"
+        },
+        {
+          "code": "de",
+          "local": 399,
+          "display": "399 €",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:07.237Z"
+        },
+        {
+          "code": "dk",
+          "local": 2999,
+          "display": "2.999 kr.",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:14.811Z"
+        },
+        {
+          "code": "es",
+          "local": 399,
+          "display": "399 € ",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:22.860Z"
+        },
+        {
+          "code": "fi",
+          "local": 399,
+          "display": "399 €",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:30.827Z"
+        },
+        {
+          "code": "fr",
+          "local": 399,
+          "display": "399 €",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:38.805Z"
+        },
+        {
+          "code": "gb",
+          "local": 349,
+          "display": "£349",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:46.820Z"
+        },
+        {
+          "code": "hk",
+          "local": 2699,
+          "display": "HK$2,699",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:54.819Z"
+        },
+        {
+          "code": "ie",
+          "local": 399,
+          "display": "€399",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:28:22.015Z"
+        },
+        {
+          "code": "in",
+          "local": 44900,
+          "display": "₹44900.00",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:28:26.840Z"
+        },
+        {
+          "code": "it",
+          "local": 399,
+          "display": "€ 399 ",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:28:34.933Z"
+        },
+        {
+          "code": "jp",
+          "local": 59800,
+          "display": "59,800円",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:28:42.869Z"
+        },
+        {
+          "code": "lu",
+          "local": 385.81,
+          "display": "385,81 €",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:29:06.985Z"
+        },
+        {
+          "code": "mx",
+          "local": 7499,
+          "display": "$7,499",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:29:14.899Z"
+        },
+        {
+          "code": "my",
+          "local": 1499,
+          "display": "RM 1,499",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:29:22.953Z"
+        },
+        {
+          "code": "nl",
+          "local": 399,
+          "display": "€ 399",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:29:30.957Z"
+        },
+        {
+          "code": "no",
+          "local": 4490,
+          "display": "kr 4 490",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:29:38.918Z"
+        },
+        {
+          "code": "nz",
+          "local": 679,
+          "display": "NZ$679",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:29:47.058Z"
+        },
+        {
+          "code": "se",
+          "local": 4695,
+          "display": "4 695 kr",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:30:59.123Z"
+        },
+        {
+          "code": "sg",
+          "local": 499,
+          "display": "S$499",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:31:07.053Z"
+        },
+        {
+          "code": "th",
+          "local": 12900,
+          "display": "฿12,900",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:31:15.006Z"
+        },
+        {
+          "code": "tr",
+          "local": 22299,
+          "display": "22.299 TL",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:31:23.041Z"
+        },
+        {
+          "code": "tw",
+          "local": 10990,
+          "display": "NT$10,990",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:31:30.980Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T20:31:55.185Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "homepod-mini",
+      "name": "HomePod mini",
+      "category": "TV & Home",
+      "ready": true,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/homepod-mini-select-white-202610_FV1?wid=1200&hei=1200&fmt=png-alpha",
+      "variant": {
+        "id": "white",
+        "label": "White"
+      },
+      "configurations": 6,
+      "prices": [
+        {
+          "code": "us",
+          "local": 149,
+          "display": "$149",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:32:02.933Z"
+        },
+        {
+          "code": "at",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:32:27.485Z"
+        },
+        {
+          "code": "au",
+          "local": 229,
+          "display": "A$229 ",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:32:35.082Z"
+        },
+        {
+          "code": "be",
+          "local": 169,
+          "display": "€ 169",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:32:43.150Z"
+        },
+        {
+          "code": "ca",
+          "local": 199,
+          "display": "$199",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:33:07.463Z"
+        },
+        {
+          "code": "ch",
+          "local": 139,
+          "display": "CHF 139.–",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:33:15.081Z"
+        },
+        {
+          "code": "cl",
+          "local": 179990,
+          "display": "$179.990",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:33:23.163Z"
+        },
+        {
+          "code": "de",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:33:53.396Z"
+        },
+        {
+          "code": "dk",
+          "local": 1299,
+          "display": "1.299 kr.",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:33:55.178Z"
+        },
+        {
+          "code": "es",
+          "local": 169,
+          "display": "169 € ",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:34:03.132Z"
+        },
+        {
+          "code": "fi",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:34:11.191Z"
+        },
+        {
+          "code": "fr",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:34:19.143Z"
+        },
+        {
+          "code": "gb",
+          "local": 149,
+          "display": "£149",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:34:27.187Z"
+        },
+        {
+          "code": "hk",
+          "local": 1099,
+          "display": "HK$1,099",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:34:35.162Z"
+        },
+        {
+          "code": "ie",
+          "local": 169,
+          "display": "€169",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:34:59.229Z"
+        },
+        {
+          "code": "in",
+          "local": 18900,
+          "display": "₹18900.00",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:35:07.205Z"
+        },
+        {
+          "code": "it",
+          "local": 169,
+          "display": "€ 169 ",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:35:15.298Z"
+        },
+        {
+          "code": "jp",
+          "local": 24800,
+          "display": "24,800円",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:35:23.205Z"
+        },
+        {
+          "code": "lu",
+          "local": 163.41,
+          "display": "163,41 €",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:35:47.275Z"
+        },
+        {
+          "code": "mx",
+          "local": 2999,
+          "display": "$2,999",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:35:55.247Z"
+        },
+        {
+          "code": "my",
+          "local": 649,
+          "display": "RM 649",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:36:03.244Z"
+        },
+        {
+          "code": "nl",
+          "local": 169,
+          "display": "€ 169",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:36:11.308Z"
+        },
+        {
+          "code": "no",
+          "local": 1790,
+          "display": "kr 1 790",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:36:19.301Z"
+        },
+        {
+          "code": "nz",
+          "local": 299,
+          "display": "NZ$299",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:36:27.248Z"
+        },
+        {
+          "code": "se",
+          "local": 1895,
+          "display": "1 895 kr",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:37:39.369Z"
+        },
+        {
+          "code": "sg",
+          "local": 199,
+          "display": "S$199",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:37:47.299Z"
+        },
+        {
+          "code": "th",
+          "local": 5200,
+          "display": "฿5,200",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:37:55.397Z"
+        },
+        {
+          "code": "tr",
+          "local": 9999,
+          "display": "9.999 TL",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:38:03.554Z"
+        },
+        {
+          "code": "tw",
+          "local": 4790,
+          "display": "NT$4,790",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:38:11.379Z"
+        }
+      ],
+      "pricedAt": "2026-12-11T20:38:35.653Z",
+      "brand": "Apple",
+      "priceStatus": "collected"
+    },
+    {
+      "id": "samsung-galaxy-s26",
+      "name": "Galaxy S26",
+      "category": "Phones",
+      "brand": "Samsung",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "12gb-256gb",
+        "label": "12GB RAM · 256GB storage"
+      },
+      "prices": [],
+      "configurations": 2
+    },
+    {
+      "id": "samsung-galaxy-s26-plus",
+      "name": "Galaxy S26+",
+      "category": "Phones",
+      "brand": "Samsung",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "12gb-256gb",
+        "label": "12GB RAM · 256GB storage"
+      },
+      "prices": [],
+      "configurations": 2
+    },
+    {
+      "id": "samsung-galaxy-s26-ultra",
+      "name": "Galaxy S26 Ultra",
+      "category": "Phones",
+      "brand": "Samsung",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "12gb-256gb",
+        "label": "12GB RAM · 256GB storage"
+      },
+      "prices": [],
+      "configurations": 3
+    },
+    {
+      "id": "samsung-galaxy-z-fold8",
+      "name": "Galaxy Z Fold8",
+      "category": "Phones",
+      "brand": "Samsung",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "12gb-256gb",
+        "label": "12GB RAM · 256GB storage"
+      },
+      "prices": [],
+      "configurations": 3
+    },
+    {
+      "id": "samsung-galaxy-z-flip8",
+      "name": "Galaxy Z Flip8",
+      "category": "Phones",
+      "brand": "Samsung",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "12gb-256gb",
+        "label": "12GB RAM · 256GB storage"
+      },
+      "prices": [],
+      "configurations": 2
+    },
+    {
+      "id": "samsung-galaxy-a57-5g",
+      "name": "Galaxy A57 5G",
+      "category": "Phones",
+      "brand": "Samsung",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "8gb-256gb",
+        "label": "8GB RAM · 256GB storage"
+      },
+      "prices": [],
+      "configurations": 2
+    },
+    {
+      "id": "oneplus-15",
+      "name": "OnePlus 15",
+      "category": "Phones",
+      "brand": "OnePlus",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": "https://www.oneplus.in/content/dam/oneplus/2026/in/nav/OP15-sand.png",
+      "variant": {
+        "id": "12gb-256gb",
+        "label": "12GB RAM · 256GB storage"
+      },
+      "prices": [],
+      "configurations": 2
+    },
+    {
+      "id": "oneplus-15r",
+      "name": "OnePlus 15R",
+      "category": "Phones",
+      "brand": "OnePlus",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": "https://www.oneplus.in/content/dam/oneplus/2026/in/nav/OP15R-Mint-Breeze.png",
+      "variant": {
+        "id": "12gb-256gb",
+        "label": "12GB RAM · 256GB storage"
+      },
+      "prices": [],
+      "configurations": 2
+    },
+    {
+      "id": "oneplus-nord-6",
+      "name": "OnePlus Nord 6",
+      "category": "Phones",
+      "brand": "OnePlus",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": "https://www.oneplus.in/content/dam/oneplus/2026/product-station/oneplus-nord-6/nav/OnePlus_VW_Mint_296x296.png",
+      "variant": {
+        "id": "8gb-256gb",
+        "label": "8GB RAM · 256GB storage"
+      },
+      "prices": [],
+      "configurations": 2
+    },
+    {
+      "id": "oneplus-nord-ce6",
+      "name": "OnePlus Nord CE6",
+      "category": "Phones",
+      "brand": "OnePlus",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": "https://www.oneplus.in/content/dam/oneplus/2026/product-station/oneplus-nord-ce6/others/OnePlus_Prado_Mint_296x296_new.png",
+      "variant": {
+        "id": "8gb-128gb",
+        "label": "8GB RAM · 128GB storage"
+      },
+      "prices": [],
+      "configurations": 2
+    },
+    {
+      "id": "xiaomi-17-ultra",
+      "name": "Xiaomi 17 Ultra",
+      "category": "Phones",
+      "brand": "Xiaomi",
+      "ready": true,
+      "priceStatus": "collected",
+      "image": "https://i03.appmifile.com/752_item_in/22/07/2026/772b53ea261b248203ef7bb418f35dd0.png?width=200&height=200",
+      "variant": {
+        "id": "16gb-512gb-white",
+        "label": "16GB RAM · 512GB storage · White"
+      },
+      "prices": [
+        {
+          "code": "in",
+          "local": 139999,
+          "display": "₹139,999",
+          "part": "4224101017",
+          "url": "https://store.mi.com/in/item/3224101431",
+          "at": "2026-12-11T19:33:56.760Z",
+          "source": "Xiaomi India",
+          "availability": "in-stock",
+          "refundEligible": false,
+          "expiresAt": "2026-12-13T07:33:56.760Z"
+        }
+      ],
+      "configurations": 2,
+      "pricedAt": "2026-12-11T19:33:56.760Z"
+    },
+    {
+      "id": "xiaomi-17t",
+      "name": "Xiaomi 17T",
+      "category": "Phones",
+      "brand": "Xiaomi",
+      "ready": true,
+      "priceStatus": "collected",
+      "image": "https://i03.appmifile.com/487_item_in/11/08/2026/3f54595482fa53d636c8d0f9016effd7.png?width=200&height=200",
+      "variant": {
+        "id": "12gb-256gb-violet",
+        "label": "12GB RAM · 256GB storage · Violet"
+      },
+      "prices": [
+        {
+          "code": "in",
+          "local": 69999,
+          "display": "₹69,999",
+          "part": "4224101106",
+          "url": "https://store.mi.com/in/item/3224101583",
+          "at": "2026-12-11T19:33:56.760Z",
+          "source": "Xiaomi India",
+          "availability": "in-stock",
+          "refundEligible": false,
+          "expiresAt": "2026-12-13T07:33:56.760Z"
+        }
+      ],
+      "configurations": 3,
+      "pricedAt": "2026-12-11T19:33:56.760Z"
+    },
+    {
+      "id": "redmi-note-15-pro-plus-5g",
+      "name": "Redmi Note 15 Pro+ 5G",
+      "category": "Phones",
+      "brand": "Xiaomi",
+      "ready": true,
+      "priceStatus": "collected",
+      "image": "https://i03.appmifile.com/665_item_in/27/01/2026/2e82f70b1cd0d35cdfd2332ef540ecee.png?width=200&height=200",
+      "variant": {
+        "id": "8gb-256gb-carbon-black",
+        "label": "8GB RAM · 256GB storage · Carbon Black"
+      },
+      "prices": [
+        {
+          "code": "in",
+          "local": 39999,
+          "display": "₹39,999",
+          "part": "4224100960",
+          "url": "https://store.mi.com/in/item/3224101364",
+          "at": "2026-12-11T19:33:56.760Z",
+          "source": "Xiaomi India",
+          "availability": "in-stock",
+          "refundEligible": false,
+          "expiresAt": "2026-12-13T07:33:56.760Z"
+        }
+      ],
+      "configurations": 4,
+      "pricedAt": "2026-12-11T19:33:56.760Z"
+    },
+    {
+      "id": "redmi-note-17-pro-5g",
+      "name": "REDMI Note 17 Pro 5G",
+      "category": "Phones",
+      "brand": "Xiaomi",
+      "ready": true,
+      "priceStatus": "collected",
+      "image": "https://i03.appmifile.com/512_item_in/09/09/2026/9264e89398b285df73a0ef614863cd55.png?width=200&height=200",
+      "variant": {
+        "id": "8gb-128gb-cloud-blue",
+        "label": "8GB RAM · 128GB storage · Cloud Blue"
+      },
+      "prices": [
+        {
+          "code": "in",
+          "local": 40999,
+          "display": "₹40,999",
+          "part": "4224101186",
+          "url": "https://store.mi.com/in/item/3224101689",
+          "at": "2026-12-11T19:33:56.760Z",
+          "source": "Xiaomi India",
+          "availability": "in-stock",
+          "refundEligible": false,
+          "expiresAt": "2026-12-13T07:33:56.760Z"
+        }
+      ],
+      "configurations": 3,
+      "pricedAt": "2026-12-11T19:33:56.760Z"
+    },
+    {
+      "id": "redmi-note-17-pro-max-5g",
+      "name": "REDMI Note 17 Pro Max 5G",
+      "category": "Phones",
+      "brand": "Xiaomi",
+      "ready": true,
+      "priceStatus": "collected",
+      "image": "https://i03.appmifile.com/527_item_in/17/09/2026/a4f364543de0fb928ea7d4ad15a7f0f6.png?width=200&height=200",
+      "variant": {
+        "id": "8gb-256gb-secret-sunrise",
+        "label": "8GB RAM · 256GB storage · Secret Sunrise"
+      },
+      "prices": [
+        {
+          "code": "in",
+          "local": 52999,
+          "display": "₹52,999",
+          "part": "4224101193",
+          "url": "https://store.mi.com/in/item/3224101696",
+          "at": "2026-12-11T19:33:56.760Z",
+          "source": "Xiaomi India",
+          "availability": "in-stock",
+          "refundEligible": false,
+          "expiresAt": "2026-12-13T07:33:56.760Z"
+        }
+      ],
+      "configurations": 3,
+      "pricedAt": "2026-12-11T19:33:56.760Z"
+    },
+    {
+      "id": "redmi-note-17-5g",
+      "name": "REDMI Note 17 5G",
+      "category": "Phones",
+      "brand": "Xiaomi",
+      "ready": true,
+      "priceStatus": "collected",
+      "image": "https://i03.appmifile.com/641_item_in/28/07/2026/d9b574c20f0028534aa3cce75fda52d5.png?width=200&height=200",
+      "variant": {
+        "id": "6gb-128gb-arctic-blue",
+        "label": "6GB RAM · 128GB storage · Arctic Blue"
+      },
+      "prices": [
+        {
+          "code": "in",
+          "local": 30999,
+          "display": "₹30,999",
+          "part": "4224101142",
+          "url": "https://store.mi.com/in/item/3224101632",
+          "at": "2026-12-11T19:33:56.760Z",
+          "source": "Xiaomi India",
+          "availability": "in-stock",
+          "refundEligible": false,
+          "expiresAt": "2026-12-13T07:33:56.760Z"
+        }
+      ],
+      "configurations": 3,
+      "pricedAt": "2026-12-11T19:33:56.760Z"
+    },
+    {
+      "id": "poco-x8-pro",
+      "name": "POCO X8 Pro",
+      "category": "Phones",
+      "brand": "POCO",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": "https://i02.appmifile.com/332_operator_sg/06/03/2026/0ad119ed645050b492d6f231af016dd8.png",
+      "variant": {
+        "id": "8gb-256gb",
+        "label": "8GB RAM · 256GB storage"
+      },
+      "prices": [],
+      "configurations": 3
+    },
+    {
+      "id": "dell-14-plus-db14255",
+      "name": "Dell 14 Plus (DB14255)",
+      "category": "Laptops",
+      "brand": "Dell",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "ryzen-ai-5-340-16gb-512gb",
+        "label": "Ryzen AI 5 340 · 16GB · 512GB SSD"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "lenovo-thinkpad-x1-carbon-gen-13",
+      "name": "Lenovo ThinkPad X1 Carbon Gen 13 Aura Edition",
+      "category": "Laptops",
+      "brand": "Lenovo",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "21nx00f9us",
+        "label": "Core Ultra 7 255U · 32GB · 512GB SSD"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "hp-omnibook-ultra-14-kg0831nr",
+      "name": "HP OmniBook Ultra 14-kg0831nr",
+      "category": "Laptops",
+      "brand": "HP",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": "https://hp.widen.net/content/ihsigjyy8p/webp/ihsigjyy8p.png?color=ffffff00&dpi=72&h=430&w=573",
+      "variant": {
+        "id": "d9kl5ua-aba",
+        "label": "Snapdragon X2 Elite · 32GB · 1TB SSD"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "asus-zenbook-a14",
+      "name": "ASUS Zenbook A14 (UX3407QA)",
+      "category": "Laptops",
+      "brand": "ASUS",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": "https://dlcdnwebimgs.asus.com/gain/daf7ed78-fcec-4f54-82a6-db3204fdece3/",
+      "variant": {
+        "id": "ux3407qa-ps76",
+        "label": "Snapdragon X · 32GB · 1TB SSD"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "asus-rog-zephyrus-g14-2025",
+      "name": "ASUS ROG Zephyrus G14 (2025)",
+      "category": "Laptops",
+      "brand": "ASUS",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": "https://dlcdnwebimgs.asus.com/gain/1596FF79-B299-49DE-8BCF-9ABD2C884429/w250/fwebp",
+      "variant": {
+        "id": "ga403up-cs96",
+        "label": "Ryzen 9 270 · RTX 5070 · 32GB · 1TB SSD"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "microsoft-surface-laptop-13",
+      "name": "Microsoft Surface Laptop 13-inch (1st Edition)",
+      "category": "Laptops",
+      "brand": "Microsoft",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "snapdragon-x-plus-16gb-256gb-platinum",
+        "label": "Snapdragon X Plus · 16GB · 256GB · Platinum"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "samsung-galaxy-book5-pro-16",
+      "name": "Samsung Galaxy Book5 Pro 16-inch",
+      "category": "Laptops",
+      "brand": "Samsung",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "np960xha-kg1uk",
+        "label": "Core Ultra 7 256V · 16GB · 512GB SSD"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "acer-swift-go-14-sfg14-71",
+      "name": "Acer Swift Go 14 (SFG14-71-70BG)",
+      "category": "Laptops",
+      "brand": "Acer",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "nx-kf1si-007",
+        "label": "Core i7-13700H · 16GB · 1TB SSD"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "galaxy-tab-s11",
+      "name": "Galaxy Tab S11",
+      "category": "Tablets",
+      "brand": "Samsung",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "12gb-128gb-wifi-grey",
+        "label": "12GB / 128GB · Wi-Fi · Grey"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "oneplus-pad-3",
+      "name": "OnePlus Pad 3",
+      "category": "Tablets",
+      "brand": "OnePlus",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "12gb-256gb-wifi-storm-blue",
+        "label": "12GB / 256GB · Wi-Fi · Storm Blue"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "xiaomi-pad-8",
+      "name": "Xiaomi Pad 8",
+      "category": "Tablets",
+      "brand": "Xiaomi",
+      "ready": true,
+      "priceStatus": "collected",
+      "image": "https://i03.appmifile.com/142_item_in/05/03/2026/18dfcc022ecf260a72947c7d01eedbdf.png?width=200&height=200",
+      "variant": {
+        "id": "8gb-128gb-wifi-standard-grey",
+        "label": "8GB / 128GB · Wi-Fi · Standard · Graphite Grey"
+      },
+      "prices": [
+        {
+          "code": "in",
+          "local": 39999,
+          "display": "₹39,999",
+          "part": "4224101026",
+          "url": "https://store.mi.com/in/item/3224101440",
+          "at": "2026-12-11T19:33:58.206Z",
+          "source": "Xiaomi India",
+          "availability": "in-stock",
+          "refundEligible": false,
+          "expiresAt": "2026-12-13T07:33:58.206Z"
+        }
+      ],
+      "configurations": 1,
+      "pricedAt": "2026-12-11T19:33:58.206Z"
+    },
+    {
+      "id": "redmi-pad-2-pro",
+      "name": "Redmi Pad 2 Pro",
+      "category": "Tablets",
+      "brand": "Xiaomi",
+      "ready": true,
+      "priceStatus": "collected",
+      "image": "https://i03.appmifile.com/419_item_in/31/12/2025/b21e7d8e3579b4785e4604f2d3e86d18.png?width=200&height=200",
+      "variant": {
+        "id": "8gb-128gb-wifi-grey",
+        "label": "8GB / 128GB · Wi-Fi · Graphite Grey"
+      },
+      "prices": [
+        {
+          "code": "in",
+          "local": 29999,
+          "display": "₹29,999",
+          "part": "4224100927",
+          "url": "https://store.mi.com/in/item/3224101322",
+          "at": "2026-12-11T19:33:58.206Z",
+          "source": "Xiaomi India",
+          "availability": "in-stock",
+          "refundEligible": false,
+          "expiresAt": "2026-12-13T07:33:58.206Z"
+        }
+      ],
+      "configurations": 1,
+      "pricedAt": "2026-12-11T19:33:58.206Z"
+    },
+    {
+      "id": "redmi-pad-2-pro-5g",
+      "name": "Redmi Pad 2 Pro 5G",
+      "category": "Tablets",
+      "brand": "Xiaomi",
+      "ready": true,
+      "priceStatus": "collected",
+      "image": "https://i03.appmifile.com/949_item_in/31/12/2025/13bcb7a8a504f97a1e12d5c677a1c494.png?width=200&height=200",
+      "variant": {
+        "id": "8gb-128gb-5g-grey",
+        "label": "8GB / 128GB · Wi-Fi + 5G · Graphite Grey"
+      },
+      "prices": [
+        {
+          "code": "in",
+          "local": 32999,
+          "display": "₹32,999",
+          "part": "4224100917",
+          "url": "https://store.mi.com/in/item/3224101312",
+          "at": "2026-12-11T19:33:58.206Z",
+          "source": "Xiaomi India",
+          "availability": "in-stock",
+          "refundEligible": false,
+          "expiresAt": "2026-12-13T07:33:58.206Z"
+        }
+      ],
+      "configurations": 1,
+      "pricedAt": "2026-12-11T19:33:58.206Z"
+    },
+    {
+      "id": "lenovo-idea-tab-pro",
+      "name": "Idea Tab Pro",
+      "category": "Tablets",
+      "brand": "Lenovo",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "8gb-128gb-wifi",
+        "label": "8GB / 128GB · Wi-Fi"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "sony-wh-1000xm6",
+      "name": "WH-1000XM6",
+      "category": "Audio",
+      "brand": "Sony",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "black",
+        "label": "Black"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "bose-quietcomfort-ultra-headphones-2",
+      "name": "QuietComfort Ultra Headphones (2nd Gen)",
+      "category": "Audio",
+      "brand": "Bose",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": "https://assets.bosecreative.com/transform/dbd0f72b-d68f-4bef-9d38-88132ffa0048/QCUHII26-BoseBlack_SF_PDP_E-Comm_Gallery_1_1500x1120?format=avif&quality=95&io=width:816,height:667,transform:fit",
+      "variant": {
+        "id": "black",
+        "label": "Black"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "airpods-pro-3",
+      "name": "AirPods Pro 3",
+      "category": "Audio",
+      "brand": "Apple",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-pro-3-hero-select-202509?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1758077264484",
+      "variant": {
+        "id": "magsafe-usbc",
+        "label": "MagSafe Charging Case (USB-C)"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "galaxy-buds4-pro",
+      "name": "Galaxy Buds4 Pro",
+      "category": "Audio",
+      "brand": "Samsung",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "black",
+        "label": "Black"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "galaxy-watch8",
+      "name": "Galaxy Watch8",
+      "category": "Watches",
+      "brand": "Samsung",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "44mm-bluetooth-silver-white-ml",
+        "label": "44mm · Bluetooth · Silver · White Sport M/L"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "nintendo-switch-2",
+      "name": "Nintendo Switch 2",
+      "category": "Gaming",
+      "brand": "Nintendo",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": "https://assets.nintendo.com/image/upload/q_auto/f_auto/dpr_2.0//v1745278135/switch-2/tech-specs/switch-2-front.png",
+      "variant": {
+        "id": "256gb-standard",
+        "label": "256GB · Standard console"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "playstation-5-pro",
+      "name": "PlayStation 5 Pro",
+      "category": "Gaming",
+      "brand": "Sony",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": null,
+      "variant": {
+        "id": "2tb-standard-no-disc-drive",
+        "label": "2TB · Standard console · No disc drive"
+      },
+      "prices": [],
+      "configurations": 1
+    },
+    {
+      "id": "xbox-series-x",
+      "name": "Xbox Series X",
+      "category": "Gaming",
+      "brand": "Microsoft",
+      "ready": true,
+      "priceStatus": "pending",
+      "image": "https://cms-assets.xboxservices.com/assets/bc/40/bc40fdf3-85a6-4c36-af92-dca2d36fc7e5.png?n=642227_Hero-Gallery-0_A1_857x676.png",
+      "variant": {
+        "id": "1tb-disc-carbon-black",
+        "label": "1TB · Disc drive · Carbon Black"
+      },
+      "prices": [],
+      "configurations": 1
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "xiaomi-17-ultra",
+  "name": "Xiaomi 17 Ultra",
+  "category": "Phones",
+  "brand": "Xiaomi",
+  "image": "https://i03.appmifile.com/752_item_in/22/07/2026/772b53ea261b248203ef7bb418f35dd0.png?width=200&height=200",
+  "variants": [
+    {
+      "id": "16gb-512gb",
+      "label": "16GB RAM · 512GB storage",
+      "specs": {
+        "memory": "16GB",
+        "storage": "512GB",
+        "color": "unspecified"
+      },
+      "labels": {
+        "memory": "16GB RAM",
+        "storage": "512GB",
+        "color": "Not specified"
+      },
+      "prices": []
+    },
+    {
+      "id": "16gb-512gb-white",
+      "label": "16GB RAM · 512GB storage · White",
+      "specs": {
+        "memory": "16GB",
+        "storage": "512GB",
+        "color": "White"
+      },
+      "labels": {
+        "memory": "16GB RAM",
+        "storage": "512GB",
+        "color": "White"
+      },
+      "prices": [
+        {
+          "code": "in",
+          "local": 139999,
+          "display": "₹139,999",
+          "part": "4224101017",
+          "url": "https://store.mi.com/in/item/3224101431",
+          "at": "2026-12-11T19:33:56.760Z",
+          "source": "Xiaomi India",
+          "availability": "in-stock",
+          "refundEligible": false,
+          "expiresAt": "2026-12-13T07:33:56.760Z"
+        }
+      ],
+      "part": "4224101017",
+      "image": "https://i03.appmifile.com/752_item_in/22/07/2026/772b53ea261b248203ef7bb418f35dd0.png?width=200&height=200"
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "memory",
+      "name": "RAM",
+      "values": [
+        {
+          "key": "16GB",
+          "label": "16GB RAM"
+        }
+      ]
+    },
+    {
+      "key": "storage",
+      "name": "Storage",
+      "values": [
+        {
+          "key": "512GB",
+          "label": "512GB"
+        }
+      ]
+    },
+    {
+      "key": "color",
+      "name": "Color",
+      "values": [
+        {
+          "key": "unspecified",
+          "label": "Not specified"
+        },
+        {
+          "key": "White",
+          "label": "White"
+        }
+      ]
+    }
+  ],
+  "fixed": {
+    "Market": "India"
+  },
+  "defaultVariant": "16gb-512gb-white",
+  "pricedAt": "2026-12-11T19:33:56.760Z",
+  "failedStores": [],
+  "research": {
+    "checkedAt": "2026-10-31",
+    "sources": [
+      {
+        "label": "Xiaomi official India specifications",
+        "url": "https://www.mi.com/in/product/xiaomi-17-ultra/specs/",
+        "market": "in"
+      },
+      {
+        "label": "Xiaomi India store",
+        "url": "https://store.mi.com/in/products/448-0-0-0-0-1",
+        "market": "in"
+      }
+    ],
+    "note": "India-market RAM and storage combinations verified from the manufacturer. Regional availability and warranty may differ. Reference configurations do not specify a color; collected offers identify their exact color separately."
+  }
+}

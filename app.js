@@ -53,6 +53,7 @@ market.innerHTML = Object.entries(markets)
   .join('')
 market.onchange = () => {
   country = market.value
+  extra = 0
   render()
 }
 function money(n) {
@@ -62,7 +63,7 @@ function money(n) {
     .replace(/^\$/, currency === 'AUD' ? 'A$' : '$')
 }
 function sorted(prices) {
-  return quote(prices, refund)
+  return quote(prices, refund, 0, country)
 }
 function ranks(rows, limit = rows.length, combined = false) {
   const base = rows.find(([name]) => country === name)?.[1]
@@ -78,8 +79,8 @@ function ranks(rows, limit = rows.length, combined = false) {
         name +
         '</b><br><i>' +
         (combined
-          ? 'Combined estimate'
-          : r && refund
+          ? 'Bag total with costs'
+          : r && refund && name !== country
             ? '−' + r + '% tourist refund (est.)'
             : 'Listed price estimate') +
         '</i></div><div><b>' +
@@ -261,7 +262,7 @@ function filter() {
 const toggle = () =>
   '<label><input id="refund" type="checkbox" ' +
   (refund ? 'checked' : '') +
-  '>Include estimated tourist refunds</label>'
+  '>Estimate overseas tourist refunds</label>'
 function home() {
   main.innerHTML =
     '<section class="hero"><div class="feature"></div></section><section id="index"><small>Sample prices · 12 Dec 2026</small><div class="row"><h2>Explore the range.</h2><span class="spec">Compared with <b>' +
@@ -304,16 +305,77 @@ function home() {
       }),
   )
 }
+let destination = '',
+  fee = 0,
+  extra = 0
 function showBag() {
-  const entries = bag.map(configuration)
-  const rows = basket(
-    entries.map((e) => e.prices),
-    refund,
-  )
+  const entries = bag.map(configuration),
+    currency = markets[country][1]
+  const formatted = (n) =>
+    new Intl.NumberFormat('en-AU', {
+      style: 'currency',
+      currency,
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2,
+    })
+      .format(n / 100)
+      .replace(/^\$/, currency === 'AUD' ? 'A$' : '$')
+  const prices = entries.map((e) => e.prices)
+  function calculate() {
+    return compareBag(prices, country, refund, rates[currency], fee, extra)
+  }
+  const marketsWithPrices = calculate().filter((r) => r.name !== country)
+  if (!marketsWithPrices.some((x) => x.name === destination))
+    destination = marketsWithPrices[0]?.name || ''
   main.innerHTML = `<section class="list"><h2>Your bag.</h2><p>Compare the cost of buying these configurations in one market.</p>
-${entries.map(({ item, spec }, n) => `<div class="bagrow"><a href="#${bag[n]}"><b>${item.title}</b><br>${spec}</a><button data-remove="${n}">Remove</button></div>`).join('')}
-<a href="#index" class="btn">Explore products</a><div class="count">${toggle()}</div>
-${rows.length ? ranks(rows, rows.length, true) : entries.length ? 'No market has all these configurations.' : 'Add a configuration from a product page.'}</section>`
+ ${entries.map(({ item, spec }, n) => `<div class="bagrow"><a href="#${bag[n]}"><b>${item.title}</b><br>${spec}</a><button data-remove="${n}">Remove</button></div>`).join('')}
+ <a href="#index" class="btn">Explore products</a><div class="count">${toggle()}</div>
+ ${
+   destination
+     ? `<div class="compare"><h3>Is it worth buying overseas?</h3>
+ <div class="inputs"><label>Compare with<select id="target">${marketsWithPrices.map(({ name }) => `<option value="${name}" ${name === destination ? 'selected' : ''}>${markets[name][0]} ${name}</option>`).join('')}</select></label>
+ <label>Card fee (%)<input id="fee" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="${fee}"></label>
+ <label>Other costs (${currency})<input type="number" inputmode="decimal" id="extra" min="0" max="100000000" step="0.01" value="${extra}"></label></div>
+ <div id="comparison" aria-live="polite"></div><small>We apply the card fee to the estimated overseas subtotal after any refund. Add shipping, duties or other costs once per bag. Estimates in ${currency}.</small></div>`
+     : ''
+ }<div id="rankings"></div></section>`
+  function refresh() {
+    if (destination) {
+      if (!$('#fee').validity.valid || !$('#extra').validity.valid) {
+        $('#comparison').textContent =
+          'Check both costs. Use a fee from 0 to 100% and non-negative costs with up to two decimal places.'
+        $('#rankings').textContent = ''
+        return
+      }
+      destination = $('#target').value
+      fee = Number($('#fee').value)
+      extra = Number($('#extra').value)
+    }
+    const rows = calculate(),
+      home = rows.find((r) => r.name === country),
+      abroad = rows.find((r) => r.name === destination)
+    if (abroad) {
+      const saving = home?.total - abroad.total
+      $('#comparison').innerHTML =
+        `<strong>${!home ? 'No complete price for ' + country : saving === 0 ? 'Same total as ' + country : formatted(Math.abs(saving)) + (saving > 0 ? ' less' : ' more') + ' than ' + country}</strong>
+ <dl>${abroad.parts.map((part, i) => `<div><dt>${entries[i].item.title}</dt><dd>${formatted(part)}</dd></div>`).join('')}
+ <div><dt>Card fee</dt><dd>${formatted(abroad.conversion)}</dd></div>
+ <div><dt>Other costs</dt><dd>${formatted(abroad.costs)}</dd></div>
+ <div><dt>${destination}</dt><dd>${formatted(abroad.total)}</dd></div>
+ ${home ? `<div><dt>${country}</dt><dd>${formatted(home.total)}</dd></div>` : ''}</dl>`
+    }
+    $('#rankings').innerHTML = rows.length
+      ? ranks(
+          rows.map((r) => [r.name, r.total / 100 / rates[currency], 0]),
+          rows.length,
+          true,
+        )
+      : entries.length
+        ? 'No market has all these configurations.'
+        : 'Add a configuration from a product page.'
+  }
+  document.querySelectorAll('.inputs input,.inputs select').forEach((el) => (el.oninput = refresh))
+  refresh()
   document.querySelectorAll('[data-remove]').forEach(
     (b) =>
       (b.onclick = () => {
@@ -429,9 +491,10 @@ const compactMarket = matchMedia('(max-width:480px)')
 function labelMarkets() {
   for (const option of market.options) {
     const [flag, code] = markets[option.value]
-    option.textContent = compactMarket.matches && option.selected
-      ? flag + ' ' + code
-      : flag + ' ' + option.value + ' · ' + code
+    option.textContent =
+      compactMarket.matches && option.selected
+        ? flag + ' ' + code
+        : flag + ' ' + option.value + ' · ' + code
   }
 }
 compactMarket.addEventListener('change', labelMarkets)

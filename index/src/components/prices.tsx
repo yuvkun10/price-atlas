@@ -1,3 +1,4 @@
+import { photos } from '../photos';
 import { useEffect, useState } from 'react';
 import { rankPrices, taxNote } from '../pricing.ts';
 import { useMeta } from '../api';
@@ -31,7 +32,7 @@ export function usePriceClock(prices: Price[]) {
 }
 export function ago(iso?: string, now: number | null = null) {
   if (!iso) return 'not yet';
-  if (now === null) return new Date(iso).toLocaleDateString('en-GB', { timeZone: 'UTC' });
+  if (now === null) return new Date(iso).toLocaleDateString('en-AU', { timeZone: 'UTC' });
   const minutes = Math.max(0, Math.round((now - Date.parse(iso)) / 60_000));
   return minutes < 1
     ? 'just now'
@@ -39,12 +40,12 @@ export function ago(iso?: string, now: number | null = null) {
       ? `${minutes} min ago`
       : minutes < 2880
         ? `${Math.round(minutes / 60)} h ago`
-        : new Date(iso).toLocaleDateString('en-GB');
+        : new Date(iso).toLocaleDateString('en-AU');
 }
 // UTC until hydrated (stable prerendered markup), then the visitor's local time.
 export function fetchedAt(iso: string, now: number | null) {
   const d = new Date(iso);
-  if (now !== null) return d.toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
+  if (now !== null) return d.toLocaleString('en-AU', { dateStyle: 'medium', timeStyle: 'short' });
   // Built by hand: server and browser ICU data can format the same date differently.
   const month = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[d.getUTCMonth()];
   const time = [d.getUTCHours(), d.getUTCMinutes()].map((n) => String(n).padStart(2, '0'));
@@ -52,13 +53,19 @@ export function fetchedAt(iso: string, now: number | null) {
 }
 export function Art({
   name,
+  deviceId,
+  finish,
   image,
   eager = false,
 }: {
   name: string;
+  deviceId?: string;
+  finish?: string;
   image?: string | null;
   eager?: boolean;
 }) {
+  const item = deviceId ? photos[deviceId] : null;
+  if (item) image = item.finishes?.[finish?.toLowerCase().replaceAll(' ', '') || ''] || item.image;
   const [failed, setFailed] = useState<string>();
   return (
     <div className="product-art">
@@ -91,7 +98,7 @@ export function usePricing(prices: Price[] = noPrices) {
           currency,
           maximumFractionDigits: 0,
         }).format(usd * rates[currency])
-      : '—';
+      : '·';
   return { rows, base: rows.find((r) => r.code === country), money, stores, refund, country };
 }
 export function RefundToggle({ id }: { id: string }) {

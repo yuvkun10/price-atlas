@@ -5,7 +5,7 @@
   font-synthesis: none;
   --muted: #626970;
   --line: #e2e5e8;
-  --green: #24634e;
+  --green: #a64726;
   --surface: #fff;
   --surface-subtle: #eef0f2;
   --surface-green: #edf3f0;
@@ -111,7 +111,7 @@ header[data-compact="true"] .brand-icon {
   position: relative;
   align-items: center;
   justify-content: center;
-  background: #243f35;
+  background: #322e29;
   color: white;
   width: 36px;
   height: 36px;
@@ -246,7 +246,7 @@ h1 em {
   display: inline-flex;
   align-items: center;
   justify-content: space-between;
-  background: #243f35;
+  background: #322e29;
   color: white;
   border-radius: 10px;
   padding: 14px 20px;
@@ -361,7 +361,7 @@ h1 em {
   font-size: clamp(30px, 3.6vw, 50px);
   letter-spacing: -1.8px;
   line-height: 1.2;
-  color: #214e3c;
+  color: #9b4829;
   margin: 10px 0 8px;
   overflow-wrap: anywhere;
   font-variant-numeric: tabular-nums;
@@ -533,9 +533,9 @@ h1 em {
 .tab-highlight {
   position: absolute;
   inset: -1px;
-  border: 1px solid #243f35;
+  border: 1px solid #322e29;
   border-radius: inherit;
-  background: #243f35;
+  background: #322e29;
   pointer-events: none;
 }
 .tab-label {
@@ -735,7 +735,7 @@ h1 em {
 .country .base {
   display: inline-block;
   font-size: 10px;
-  color: #24634e;
+  color: #a64726;
   background: #eaf3ee;
   padding: 2px 5px;
   border-radius: 4px;
@@ -755,7 +755,7 @@ h1 em {
   font-variant-numeric: tabular-nums;
 }
 .price .saving {
-  color: #24634e;
+  color: #a64726;
 }
 .all-prices {
   display: flex;
@@ -881,14 +881,14 @@ footer p {
   line-height: 1.4;
 }
 .spec-button:hover {
-  border-color: #24634e;
-  color: #24634e;
+  border-color: #a64726;
+  color: #a64726;
 }
 .spec-button[aria-current="true"],
 .spec-button[aria-current="page"],
 .spec-button[aria-pressed="true"] {
-  background: #243f35;
-  border-color: #243f35;
+  background: #322e29;
+  border-color: #322e29;
   color: white;
 }
 .spec-button.shifts {
@@ -942,7 +942,7 @@ footer p {
   border-radius: 10px;
   padding: 14px;
   margin-top: 18px;
-  color: #214e3c;
+  color: #9b4829;
 }
 .savings-callout strong,
 .savings-callout span {
@@ -1265,4 +1265,149 @@ main:focus {
     animation: none !important;
     transition: none !important;
   }
+}
+
+:root {
+  --green: #a64726;
+  --line-green: #e3d5c9;
+  --surface-green: #f2ede6;
+  --surface-subtle: #f2f0e9;
+  --line: #e4e1d8;
+  --muted: #69665e;
+  color: #2c2b28;
+  background: #faf9f5;
+}
+h1,
+.brand,
+.deal-name {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: -0.05em;
+  font-weight: 400;
+}
+.basket-link {
+  font-weight: 550;
+  margin-right: 14px;
+  text-decoration: none;
+}
+@media (max-width: 480px) {
+  .basket-link {
+    margin-right: 7px;
+    font-size: 14px;
+  }
+  .header-inner .brand {
+    font-size: 19px;
+    white-space: nowrap;
+  }
+  .region-name {
+    display: none;
+  }
+}
+
+.deal-product .product-art {
+  width: clamp(95px, 12vw, 155px);
+  height: 110px;
+}
+.basket-link {
+  color: inherit;
+  white-space: nowrap;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+.add-config {
+  margin: 10px 0 15px;
+}
+.atlas-bag {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  max-height: 85dvh;
+  width: min(520px, 94vw);
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid var(--line);
+  background: #faf9f5;
+  color: #2c2b28;
+  border-radius: 24px;
+  box-shadow: 0 18px 72px #23180d26;
+  white-space: normal;
+  font-size: 15px;
+  overscroll-behavior: contain;
+}
+.atlas-bag::backdrop {
+  background: #19140f66;
+  backdrop-filter: blur(5px);
+}
+.bag-item,
+.bag-heading,
+.fee-pair {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.bag-item {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.bag-item b {
+  white-space: nowrap;
+}
+.bag-heading h2,
+.atlas-bag h3 {
+  font:
+    400 30px / 1.12 Georgia,
+    serif;
+  letter-spacing: -0.04em;
+  margin: 8px 0 14px;
+}
+.atlas-bag h3 {
+  font-size: 24px;
+  color: var(--green);
+  margin-top: 22px;
+}
+.atlas-bag button {
+  color: var(--green);
+  border: 0;
+  background: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+.bag-heading button {
+  font-size: 29px;
+  min-width: 40px;
+}
+.atlas-bag small {
+  display: block;
+  color: var(--muted);
+  margin: 6px 0;
+  line-height: 1.4;
+}
+.atlas-bag label {
+  display: block;
+  min-width: 0;
+  font-size: 14px;
+  margin: 14px 0 4px;
+}
+.atlas-bag input[type="number"],
+.atlas-bag select {
+  position: static;
+  opacity: 1;
+  display: block;
+  width: 100%;
+  height: 42px;
+  background: #fff;
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid #ded9d1;
+  border-radius: 10px;
+  margin-top: 5px;
+  color: inherit;
+  font-size: 16px;
+}
+.atlas-bag summary {
+  margin-top: 15px;
+  cursor: pointer;
+  font-weight: 600;
 }

@@ -1,0 +1,5156 @@
+{
+  "id": "macbook-pro",
+  "name": "MacBook Pro",
+  "category": "Mac",
+  "path": "buy-mac/macbook-pro",
+  "url": "https://www.apple.com/shop/buy-mac/macbook-pro",
+  "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-size-unselect-202610-gallery-1?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1791280429136",
+  "dimensions": [
+    {
+      "key": "size",
+      "name": "Size",
+      "values": [
+        {
+          "key": "14-inch",
+          "label": "14-inch"
+        },
+        {
+          "key": "16-inch",
+          "label": "16-inch"
+        }
+      ]
+    },
+    {
+      "key": "chip",
+      "name": "Chip",
+      "values": [
+        {
+          "key": "M5 Pro",
+          "label": "M5 Pro"
+        },
+        {
+          "key": "M5 Max",
+          "label": "M5 Max"
+        },
+        {
+          "key": "M6",
+          "label": "M6"
+        }
+      ]
+    },
+    {
+      "key": "cpu",
+      "name": "CPU",
+      "values": [
+        {
+          "key": "12-core",
+          "label": "12-core"
+        },
+        {
+          "key": "15-core",
+          "label": "15-core"
+        },
+        {
+          "key": "18-core",
+          "label": "18-core"
+        }
+      ]
+    },
+    {
+      "key": "gpu",
+      "name": "GPU",
+      "values": [
+        {
+          "key": "12-core",
+          "label": "12-core"
+        },
+        {
+          "key": "16-core",
+          "label": "16-core"
+        },
+        {
+          "key": "20-core",
+          "label": "20-core"
+        },
+        {
+          "key": "32-core",
+          "label": "32-core"
+        }
+      ]
+    },
+    {
+      "key": "memory",
+      "name": "Memory",
+      "values": [
+        {
+          "key": "16GB",
+          "label": "16GB"
+        },
+        {
+          "key": "24GB",
+          "label": "24GB"
+        },
+        {
+          "key": "32GB",
+          "label": "32GB"
+        },
+        {
+          "key": "36GB",
+          "label": "36GB"
+        }
+      ]
+    },
+    {
+      "key": "storage",
+      "name": "Storage",
+      "values": [
+        {
+          "key": "1TB",
+          "label": "1TB"
+        },
+        {
+          "key": "2TB",
+          "label": "2TB"
+        }
+      ]
+    },
+    {
+      "key": "display",
+      "name": "Display",
+      "values": [
+        {
+          "key": "Standard display",
+          "label": "Standard display"
+        },
+        {
+          "key": "Nano-texture display",
+          "label": "Nano-texture display"
+        }
+      ]
+    },
+    {
+      "key": "color",
+      "name": "Color",
+      "values": [
+        {
+          "key": "Space Black",
+          "label": "Space Black"
+        },
+        {
+          "key": "Silver",
+          "label": "Silver"
+        }
+      ]
+    }
+  ],
+  "fixed": {},
+  "variants": [
+    {
+      "id": "14-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-32-core-gpu-36gb-memory-2tb-storage",
+      "part": "MGDU4",
+      "specs": {
+        "size": "14-inch",
+        "chip": "M5 Max",
+        "cpu": "18-core",
+        "gpu": "32-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "36GB",
+        "storage": "2TB"
+      },
+      "labels": {
+        "size": "14-inch",
+        "chip": "M5 Max",
+        "cpu": "18-core",
+        "gpu": "32-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "36GB",
+        "storage": "2TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-spaceblack?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791280428475",
+      "name": "MacBook Pro, 14-inch, M5 Max Chip, 18-core CPU, 32-core GPU, Space Black, Standard display, 36GB memory, 2TB storage",
+      "label": "14-inch · M5 Max · 18-core · 32-core · Space Black · Standard display · 36GB · 2TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 4099,
+          "display": "$4099",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-32-core-gpu-36gb-memory-2tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 17799,
+          "display": "AED 17,799",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 4799,
+          "display": "4.799 €",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 6399,
+          "display": "A$6,399 ",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 4849,
+          "display": "€ 4.849",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 49999,
+          "display": "R$ 49.999",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 5799,
+          "display": "$5799",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 3899,
+          "display": "CHF 3899.–",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 4999990,
+          "display": "$4.999.990",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 119990,
+          "display": "119 990 Kč",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 4799,
+          "display": "4.799 €",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 38999,
+          "display": "38.999 kr.",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 4849,
+          "display": "4.849 € ",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 4949,
+          "display": "4 949 €",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 4799,
+          "display": "4 799 €",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 4099,
+          "display": "£4,099",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 32499,
+          "display": "HK$32,499",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 1899990,
+          "display": "1 899 990 Ft",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 4899,
+          "display": "€4,899",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 499900,
+          "display": "₹499900.00",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 4899,
+          "display": "€ 4.899 ",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 699800,
+          "display": "699,800円",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 6990000,
+          "display": "₩6,990,000",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 4688.7,
+          "display": "4 688,70 €",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 94999,
+          "display": "$94,999",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 17599,
+          "display": "RM 17,599",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 4849,
+          "display": "€ 4.849",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 55990,
+          "display": "kr 55 990",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 8199,
+          "display": "NZ$8,199",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 294990,
+          "display": "₱294,990",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 21499,
+          "display": "21 499 zł",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 4899,
+          "display": "4899 €",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 19999,
+          "display": "SAR 19,999",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 56995,
+          "display": "56 995 kr",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 5799,
+          "display": "S$5,799",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 144900,
+          "display": "฿144,900",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 289999,
+          "display": "289.999 TL",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 139900,
+          "display": "NT$139,900",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 112999000,
+          "display": "112.999.000đ",
+          "part": "MGDU4",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-32gb-memory-1tb-storage",
+      "part": "MHWV4",
+      "specs": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "32GB",
+        "storage": "1TB"
+      },
+      "labels": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "32GB",
+        "storage": "1TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-spaceblack?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791280428475",
+      "name": "MacBook Pro, 14-inch, M6 Chip, 12-core CPU, 12-core GPU, Space Black, Standard display, 32GB memory, 1TB storage",
+      "label": "14-inch · M6 · 12-core · 12-core · Space Black · Standard display · 32GB · 1TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 2399,
+          "display": "$2399",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-32gb-memory-1tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 10299,
+          "display": "AED 10,299",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 2739,
+          "display": "2.739 €",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 3799,
+          "display": "A$3,799 ",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 2769,
+          "display": "€ 2.769",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 29799,
+          "display": "R$ 29.799",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 3399,
+          "display": "$3399",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 2299,
+          "display": "CHF 2299.–",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 2979990,
+          "display": "$2.979.990",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 69990,
+          "display": "69 990 Kč",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 2739,
+          "display": "2.739 €",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 21999,
+          "display": "21.999 kr.",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 2769,
+          "display": "2.769 € ",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 2839,
+          "display": "2 839 €",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 2739,
+          "display": "2 739 €",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 2399,
+          "display": "£2,399",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 18999,
+          "display": "HK$18,999",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 1099990,
+          "display": "1 099 990 Ft",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 2789,
+          "display": "€2,789",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 287900,
+          "display": "₹287900.00",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 2789,
+          "display": "€ 2.789 ",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 411800,
+          "display": "411,800円",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 3970000,
+          "display": "₩3,970,000",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 2677.46,
+          "display": "2 677,46 €",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 54999,
+          "display": "$54,999",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 10099,
+          "display": "RM 10,099",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 2769,
+          "display": "€ 2.769",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 33490,
+          "display": "kr 33 490",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 4799,
+          "display": "NZ$4,799",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 170990,
+          "display": "₱170,990",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 12499,
+          "display": "12 499 zł",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 2789,
+          "display": "2789 €",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 11499,
+          "display": "SAR 11,499",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 32195,
+          "display": "32 195 kr",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 3299,
+          "display": "S$3,299",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 83900,
+          "display": "฿83,900",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 165999,
+          "display": "165.999 TL",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 78900,
+          "display": "NT$78,900",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 65999000,
+          "display": "65.999.000đ",
+          "part": "MHWV4",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "14-inch-silver-standard-display-apple-m5-max-chip-18-core-cpu-32-core-gpu-36gb-memory-2tb-storage",
+      "part": "MGDQ4",
+      "specs": {
+        "size": "14-inch",
+        "chip": "M5 Max",
+        "cpu": "18-core",
+        "gpu": "32-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "36GB",
+        "storage": "2TB"
+      },
+      "labels": {
+        "size": "14-inch",
+        "chip": "M5 Max",
+        "cpu": "18-core",
+        "gpu": "32-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "36GB",
+        "storage": "2TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-silver?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791280428366",
+      "name": "MacBook Pro, 14-inch, M5 Max Chip, 18-core CPU, 32-core GPU, Silver, Standard display, 36GB memory, 2TB storage",
+      "label": "14-inch · M5 Max · 18-core · 32-core · Silver · Standard display · 36GB · 2TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 4099,
+          "display": "$4099",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-silver-standard-display-apple-m5-max-chip-18-core-cpu-32-core-gpu-36gb-memory-2tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 17799,
+          "display": "AED 17,799",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 4799,
+          "display": "4.799 €",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 6399,
+          "display": "A$6,399 ",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 4849,
+          "display": "€ 4.849",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 49999,
+          "display": "R$ 49.999",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 5799,
+          "display": "$5799",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 3899,
+          "display": "CHF 3899.–",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 4999990,
+          "display": "$4.999.990",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 119990,
+          "display": "119 990 Kč",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 4799,
+          "display": "4.799 €",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 38999,
+          "display": "38.999 kr.",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 4849,
+          "display": "4.849 € ",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 4949,
+          "display": "4 949 €",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 4799,
+          "display": "4 799 €",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 4099,
+          "display": "£4,099",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 32499,
+          "display": "HK$32,499",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 1899990,
+          "display": "1 899 990 Ft",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 4899,
+          "display": "€4,899",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 499900,
+          "display": "₹499900.00",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 4899,
+          "display": "€ 4.899 ",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 699800,
+          "display": "699,800円",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 6990000,
+          "display": "₩6,990,000",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 4688.7,
+          "display": "4 688,70 €",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 94999,
+          "display": "$94,999",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 17599,
+          "display": "RM 17,599",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 4849,
+          "display": "€ 4.849",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 55990,
+          "display": "kr 55 990",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 8199,
+          "display": "NZ$8,199",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 294990,
+          "display": "₱294,990",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 21499,
+          "display": "21 499 zł",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 4899,
+          "display": "4899 €",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 19999,
+          "display": "SAR 19,999",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 56995,
+          "display": "56 995 kr",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 5799,
+          "display": "S$5,799",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 144900,
+          "display": "฿144,900",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 289999,
+          "display": "289.999 TL",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 139900,
+          "display": "NT$139,900",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 112999000,
+          "display": "112.999.000đ",
+          "part": "MGDQ4",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "14-inch-silver-standard-display-apple-m5-pro-chip-15-core-cpu-16-core-gpu-24gb-memory-1tb-storage",
+      "part": "MGDN4",
+      "specs": {
+        "size": "14-inch",
+        "chip": "M5 Pro",
+        "cpu": "15-core",
+        "gpu": "16-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "24GB",
+        "storage": "1TB"
+      },
+      "labels": {
+        "size": "14-inch",
+        "chip": "M5 Pro",
+        "cpu": "15-core",
+        "gpu": "16-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "24GB",
+        "storage": "1TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-silver?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791280428366",
+      "name": "MacBook Pro, 14-inch, M5 Pro Chip, 15-core CPU, 16-core GPU, Silver, Standard display, 24GB memory, 1TB storage",
+      "label": "14-inch · M5 Pro · 15-core · 16-core · Silver · Standard display · 24GB · 1TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 2499,
+          "display": "$2499",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-silver-standard-display-apple-m5-pro-chip-15-core-cpu-16-core-gpu-24gb-memory-1tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 10499,
+          "display": "AED 10,499",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 2899,
+          "display": "2.899 €",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 3999,
+          "display": "A$3,999 ",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 2949,
+          "display": "€ 2.949",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 30999,
+          "display": "R$ 30.999",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 3499,
+          "display": "$3499",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 2299,
+          "display": "CHF 2299.–",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 2999990,
+          "display": "$2.999.990",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 72990,
+          "display": "72 990 Kč",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 2899,
+          "display": "2.899 €",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 22999,
+          "display": "22.999 kr.",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 2949,
+          "display": "2.949 € ",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 3049,
+          "display": "3 049 €",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 2899,
+          "display": "2 899 €",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 2499,
+          "display": "£2,499",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 19999,
+          "display": "HK$19,999",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 1129990,
+          "display": "1 129 990 Ft",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 2999,
+          "display": "€2,999",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 299900,
+          "display": "₹299900.00",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 2999,
+          "display": "€ 2.999 ",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 429800,
+          "display": "429,800円",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 4190000,
+          "display": "₩4,190,000",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 2851.51,
+          "display": "2 851,51 €",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 54999,
+          "display": "$54,999",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 10299,
+          "display": "RM 10,299",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 2949,
+          "display": "€ 2.949",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 33990,
+          "display": "kr 33 990",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 4999,
+          "display": "NZ$4,999",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 179990,
+          "display": "₱179,990",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 12999,
+          "display": "12 999 zł",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 2999,
+          "display": "2999 €",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 11999,
+          "display": "SAR 11,999",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 34995,
+          "display": "34 995 kr",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 3499,
+          "display": "S$3,499",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 87900,
+          "display": "฿87,900",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 174999,
+          "display": "174.999 TL",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 84900,
+          "display": "NT$84,900",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 68999000,
+          "display": "68.999.000đ",
+          "part": "MGDN4",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "14-inch-silver-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-32gb-memory-1tb-storage",
+      "part": "MHWY4",
+      "specs": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "32GB",
+        "storage": "1TB"
+      },
+      "labels": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "32GB",
+        "storage": "1TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-silver?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791280428366",
+      "name": "MacBook Pro, 14-inch, M6 Chip, 12-core CPU, 12-core GPU, Silver, Standard display, 32GB memory, 1TB storage",
+      "label": "14-inch · M6 · 12-core · 12-core · Silver · Standard display · 32GB · 1TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 2399,
+          "display": "$2399",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-silver-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-32gb-memory-1tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 10299,
+          "display": "AED 10,299",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 2739,
+          "display": "2.739 €",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 3799,
+          "display": "A$3,799 ",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 2769,
+          "display": "€ 2.769",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 29799,
+          "display": "R$ 29.799",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 3399,
+          "display": "$3399",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 2299,
+          "display": "CHF 2299.–",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 2979990,
+          "display": "$2.979.990",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 69990,
+          "display": "69 990 Kč",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 2739,
+          "display": "2.739 €",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 21999,
+          "display": "21.999 kr.",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 2769,
+          "display": "2.769 € ",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 2839,
+          "display": "2 839 €",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 2739,
+          "display": "2 739 €",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 2399,
+          "display": "£2,399",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 18999,
+          "display": "HK$18,999",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 1099990,
+          "display": "1 099 990 Ft",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 2789,
+          "display": "€2,789",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 287900,
+          "display": "₹287900.00",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 2789,
+          "display": "€ 2.789 ",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 411800,
+          "display": "411,800円",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 3970000,
+          "display": "₩3,970,000",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 2677.46,
+          "display": "2 677,46 €",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 54999,
+          "display": "$54,999",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 10099,
+          "display": "RM 10,099",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 2769,
+          "display": "€ 2.769",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 33490,
+          "display": "kr 33 490",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 4799,
+          "display": "NZ$4,799",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 170990,
+          "display": "₱170,990",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 12499,
+          "display": "12 499 zł",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 2789,
+          "display": "2789 €",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 11499,
+          "display": "SAR 11,499",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 32195,
+          "display": "32 195 kr",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 3299,
+          "display": "S$3,299",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 83900,
+          "display": "฿83,900",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 165999,
+          "display": "165.999 TL",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 78900,
+          "display": "NT$78,900",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 65999000,
+          "display": "65.999.000đ",
+          "part": "MHWY4",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "16-inch-silver-standard-display-apple-m5-max-chip-18-core-cpu-32-core-gpu-36gb-memory-2tb-storage",
+      "part": "MGE74",
+      "specs": {
+        "size": "16-inch",
+        "chip": "M5 Max",
+        "cpu": "18-core",
+        "gpu": "32-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "36GB",
+        "storage": "2TB"
+      },
+      "labels": {
+        "size": "16-inch",
+        "chip": "M5 Max",
+        "cpu": "18-core",
+        "gpu": "32-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "36GB",
+        "storage": "2TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-16inch-silver?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791427324469",
+      "name": "MacBook Pro, 16-inch, M5 Max Chip, 18-core CPU, 32-core GPU, Silver, Standard display, 36GB memory, 2TB storage",
+      "label": "16-inch · M5 Max · 18-core · 32-core · Silver · Standard display · 36GB · 2TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 4399,
+          "display": "$4399",
+          "part": "MGE74",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/16-inch-silver-standard-display-apple-m5-max-chip-18-core-cpu-32-core-gpu-36gb-memory-2tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 18999,
+          "display": "AED 18,999",
+          "part": "MGE74",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 5099,
+          "display": "5.099 €",
+          "part": "MGE74",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 6999,
+          "display": "A$6,999 ",
+          "part": "MGE74",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 5149,
+          "display": "€ 5.149",
+          "part": "MGE74",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 53999,
+          "display": "R$ 53.999",
+          "part": "MGE74",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 5999,
+          "display": "$5999",
+          "part": "MGE74",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 4199,
+          "display": "CHF 4199.–",
+          "part": "MGE74",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 5399990,
+          "display": "$5.399.990",
+          "part": "MGE74",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 127990,
+          "display": "127 990 Kč",
+          "part": "MGE74",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 5099,
+          "display": "5.099 €",
+          "part": "MGE74",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 40999,
+          "display": "40.999 kr.",
+          "part": "MGE74",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 5149,
+          "display": "5.149 € ",
+          "part": "MGE74",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 5249,
+          "display": "5 249 €",
+          "part": "MGE74",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 5099,
+          "display": "5 099 €",
+          "part": "MGE74",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 4399,
+          "display": "£4,399",
+          "part": "MGE74",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 34999,
+          "display": "HK$34,999",
+          "part": "MGE74",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 1999990,
+          "display": "1 999 990 Ft",
+          "part": "MGE74",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 5199,
+          "display": "€5,199",
+          "part": "MGE74",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 539900,
+          "display": "₹539900.00",
+          "part": "MGE74",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 5199,
+          "display": "€ 5.199 ",
+          "part": "MGE74",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 749800,
+          "display": "749,800円",
+          "part": "MGE74",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 7490000,
+          "display": "₩7,490,000",
+          "part": "MGE74",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 4978.78,
+          "display": "4 978,78 €",
+          "part": "MGE74",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 99999,
+          "display": "$99,999",
+          "part": "MGE74",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 18499,
+          "display": "RM 18,499",
+          "part": "MGE74",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 5149,
+          "display": "€ 5.149",
+          "part": "MGE74",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 59990,
+          "display": "kr 59 990",
+          "part": "MGE74",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 8799,
+          "display": "NZ$8,799",
+          "part": "MGE74",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 309990,
+          "display": "₱309,990",
+          "part": "MGE74",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 22999,
+          "display": "22 999 zł",
+          "part": "MGE74",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 5199,
+          "display": "5199 €",
+          "part": "MGE74",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 20999,
+          "display": "SAR 20,999",
+          "part": "MGE74",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 60995,
+          "display": "60 995 kr",
+          "part": "MGE74",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 5999,
+          "display": "S$5,999",
+          "part": "MGE74",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 154900,
+          "display": "฿154,900",
+          "part": "MGE74",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 307999,
+          "display": "307.999 TL",
+          "part": "MGE74",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 144900,
+          "display": "NT$144,900",
+          "part": "MGE74",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 119999000,
+          "display": "119.999.000đ",
+          "part": "MGE74",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "14-inch-space-black-nano-texture-display-apple-m6-chip-12-core-cpu-12-core-gpu-16gb-memory-1tb-storage",
+      "part": "MJ2C4",
+      "specs": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Space Black",
+        "display": "Nano-texture display",
+        "memory": "16GB",
+        "storage": "1TB"
+      },
+      "labels": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Space Black",
+        "display": "Nano-texture display",
+        "memory": "16GB",
+        "storage": "1TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-spaceblack?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791280428475",
+      "name": "MacBook Pro, 14-inch, M6 Chip, 12-core CPU, 12-core GPU, Space Black, Nano-texture display, 16GB memory, 1TB storage",
+      "label": "14-inch · M6 · 12-core · 12-core · Space Black · Nano-texture display · 16GB · 1TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 2149,
+          "display": "$2149",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-nano-texture-display-apple-m6-chip-12-core-cpu-12-core-gpu-16gb-memory-1tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 9174,
+          "display": "AED 9,174",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 2464,
+          "display": "2.464 €",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 3424,
+          "display": "A$3,424 ",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 2494,
+          "display": "€ 2.494",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 26799,
+          "display": "R$ 26.799",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 3024,
+          "display": "$3024",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 2049,
+          "display": "CHF 2049.–",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 2464,
+          "display": "2.464 €",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 2494,
+          "display": "2.494 € ",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 2464,
+          "display": "2 464 €",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 2149,
+          "display": "£2,149",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 17124,
+          "display": "HK$17,124",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 257900,
+          "display": "₹257900.00",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 2514,
+          "display": "€ 2.514 ",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 366800,
+          "display": "366,800円",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 3545000,
+          "display": "₩3,545,000",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 48749,
+          "display": "$48,749",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 8974,
+          "display": "RM 8,974",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 2494,
+          "display": "€ 2.494",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 28945,
+          "display": "28 945 kr",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 2924,
+          "display": "S$2,924",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 75150,
+          "display": "฿75,150",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 148499,
+          "display": "148.499 TL",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 70150,
+          "display": "NT$70,150",
+          "part": "MJ2C4",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-16gb-memory-1tb-storage",
+      "part": "MHWT4",
+      "specs": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "16GB",
+        "storage": "1TB"
+      },
+      "labels": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "16GB",
+        "storage": "1TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-spaceblack?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791280428475",
+      "name": "MacBook Pro, 14-inch, M6 Chip, 12-core CPU, 12-core GPU, Space Black, Standard display, 16GB memory, 1TB storage",
+      "label": "14-inch · M6 · 12-core · 12-core · Space Black · Standard display · 16GB · 1TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 1999,
+          "display": "$1999",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-16gb-memory-1tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 8499,
+          "display": "AED 8,499",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 2299,
+          "display": "2.299 €",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 3199,
+          "display": "A$3,199 ",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 2329,
+          "display": "€ 2.329",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 24999,
+          "display": "R$ 24.999",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 2799,
+          "display": "$2799",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 1899,
+          "display": "CHF 1899.–",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 2499990,
+          "display": "$2.499.990",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 57990,
+          "display": "57 990 Kč",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 2299,
+          "display": "2.299 €",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 17999,
+          "display": "17.999 kr.",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 2329,
+          "display": "2.329 € ",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 2399,
+          "display": "2 399 €",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 2299,
+          "display": "2 299 €",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 1999,
+          "display": "£1,999",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 15999,
+          "display": "HK$15,999",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 899990,
+          "display": "899 990 Ft",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 2349,
+          "display": "€2,349",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 239900,
+          "display": "₹239900.00",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 2349,
+          "display": "€ 2.349 ",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 339800,
+          "display": "339,800円",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 3290000,
+          "display": "₩3,290,000",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 2252,
+          "display": "2 252 €",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 44999,
+          "display": "$44,999",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 8299,
+          "display": "RM 8,299",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 2329,
+          "display": "€ 2.329",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 27490,
+          "display": "kr 27 490",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 3999,
+          "display": "NZ$3,999",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 144990,
+          "display": "₱144,990",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 10499,
+          "display": "10 499 zł",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 2349,
+          "display": "2349 €",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 9499,
+          "display": "SAR 9,499",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 26995,
+          "display": "26 995 kr",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 2699,
+          "display": "S$2,699",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 69900,
+          "display": "฿69,900",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 137999,
+          "display": "137.999 TL",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 64900,
+          "display": "NT$64,900",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 54999000,
+          "display": "54.999.000đ",
+          "part": "MHWT4",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "16-inch-silver-standard-display-apple-m5-pro-chip-18-core-cpu-20-core-gpu-24gb-memory-1tb-storage",
+      "part": "MGE44",
+      "specs": {
+        "size": "16-inch",
+        "chip": "M5 Pro",
+        "cpu": "18-core",
+        "gpu": "20-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "24GB",
+        "storage": "1TB"
+      },
+      "labels": {
+        "size": "16-inch",
+        "chip": "M5 Pro",
+        "cpu": "18-core",
+        "gpu": "20-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "24GB",
+        "storage": "1TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-16inch-silver?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791427324469",
+      "name": "MacBook Pro, 16-inch, M5 Pro Chip, 18-core CPU, 20-core GPU, Silver, Standard display, 24GB memory, 1TB storage",
+      "label": "16-inch · M5 Pro · 18-core · 20-core · Silver · Standard display · 24GB · 1TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 2999,
+          "display": "$2999",
+          "part": "MGE44",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/16-inch-silver-standard-display-apple-m5-pro-chip-18-core-cpu-20-core-gpu-24gb-memory-1tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 12499,
+          "display": "AED 12,499",
+          "part": "MGE44",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 3399,
+          "display": "3.399 €",
+          "part": "MGE44",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 4799,
+          "display": "A$4,799 ",
+          "part": "MGE44",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 3449,
+          "display": "€ 3.449",
+          "part": "MGE44",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 37999,
+          "display": "R$ 37.999",
+          "part": "MGE44",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 4199,
+          "display": "$4199",
+          "part": "MGE44",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 2799,
+          "display": "CHF 2799.–",
+          "part": "MGE44",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 3649990,
+          "display": "$3.649.990",
+          "part": "MGE44",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 85990,
+          "display": "85 990 Kč",
+          "part": "MGE44",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 3399,
+          "display": "3.399 €",
+          "part": "MGE44",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 26999,
+          "display": "26.999 kr.",
+          "part": "MGE44",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 3449,
+          "display": "3.449 € ",
+          "part": "MGE44",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 3549,
+          "display": "3 549 €",
+          "part": "MGE44",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 3399,
+          "display": "3 399 €",
+          "part": "MGE44",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 2999,
+          "display": "£2,999",
+          "part": "MGE44",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 23999,
+          "display": "HK$23,999",
+          "part": "MGE44",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 1349990,
+          "display": "1 349 990 Ft",
+          "part": "MGE44",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 3499,
+          "display": "€3,499",
+          "part": "MGE44",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 359900,
+          "display": "₹359900.00",
+          "part": "MGE44",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 3499,
+          "display": "€ 3.499 ",
+          "part": "MGE44",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 519800,
+          "display": "519,800円",
+          "part": "MGE44",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 4990000,
+          "display": "₩4,990,000",
+          "part": "MGE44",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 3334.98,
+          "display": "3 334,98 €",
+          "part": "MGE44",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 67999,
+          "display": "$67,999",
+          "part": "MGE44",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 12499,
+          "display": "RM 12,499",
+          "part": "MGE44",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 3449,
+          "display": "€ 3.449",
+          "part": "MGE44",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 39990,
+          "display": "kr 39 990",
+          "part": "MGE44",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 5999,
+          "display": "NZ$5,999",
+          "part": "MGE44",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 214990,
+          "display": "₱214,990",
+          "part": "MGE44",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 15999,
+          "display": "15 999 zł",
+          "part": "MGE44",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 3499,
+          "display": "3499 €",
+          "part": "MGE44",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 13999,
+          "display": "SAR 13,999",
+          "part": "MGE44",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 41995,
+          "display": "41 995 kr",
+          "part": "MGE44",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 3999,
+          "display": "S$3,999",
+          "part": "MGE44",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 104900,
+          "display": "฿104,900",
+          "part": "MGE44",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 209999,
+          "display": "209.999 TL",
+          "part": "MGE44",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 99900,
+          "display": "NT$99,900",
+          "part": "MGE44",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 81999000,
+          "display": "81.999.000đ",
+          "part": "MGE44",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "14-inch-silver-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-24gb-memory-1tb-storage",
+      "part": "MHWX4",
+      "specs": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "24GB",
+        "storage": "1TB"
+      },
+      "labels": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "24GB",
+        "storage": "1TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-silver?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791280428366",
+      "name": "MacBook Pro, 14-inch, M6 Chip, 12-core CPU, 12-core GPU, Silver, Standard display, 24GB memory, 1TB storage",
+      "label": "14-inch · M6 · 12-core · 12-core · Silver · Standard display · 24GB · 1TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 2199,
+          "display": "$2199",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-silver-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-24gb-memory-1tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 9399,
+          "display": "AED 9,399",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 2519,
+          "display": "2.519 €",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 3499,
+          "display": "A$3,499 ",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 2549,
+          "display": "€ 2.549",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 27399,
+          "display": "R$ 27.399",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 3099,
+          "display": "$3099",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 2099,
+          "display": "CHF 2099.–",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 2739990,
+          "display": "$2.739.990",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 63990,
+          "display": "63 990 Kč",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 2519,
+          "display": "2.519 €",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 19999,
+          "display": "19.999 kr.",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 2549,
+          "display": "2.549 € ",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 2619,
+          "display": "2 619 €",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 2519,
+          "display": "2 519 €",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 2199,
+          "display": "£2,199",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 17499,
+          "display": "HK$17,499",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 999990,
+          "display": "999 990 Ft",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 2569,
+          "display": "€2,569",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 263900,
+          "display": "₹263900.00",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 2569,
+          "display": "€ 2.569 ",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 375800,
+          "display": "375,800円",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 3630000,
+          "display": "₩3,630,000",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 2464.73,
+          "display": "2 464,73 €",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 49999,
+          "display": "$49,999",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 9199,
+          "display": "RM 9,199",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 2549,
+          "display": "€ 2.549",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 30490,
+          "display": "kr 30 490",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 4399,
+          "display": "NZ$4,399",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 157990,
+          "display": "₱157,990",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 11499,
+          "display": "11 499 zł",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 2569,
+          "display": "2569 €",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 10499,
+          "display": "SAR 10,499",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 29595,
+          "display": "29 595 kr",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 2999,
+          "display": "S$2,999",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 76900,
+          "display": "฿76,900",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 151999,
+          "display": "151.999 TL",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 71900,
+          "display": "NT$71,900",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 60499000,
+          "display": "60.499.000đ",
+          "part": "MHWX4",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "14-inch-space-black-standard-display-apple-m5-pro-chip-15-core-cpu-16-core-gpu-24gb-memory-1tb-storage",
+      "part": "MGDR4",
+      "specs": {
+        "size": "14-inch",
+        "chip": "M5 Pro",
+        "cpu": "15-core",
+        "gpu": "16-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "24GB",
+        "storage": "1TB"
+      },
+      "labels": {
+        "size": "14-inch",
+        "chip": "M5 Pro",
+        "cpu": "15-core",
+        "gpu": "16-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "24GB",
+        "storage": "1TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-spaceblack?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791280428475",
+      "name": "MacBook Pro, 14-inch, M5 Pro Chip, 15-core CPU, 16-core GPU, Space Black, Standard display, 24GB memory, 1TB storage",
+      "label": "14-inch · M5 Pro · 15-core · 16-core · Space Black · Standard display · 24GB · 1TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 2499,
+          "display": "$2499",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m5-pro-chip-15-core-cpu-16-core-gpu-24gb-memory-1tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 10499,
+          "display": "AED 10,499",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 2899,
+          "display": "2.899 €",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 3999,
+          "display": "A$3,999 ",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 2949,
+          "display": "€ 2.949",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 30999,
+          "display": "R$ 30.999",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 3499,
+          "display": "$3499",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 2299,
+          "display": "CHF 2299.–",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 2999990,
+          "display": "$2.999.990",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 72990,
+          "display": "72 990 Kč",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 2899,
+          "display": "2.899 €",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 22999,
+          "display": "22.999 kr.",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 2949,
+          "display": "2.949 € ",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 3049,
+          "display": "3 049 €",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 2899,
+          "display": "2 899 €",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 2499,
+          "display": "£2,499",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 19999,
+          "display": "HK$19,999",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 1129990,
+          "display": "1 129 990 Ft",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 2999,
+          "display": "€2,999",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 299900,
+          "display": "₹299900.00",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 2999,
+          "display": "€ 2.999 ",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 429800,
+          "display": "429,800円",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 4190000,
+          "display": "₩4,190,000",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 2851.51,
+          "display": "2 851,51 €",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 54999,
+          "display": "$54,999",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 10299,
+          "display": "RM 10,299",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 2949,
+          "display": "€ 2.949",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 33990,
+          "display": "kr 33 990",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 4999,
+          "display": "NZ$4,999",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 179990,
+          "display": "₱179,990",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 12999,
+          "display": "12 999 zł",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 2999,
+          "display": "2999 €",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 11999,
+          "display": "SAR 11,999",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 34995,
+          "display": "34 995 kr",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 3499,
+          "display": "S$3,499",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 87900,
+          "display": "฿87,900",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 174999,
+          "display": "174.999 TL",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 84900,
+          "display": "NT$84,900",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 68999000,
+          "display": "68.999.000đ",
+          "part": "MGDR4",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "16-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-32-core-gpu-36gb-memory-2tb-storage",
+      "part": "MGED4",
+      "specs": {
+        "size": "16-inch",
+        "chip": "M5 Max",
+        "cpu": "18-core",
+        "gpu": "32-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "36GB",
+        "storage": "2TB"
+      },
+      "labels": {
+        "size": "16-inch",
+        "chip": "M5 Max",
+        "cpu": "18-core",
+        "gpu": "32-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "36GB",
+        "storage": "2TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-16inch-spaceblack?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791427324577",
+      "name": "MacBook Pro, 16-inch, M5 Max Chip, 18-core CPU, 32-core GPU, Space Black, Standard display, 36GB memory, 2TB storage",
+      "label": "16-inch · M5 Max · 18-core · 32-core · Space Black · Standard display · 36GB · 2TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 4399,
+          "display": "$4399",
+          "part": "MGED4",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/16-inch-space-black-standard-display-apple-m5-max-chip-18-core-cpu-32-core-gpu-36gb-memory-2tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 18999,
+          "display": "AED 18,999",
+          "part": "MGED4",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 5099,
+          "display": "5.099 €",
+          "part": "MGED4",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 6999,
+          "display": "A$6,999 ",
+          "part": "MGED4",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 5149,
+          "display": "€ 5.149",
+          "part": "MGED4",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 53999,
+          "display": "R$ 53.999",
+          "part": "MGED4",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 5999,
+          "display": "$5999",
+          "part": "MGED4",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 4199,
+          "display": "CHF 4199.–",
+          "part": "MGED4",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 5399990,
+          "display": "$5.399.990",
+          "part": "MGED4",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 127990,
+          "display": "127 990 Kč",
+          "part": "MGED4",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 5099,
+          "display": "5.099 €",
+          "part": "MGED4",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 40999,
+          "display": "40.999 kr.",
+          "part": "MGED4",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 5149,
+          "display": "5.149 € ",
+          "part": "MGED4",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 5249,
+          "display": "5 249 €",
+          "part": "MGED4",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 5099,
+          "display": "5 099 €",
+          "part": "MGED4",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 4399,
+          "display": "£4,399",
+          "part": "MGED4",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 34999,
+          "display": "HK$34,999",
+          "part": "MGED4",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 1999990,
+          "display": "1 999 990 Ft",
+          "part": "MGED4",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 5199,
+          "display": "€5,199",
+          "part": "MGED4",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 539900,
+          "display": "₹539900.00",
+          "part": "MGED4",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 5199,
+          "display": "€ 5.199 ",
+          "part": "MGED4",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 749800,
+          "display": "749,800円",
+          "part": "MGED4",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 7490000,
+          "display": "₩7,490,000",
+          "part": "MGED4",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 4978.78,
+          "display": "4 978,78 €",
+          "part": "MGED4",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 99999,
+          "display": "$99,999",
+          "part": "MGED4",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 18499,
+          "display": "RM 18,499",
+          "part": "MGED4",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 5149,
+          "display": "€ 5.149",
+          "part": "MGED4",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 59990,
+          "display": "kr 59 990",
+          "part": "MGED4",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 8799,
+          "display": "NZ$8,799",
+          "part": "MGED4",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 309990,
+          "display": "₱309,990",
+          "part": "MGED4",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 22999,
+          "display": "22 999 zł",
+          "part": "MGED4",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 5199,
+          "display": "5199 €",
+          "part": "MGED4",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 20999,
+          "display": "SAR 20,999",
+          "part": "MGED4",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 60995,
+          "display": "60 995 kr",
+          "part": "MGED4",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 5999,
+          "display": "S$5,999",
+          "part": "MGED4",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 154900,
+          "display": "฿154,900",
+          "part": "MGED4",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 307999,
+          "display": "307.999 TL",
+          "part": "MGED4",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 144900,
+          "display": "NT$144,900",
+          "part": "MGED4",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 119999000,
+          "display": "119.999.000đ",
+          "part": "MGED4",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "14-inch-silver-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-16gb-memory-1tb-storage",
+      "part": "MHWW4",
+      "specs": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "16GB",
+        "storage": "1TB"
+      },
+      "labels": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Silver",
+        "display": "Standard display",
+        "memory": "16GB",
+        "storage": "1TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-silver?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791280428366",
+      "name": "MacBook Pro, 14-inch, M6 Chip, 12-core CPU, 12-core GPU, Silver, Standard display, 16GB memory, 1TB storage",
+      "label": "14-inch · M6 · 12-core · 12-core · Silver · Standard display · 16GB · 1TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 1999,
+          "display": "$1999",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-silver-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-16gb-memory-1tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 8499,
+          "display": "AED 8,499",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 2299,
+          "display": "2.299 €",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 3199,
+          "display": "A$3,199 ",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 2329,
+          "display": "€ 2.329",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 24999,
+          "display": "R$ 24.999",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 2799,
+          "display": "$2799",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 1899,
+          "display": "CHF 1899.–",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 2499990,
+          "display": "$2.499.990",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 57990,
+          "display": "57 990 Kč",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 2299,
+          "display": "2.299 €",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 17999,
+          "display": "17.999 kr.",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 2329,
+          "display": "2.329 € ",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 2399,
+          "display": "2 399 €",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 2299,
+          "display": "2 299 €",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 1999,
+          "display": "£1,999",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 15999,
+          "display": "HK$15,999",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 899990,
+          "display": "899 990 Ft",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 2349,
+          "display": "€2,349",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 239900,
+          "display": "₹239900.00",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 2349,
+          "display": "€ 2.349 ",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 339800,
+          "display": "339,800円",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 3290000,
+          "display": "₩3,290,000",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 2252,
+          "display": "2 252 €",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 44999,
+          "display": "$44,999",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 8299,
+          "display": "RM 8,299",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 2329,
+          "display": "€ 2.329",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 27490,
+          "display": "kr 27 490",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 3999,
+          "display": "NZ$3,999",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 144990,
+          "display": "₱144,990",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 10499,
+          "display": "10 499 zł",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 2349,
+          "display": "2349 €",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 9499,
+          "display": "SAR 9,499",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 26995,
+          "display": "26 995 kr",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 2699,
+          "display": "S$2,699",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 69900,
+          "display": "฿69,900",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 137999,
+          "display": "137.999 TL",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 64900,
+          "display": "NT$64,900",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 54999000,
+          "display": "54.999.000đ",
+          "part": "MHWW4",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "16-inch-space-black-standard-display-apple-m5-pro-chip-18-core-cpu-20-core-gpu-24gb-memory-1tb-storage",
+      "part": "MGEA4",
+      "specs": {
+        "size": "16-inch",
+        "chip": "M5 Pro",
+        "cpu": "18-core",
+        "gpu": "20-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "24GB",
+        "storage": "1TB"
+      },
+      "labels": {
+        "size": "16-inch",
+        "chip": "M5 Pro",
+        "cpu": "18-core",
+        "gpu": "20-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "24GB",
+        "storage": "1TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-16inch-spaceblack?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791427324577",
+      "name": "MacBook Pro, 16-inch, M5 Pro Chip, 18-core CPU, 20-core GPU, Space Black, Standard display, 24GB memory, 1TB storage",
+      "label": "16-inch · M5 Pro · 18-core · 20-core · Space Black · Standard display · 24GB · 1TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 2999,
+          "display": "$2999",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/16-inch-space-black-standard-display-apple-m5-pro-chip-18-core-cpu-20-core-gpu-24gb-memory-1tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 12499,
+          "display": "AED 12,499",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 3399,
+          "display": "3.399 €",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 4799,
+          "display": "A$4,799 ",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 3449,
+          "display": "€ 3.449",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 37999,
+          "display": "R$ 37.999",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 4199,
+          "display": "$4199",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 2799,
+          "display": "CHF 2799.–",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 3649990,
+          "display": "$3.649.990",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 85990,
+          "display": "85 990 Kč",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 3399,
+          "display": "3.399 €",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 26999,
+          "display": "26.999 kr.",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 3449,
+          "display": "3.449 € ",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 3549,
+          "display": "3 549 €",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 3399,
+          "display": "3 399 €",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 2999,
+          "display": "£2,999",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 23999,
+          "display": "HK$23,999",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 1349990,
+          "display": "1 349 990 Ft",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 3499,
+          "display": "€3,499",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 359900,
+          "display": "₹359900.00",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 3499,
+          "display": "€ 3.499 ",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 519800,
+          "display": "519,800円",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 4990000,
+          "display": "₩4,990,000",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 3334.98,
+          "display": "3 334,98 €",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 67999,
+          "display": "$67,999",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 12499,
+          "display": "RM 12,499",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 3449,
+          "display": "€ 3.449",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 39990,
+          "display": "kr 39 990",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 5999,
+          "display": "NZ$5,999",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 214990,
+          "display": "₱214,990",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 15999,
+          "display": "15 999 zł",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 3499,
+          "display": "3499 €",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 13999,
+          "display": "SAR 13,999",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 41995,
+          "display": "41 995 kr",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 3999,
+          "display": "S$3,999",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 104900,
+          "display": "฿104,900",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 209999,
+          "display": "209.999 TL",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 99900,
+          "display": "NT$99,900",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 81999000,
+          "display": "81.999.000đ",
+          "part": "MGEA4",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    },
+    {
+      "id": "14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-24gb-memory-1tb-storage",
+      "part": "MHWU4",
+      "specs": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "24GB",
+        "storage": "1TB"
+      },
+      "labels": {
+        "size": "14-inch",
+        "chip": "M6",
+        "cpu": "12-core",
+        "gpu": "12-core",
+        "color": "Space Black",
+        "display": "Standard display",
+        "memory": "24GB",
+        "storage": "1TB"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mac-macbook-pro-specs-select-202610-14inch-spaceblack?wid=1200&hei=770&fmt=jpeg&qlt=90&.v=1791280428475",
+      "name": "MacBook Pro, 14-inch, M6 Chip, 12-core CPU, 12-core GPU, Space Black, Standard display, 24GB memory, 1TB storage",
+      "label": "14-inch · M6 · 12-core · 12-core · Space Black · Standard display · 24GB · 1TB",
+      "prices": [
+        {
+          "code": "us",
+          "local": 2199,
+          "display": "$2199",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:01:41.486Z",
+          "url": "https://www.apple.com/shop/buy-mac/macbook-pro/14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-24gb-memory-1tb-storage"
+        },
+        {
+          "code": "ae",
+          "local": 9399,
+          "display": "AED 9,399",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:01:48.556Z",
+          "url": "https://www.apple.com/ae/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "at",
+          "local": 2519,
+          "display": "2.519 €",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:01:56.252Z",
+          "url": "https://www.apple.com/at/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "au",
+          "local": 3499,
+          "display": "A$3,499 ",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:02:04.209Z",
+          "url": "https://www.apple.com/au/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "be",
+          "local": 2549,
+          "display": "€ 2.549",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:02:12.467Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "br",
+          "local": 27399,
+          "display": "R$ 27.399",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:02:20.301Z",
+          "url": "https://www.apple.com/br/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ca",
+          "local": 3099,
+          "display": "$3099",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:02:28.447Z",
+          "url": "https://www.apple.com/ca/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ch",
+          "local": 2099,
+          "display": "CHF 2099.–",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:02:36.409Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cl",
+          "local": 2739990,
+          "display": "$2.739.990",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:02:44.244Z",
+          "url": "https://www.apple.com/cl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "cz",
+          "local": 63990,
+          "display": "63 990 Kč",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:02:52.331Z",
+          "url": "https://www.apple.com/cz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "de",
+          "local": 2519,
+          "display": "2.519 €",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:03:00.325Z",
+          "url": "https://www.apple.com/de/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "dk",
+          "local": 19999,
+          "display": "19.999 kr.",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:03:08.334Z",
+          "url": "https://www.apple.com/dk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "es",
+          "local": 2549,
+          "display": "2.549 € ",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:03:16.271Z",
+          "url": "https://www.apple.com/es/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fi",
+          "local": 2619,
+          "display": "2 619 €",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:03:24.482Z",
+          "url": "https://www.apple.com/fi/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "fr",
+          "local": 2519,
+          "display": "2 519 €",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:03:32.371Z",
+          "url": "https://www.apple.com/fr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "gb",
+          "local": 2199,
+          "display": "£2,199",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:03:40.455Z",
+          "url": "https://www.apple.com/uk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hk",
+          "local": 17499,
+          "display": "HK$17,499",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:03:48.388Z",
+          "url": "https://www.apple.com/hk/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "hu",
+          "local": 999990,
+          "display": "999 990 Ft",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:03:56.335Z",
+          "url": "https://www.apple.com/hu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ie",
+          "local": 2569,
+          "display": "€2,569",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:04:04.399Z",
+          "url": "https://www.apple.com/ie/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "in",
+          "local": 263900,
+          "display": "₹263900.00",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:04:12.610Z",
+          "url": "https://www.apple.com/in/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "it",
+          "local": 2569,
+          "display": "€ 2.569 ",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:04:20.745Z",
+          "url": "https://www.apple.com/it/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "jp",
+          "local": 375800,
+          "display": "375,800円",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:04:28.777Z",
+          "url": "https://www.apple.com/jp/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "kr",
+          "local": 3630000,
+          "display": "₩3,630,000",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:04:36.388Z",
+          "url": "https://www.apple.com/kr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "lu",
+          "local": 2464.73,
+          "display": "2 464,73 €",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:04:44.419Z",
+          "url": "https://www.apple.com/lu/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "mx",
+          "local": 49999,
+          "display": "$49,999",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:04:52.432Z",
+          "url": "https://www.apple.com/mx/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "my",
+          "local": 9199,
+          "display": "RM 9,199",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:05:00.443Z",
+          "url": "https://www.apple.com/my/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nl",
+          "local": 2549,
+          "display": "€ 2.549",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:05:08.944Z",
+          "url": "https://www.apple.com/nl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "no",
+          "local": 30490,
+          "display": "kr 30 490",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:05:16.697Z",
+          "url": "https://www.apple.com/no/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "nz",
+          "local": 4399,
+          "display": "NZ$4,399",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:05:24.389Z",
+          "url": "https://www.apple.com/nz/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "ph",
+          "local": 157990,
+          "display": "₱157,990",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:05:32.464Z",
+          "url": "https://www.apple.com/ph/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pl",
+          "local": 11499,
+          "display": "11 499 zł",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:05:40.534Z",
+          "url": "https://www.apple.com/pl/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "pt",
+          "local": 2569,
+          "display": "2569 €",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:05:48.380Z",
+          "url": "https://www.apple.com/pt/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sa",
+          "local": 10499,
+          "display": "SAR 10,499",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:05:56.664Z",
+          "url": "https://www.apple.com/sa-en/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "se",
+          "local": 29595,
+          "display": "29 595 kr",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:06:04.480Z",
+          "url": "https://www.apple.com/se/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "sg",
+          "local": 2999,
+          "display": "S$2,999",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:06:12.451Z",
+          "url": "https://www.apple.com/sg/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "th",
+          "local": 76900,
+          "display": "฿76,900",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:06:20.506Z",
+          "url": "https://www.apple.com/th/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tr",
+          "local": 151999,
+          "display": "151.999 TL",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:06:28.731Z",
+          "url": "https://www.apple.com/tr/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "tw",
+          "local": 71900,
+          "display": "NT$71,900",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:06:36.600Z",
+          "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro"
+        },
+        {
+          "code": "vn",
+          "local": 60499000,
+          "display": "60.499.000đ",
+          "part": "MHWU4",
+          "at": "2026-12-11T21:06:44.613Z",
+          "url": "https://www.apple.com/vn/shop/buy-mac/macbook-pro"
+        }
+      ]
+    }
+  ],
+  "discoveredAt": "2026-12-11T21:01:41.486Z",
+  "defaultVariant": "14-inch-space-black-standard-display-apple-m6-chip-12-core-cpu-12-core-gpu-16gb-memory-1tb-storage",
+  "pricedAt": "2026-12-11T21:06:52.737Z",
+  "failedStores": []
+}

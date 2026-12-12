@@ -40,14 +40,14 @@ export async function fetchData() {
   }
   if (
     process.env.DATA_SOURCE === 'local' ||
-    (!process.env.VERCEL && existsSync(join(directory, 'index.json')))
+    (process.env.DATA_SOURCE !== 'remote' && existsSync(join(directory, 'index.json')))
   ) {
     if (!existsSync(join(directory, 'index.json'))) await emptyData(directory);
     console.log('Using local published data.');
     return;
   }
-  const owner = process.env.VERCEL_GIT_REPO_OWNER || 'yc-codes';
-  const repo = process.env.VERCEL_GIT_REPO_SLUG || 'the-device-index';
+  const owner = process.env.VERCEL_GIT_REPO_OWNER || 'yuvkun10';
+  const repo = process.env.VERCEL_GIT_REPO_SLUG || 'price-atlas';
   const temporary = await mkdtemp(join(tmpdir(), 'apple-data-'));
   try {
     const source = join(temporary, 'data');

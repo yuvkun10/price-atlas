@@ -1,10 +1,10 @@
 export const site = {
-  name: 'The Device Index',
+  name: 'Price Atlas',
   tagline: 'Global tech prices, compared.',
-  title: 'The Device Index — Global tech prices, compared.',
+  title: 'Price Atlas · Global tech prices, compared.',
   description:
     'Explore laptops, phones, tablets, audio, watches and gaming devices across brands. Compare collected regional prices for the same configuration in your currency.',
-  preferencesKey: 'device-index-preferences',
+  preferencesKey: 'price-atlas-preferences',
 };
 
 // Legacy Apple snapshots retain their category labels and URLs during the expansion.

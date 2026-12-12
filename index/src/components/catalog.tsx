@@ -1,61 +1,84 @@
-import { forwardRef, useId, useRef, useState } from 'react';
-import { AnimatePresence, LayoutGroup, motion, useIsPresent, useReducedMotion } from 'motion/react';
-import { useListing, useMeta } from '../api';
-import { IndexLink, flag, usePreferences } from './layout';
-import { Art, PriceRows, RefundToggle, usePricing } from './prices';
-import { Deals } from './deals';
-import type { Summary } from '../types';
-import { artwork } from '../../server/families';
-import { productCategories, productCategory } from '../brand';
-const Card = forwardRef<HTMLElement, { product: Summary }>(function Card({ product: p }, ref) {
+import { forwardRef, useId, useRef, useState } from "react";
+import {
+  AnimatePresence,
+  LayoutGroup,
+  motion,
+  useIsPresent,
+  useReducedMotion,
+} from "motion/react";
+import { useListing, useMeta } from "../api";
+import { IndexLink, flag, usePreferences } from "./layout";
+import { Art, PriceRows, RefundToggle, usePricing } from "./prices";
+import { Deals } from "./deals";
+import type { Summary } from "../types";
+import { artwork } from "../../server/families";
+import { productCategories, productCategory } from "../brand";
+const Card = forwardRef<HTMLElement, { product: Summary }>(function Card(
+  { product: p },
+  ref,
+) {
   const isPresent = useIsPresent();
   const reduceMotion = useReducedMotion();
   const { rows, money } = usePricing(p.prices);
   const hasPrices = !!p.prices?.length;
   const hasComparablePrices = rows.length > 0;
-  const path = `/products/${p.id}${p.variant ? '/' + p.variant.id : ''}`;
+  const path = `/products/${p.id}${p.variant ? "/" + p.variant.id : ""}`;
   return (
     <motion.article
       ref={ref}
-      layout={reduceMotion ? false : 'position'}
+      layout={reduceMotion ? false : "position"}
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0, transition: { duration: 0.12 } }}
-      transition={{ opacity: { duration: 0.18 }, layout: { duration: 0.28, ease: 'easeOut' } }}
+      transition={{
+        opacity: { duration: 0.18 },
+        layout: { duration: 0.28, ease: "easeOut" },
+      }}
       inert={!isPresent}
       aria-hidden={!isPresent || undefined}
-      className={`product-card${p.ready ? '' : ' loading-card'}`}
+      className={`product-card${p.ready ? "" : " loading-card"}`}
     >
       <IndexLink path={path} className="card-top" data-product={p.id}>
         <div>
           <span className="eyebrow">
-            {p.brand || 'Apple'} · {productCategory(p)}
-            {p.configurations ? ` · ${p.configurations} configurations` : ''}
+            {p.brand || "Apple"} · {productCategory(p)}
+            {p.configurations ? ` · ${p.configurations} configurations` : ""}
           </span>
           <h3>{p.name}</h3>
           <p title={p.variant?.label}>
             {p.variant
-              ? `${hasPrices ? 'From: ' : ''}${p.variant.label}`
-              : 'Awaiting the first price collection'}
+              ? `${hasPrices ? "From: " : ""}${p.variant.label}`
+              : "Awaiting the first price collection"}
           </p>
         </div>
         <span className="circle-arrow" aria-hidden="true">
           ↗
         </span>
       </IndexLink>
-      <Art name={p.name} image={p.image || artwork[p.id]} />
+      <Art
+        deviceId={p.id}
+        finish={p.variant?.label.split(" · ").at(-1)}
+        name={p.name}
+        image={p.image || artwork[p.id]}
+      />
       <div className="card-prices">
         {hasComparablePrices ? (
           <>
             <div className="card-meta">
-              <span>{rows.length === 1 ? 'CURRENT STORE PRICE' : 'LOWEST TRACKED PRICE'}</span>
-              <strong>{rows[0] ? money(rows[0].usd) : '—'}</strong>
+              <span>
+                {rows.length === 1
+                  ? "CURRENT STORE PRICE"
+                  : "LOWEST TRACKED PRICE"}
+              </span>
+              <strong>{rows[0] ? money(rows[0].usd) : "·"}</strong>
             </div>
             <PriceRows prices={p.prices || []} compact />
           </>
         ) : (
           <p className="price-pending">
-            {hasPrices || p.pricedAt ? 'Price update needed' : 'Prices coming soon'}
+            {hasPrices || p.pricedAt
+              ? "Price update needed"
+              : "Prices coming soon"}
           </p>
         )}
         <IndexLink path={path} className="all-prices">
@@ -64,8 +87,8 @@ const Card = forwardRef<HTMLElement, { product: Summary }>(function Card({ produ
               ? `View price in ${rows[0].store.name}`
               : `Compare ${rows.length} countries`
             : p.variant
-              ? 'View specifications'
-              : 'View product'}{' '}
+              ? "View specifications"
+              : "View product"}{" "}
           <span aria-hidden="true">→</span>
         </IndexLink>
       </div>
@@ -79,26 +102,32 @@ export function Catalog() {
   const listing = useListing();
   const { data: meta } = useMeta();
   const { country } = usePreferences();
-  const [filter, setFilter] = useState('All products'),
-    [brand, setBrand] = useState('All brands'),
-    [search, setSearch] = useState('');
+  const [filter, setFilter] = useState("All products"),
+    [brand, setBrand] = useState("All brands"),
+    [search, setSearch] = useState("");
   const countries = meta?.stores || [];
   const products = listing.data?.products || [];
-  const tracked = products.reduce((n, p) => n + (p.prices?.length ? p.configurations || 0 : 0), 0);
-  const brands = [...new Set(products.map((p) => p.brand || 'Apple'))].sort();
+  const tracked = products.reduce(
+    (n, p) => n + (p.prices?.length ? p.configurations || 0 : 0),
+    0,
+  );
+  const brands = [...new Set(products.map((p) => p.brand || "Apple"))].sort();
   const categories = productCategories(products);
   const visible = products.filter(
     (p) =>
-      (filter === 'All products' || productCategory(p) === filter) &&
-      (brand === 'All brands' || (p.brand || 'Apple') === brand) &&
-      `${p.brand || 'Apple'} ${p.name}`.toLowerCase().includes(search.trim().toLowerCase()),
+      (filter === "All products" || productCategory(p) === filter) &&
+      (brand === "All brands" || (p.brand || "Apple") === brand) &&
+      `${p.brand || "Apple"} ${p.name}`
+        .toLowerCase()
+        .includes(search.trim().toLowerCase()),
   );
   return (
     <>
       <section className="hero">
         <div>
           <div className="eyebrow">
-            <i className="live-dot" aria-hidden="true" /> GLOBAL TECH PRICES, COMPARED
+            <i className="live-dot" aria-hidden="true" /> AUSTRALIA / GLOBAL
+            PRICE COMPARISON
           </div>
           <h1>
             Same device.
@@ -106,10 +135,18 @@ export function Catalog() {
             Different <em>price.</em>
           </h1>
           <p>
-            Explore devices across brands. Compare collected prices in your currency. <br />
+            Explore devices across brands. Compare collected prices in your
+            currency. <br />
             The same configuration, wherever you buy.
           </p>
-          <a className="primary" href="#catalog">
+          <a
+            className="primary"
+            href="#catalog"
+            onClick={(event) => {
+              event.preventDefault();
+              document.getElementById("catalog")?.scrollIntoView();
+            }}
+          >
             Explore products <span aria-hidden="true">↘</span>
           </a>
         </div>
@@ -141,10 +178,11 @@ export function Catalog() {
             <h2>Find your next device.</h2>
           </div>
           <p>
-            Compared with{' '}
+            Compared with{" "}
             <strong>
-              {countries.find((c) => c.code === country)?.name || country.toUpperCase()}
-            </strong>{' '}
+              {countries.find((c) => c.code === country)?.name ||
+                country.toUpperCase()}
+            </strong>{" "}
             {flag(country)}
           </p>
         </div>
@@ -157,13 +195,13 @@ export function Catalog() {
                   key={c}
                   data-filter={c}
                   aria-pressed={filter === c}
-                  className={filter === c ? 'active' : ''}
+                  className={filter === c ? "active" : ""}
                   onClick={() => setFilter(c)}
                 >
                   {filter === c && (
                     <motion.span
                       className="tab-highlight"
-                      layoutId={reduceMotion ? undefined : 'category'}
+                      layoutId={reduceMotion ? undefined : "category"}
                       transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
                       aria-hidden="true"
                     />
@@ -210,9 +248,9 @@ export function Catalog() {
         </div>
         <div className="results-toolbar">
           <p className="results-count" role="status">
-            {visible.length} {visible.length === 1 ? 'product' : 'products'}
-            {filter !== 'All products' ? ` in ${filter}` : ''}
-            {brand !== 'All brands' ? ` · ${brand}` : ''}
+            {visible.length} {visible.length === 1 ? "product" : "products"}
+            {filter !== "All products" ? ` in ${filter}` : ""}
+            {brand !== "All brands" ? ` · ${brand}` : ""}
           </p>
           <RefundToggle id="catalog-refund" />
         </div>
@@ -233,9 +271,9 @@ export function Catalog() {
                   type="button"
                   className="reset-filters"
                   onClick={() => {
-                    setSearch('');
-                    setFilter('All products');
-                    setBrand('All brands');
+                    setSearch("");
+                    setFilter("All products");
+                    setBrand("All brands");
                     searchInput.current?.focus();
                   }}
                 >

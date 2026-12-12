@@ -1,7 +1,8 @@
+import { Bag } from './bag';
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import { Link, useLocation, useNavigate, useSearch } from '@tanstack/react-router';
 import { useMeta } from '../api';
-import { countryCurrencies, detectCountry, fallbackCountry } from '../region.ts';
+import { countryCurrencies } from '../region.ts';
 import type { Preferences } from '../types';
 import { stores } from '../../server/stores';
 import { site } from '../brand';
@@ -38,7 +39,7 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
   const revision = useRef(0);
   const current = useRef({ location, search });
   current.current = { location, search };
-  const country = selected?.country || 'us';
+  const country = selected?.country || 'au';
   const currency = selected?.currency || currencies[country];
   useEffect(() => {
     let cancelled = false;
@@ -61,9 +62,7 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
       void navigate({ to: current.current.location.pathname as '/', search: {}, replace: true });
     const preferred =
       initial.country || (saved.country && currencies[saved.country] ? saved.country : null);
-    const fallback = fallbackCountry(Intl.DateTimeFormat().resolvedOptions().timeZone, [
-      ...navigator.languages,
-    ]);
+    const fallback = 'au';
     const version = revision.current;
     const apply = (choice: string) => {
       if (cancelled || revision.current !== version) return;
@@ -75,11 +74,7 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
           currencies[choice],
       });
     };
-    if (preferred || initial.currency) apply(preferred || fallback);
-    else {
-      apply(fallback);
-      void detectCountry(fallback).then(apply);
-    }
+    apply(preferred || fallback);
     return () => {
       cancelled = true;
     };
@@ -149,7 +144,14 @@ export function Layout({ children }: { children: ReactNode }) {
   const countryName = countries.find((c) => c.code === country)?.name || country.toUpperCase();
   return (
     <>
-      <a className="skip-link" href="#main-content">
+      <a
+        className="skip-link"
+        href="#main-content"
+        onClick={(event) => {
+          event.preventDefault();
+          document.getElementById('main-content')?.focus();
+        }}
+      >
         Skip to content
       </a>
       <div className="header-space">
@@ -157,12 +159,13 @@ export function Layout({ children }: { children: ReactNode }) {
           <div className="header-inner">
             <IndexLink className="brand">
               <span className="brand-icon" aria-hidden="true">
-                d<span>↗</span>
+                P<span>↗</span>
               </span>
               {site.name}
               <span className="brand-period">.</span>
             </IndexLink>
             <nav aria-label="Preferences">
+              <Bag key={currency} />
               <div className="region-picker">
                 <div className="region-display" aria-hidden="true">
                   <span className="region-flag">{flag(country)}</span>
@@ -209,7 +212,7 @@ export function Layout({ children }: { children: ReactNode }) {
             Price coverage varies by product and country. Products awaiting prices are marked
             separately. Tax and tourist refunds are estimates; eligibility varies.{' '}
             {meta?.rates
-              ? `Exchange rates updated ${new Date(meta.rates.updated).toLocaleDateString('en-GB', { timeZone: 'UTC' })}.`
+              ? `Exchange rates updated ${new Date(meta.rates.updated).toLocaleDateString('en-AU', { timeZone: 'UTC' })}.`
               : 'Exchange rates have not been collected yet.'}{' '}
             Confirm the price, regional model and warranty with the seller before purchasing.
           </p>

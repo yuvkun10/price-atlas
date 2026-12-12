@@ -37,7 +37,7 @@ export const Route = createRootRoute({
   notFoundComponent: () => (
     <div className="boot">
       <h1>Page not found</h1>
-      <a href="/">Back to the index</a>
+      <a href="./index.html">Back to the index</a>
     </div>
   ),
   errorComponent: ({ reset }) => (
@@ -55,8 +55,18 @@ function Root() {
   useEffect(() => {
     router.invalidate();
   }, [router]);
+  if (import.meta.env.VITE_PORTFOLIO)
+    return (
+      <PreferencesProvider>
+        <MotionConfig reducedMotion="user">
+          <Layout>
+            <Outlet />
+          </Layout>
+        </MotionConfig>
+      </PreferencesProvider>
+    );
   return (
-    <html lang="en">
+    <html lang="en-AU">
       <head>
         <HeadContent />
       </head>

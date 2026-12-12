@@ -1,0 +1,1523 @@
+{
+  "id": "homepod-mini",
+  "name": "HomePod mini",
+  "category": "TV & Home",
+  "path": "buy-homepod/homepod-mini",
+  "url": "https://www.apple.com/shop/buy-homepod/homepod-mini",
+  "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/homepod-mini-og-image-202610?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1790352758848",
+  "dimensions": [
+    {
+      "key": "color",
+      "name": "Color",
+      "values": [
+        {
+          "key": "white",
+          "label": "White"
+        },
+        {
+          "key": "pink",
+          "label": "Pink"
+        },
+        {
+          "key": "blue",
+          "label": "Blue"
+        },
+        {
+          "key": "green",
+          "label": "Green"
+        },
+        {
+          "key": "midnight",
+          "label": "Midnight"
+        },
+        {
+          "key": "product_red",
+          "label": "Red"
+        }
+      ]
+    }
+  ],
+  "fixed": {},
+  "variants": [
+    {
+      "id": "white",
+      "part": "MGHK4",
+      "specs": {
+        "color": "white"
+      },
+      "labels": {
+        "color": "White"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/homepod-mini-select-white-202610_FV1?wid=1200&hei=1200&fmt=png-alpha",
+      "label": "White",
+      "prices": [
+        {
+          "code": "us",
+          "local": 149,
+          "display": "$149",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:32:02.933Z",
+          "url": "https://www.apple.com/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "at",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:32:27.485Z",
+          "url": "https://www.apple.com/at/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "au",
+          "local": 229,
+          "display": "A$229 ",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:32:35.082Z",
+          "url": "https://www.apple.com/au/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "be",
+          "local": 169,
+          "display": "€ 169",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:32:43.150Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ca",
+          "local": 199,
+          "display": "$199",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:33:07.463Z",
+          "url": "https://www.apple.com/ca/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ch",
+          "local": 139,
+          "display": "CHF 139.–",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:33:15.081Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "cl",
+          "local": 179990,
+          "display": "$179.990",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:33:23.163Z",
+          "url": "https://www.apple.com/cl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "de",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:33:53.396Z",
+          "url": "https://www.apple.com/de/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "dk",
+          "local": 1299,
+          "display": "1.299 kr.",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:33:55.178Z",
+          "url": "https://www.apple.com/dk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "es",
+          "local": 169,
+          "display": "169 € ",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:34:03.132Z",
+          "url": "https://www.apple.com/es/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "fi",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:34:11.191Z",
+          "url": "https://www.apple.com/fi/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "fr",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:34:19.143Z",
+          "url": "https://www.apple.com/fr/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "gb",
+          "local": 149,
+          "display": "£149",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:34:27.187Z",
+          "url": "https://www.apple.com/uk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "hk",
+          "local": 1099,
+          "display": "HK$1,099",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:34:35.162Z",
+          "url": "https://www.apple.com/hk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ie",
+          "local": 169,
+          "display": "€169",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:34:59.229Z",
+          "url": "https://www.apple.com/ie/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "in",
+          "local": 18900,
+          "display": "₹18900.00",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:35:07.205Z",
+          "url": "https://www.apple.com/in/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "it",
+          "local": 169,
+          "display": "€ 169 ",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:35:15.298Z",
+          "url": "https://www.apple.com/it/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "jp",
+          "local": 24800,
+          "display": "24,800円",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:35:23.205Z",
+          "url": "https://www.apple.com/jp/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "lu",
+          "local": 163.41,
+          "display": "163,41 €",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:35:47.275Z",
+          "url": "https://www.apple.com/lu/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "mx",
+          "local": 2999,
+          "display": "$2,999",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:35:55.247Z",
+          "url": "https://www.apple.com/mx/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "my",
+          "local": 649,
+          "display": "RM 649",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:36:03.244Z",
+          "url": "https://www.apple.com/my/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "nl",
+          "local": 169,
+          "display": "€ 169",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:36:11.308Z",
+          "url": "https://www.apple.com/nl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "no",
+          "local": 1790,
+          "display": "kr 1 790",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:36:19.301Z",
+          "url": "https://www.apple.com/no/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "nz",
+          "local": 299,
+          "display": "NZ$299",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:36:27.248Z",
+          "url": "https://www.apple.com/nz/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "se",
+          "local": 1895,
+          "display": "1 895 kr",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:37:39.369Z",
+          "url": "https://www.apple.com/se/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "sg",
+          "local": 199,
+          "display": "S$199",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:37:47.299Z",
+          "url": "https://www.apple.com/sg/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "th",
+          "local": 5200,
+          "display": "฿5,200",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:37:55.397Z",
+          "url": "https://www.apple.com/th/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "tr",
+          "local": 9999,
+          "display": "9.999 TL",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:38:03.554Z",
+          "url": "https://www.apple.com/tr/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "tw",
+          "local": 4790,
+          "display": "NT$4,790",
+          "part": "MGHK4",
+          "at": "2026-12-11T20:38:11.379Z",
+          "url": "https://www.apple.com/tw/shop/buy-homepod/homepod-mini"
+        }
+      ]
+    },
+    {
+      "id": "pink",
+      "part": "MGKR4",
+      "specs": {
+        "color": "pink"
+      },
+      "labels": {
+        "color": "Pink"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/homepod-mini-select-pink-202610_FV1?wid=1200&hei=1200&fmt=png-alpha",
+      "label": "Pink",
+      "prices": [
+        {
+          "code": "us",
+          "local": 149,
+          "display": "$149",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:32:02.933Z",
+          "url": "https://www.apple.com/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "at",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:32:27.485Z",
+          "url": "https://www.apple.com/at/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "au",
+          "local": 229,
+          "display": "A$229 ",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:32:35.082Z",
+          "url": "https://www.apple.com/au/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "be",
+          "local": 169,
+          "display": "€ 169",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:32:43.150Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ca",
+          "local": 199,
+          "display": "$199",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:33:07.463Z",
+          "url": "https://www.apple.com/ca/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ch",
+          "local": 139,
+          "display": "CHF 139.–",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:33:15.081Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "cl",
+          "local": 179990,
+          "display": "$179.990",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:33:23.163Z",
+          "url": "https://www.apple.com/cl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "de",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:33:53.396Z",
+          "url": "https://www.apple.com/de/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "dk",
+          "local": 1299,
+          "display": "1.299 kr.",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:33:55.178Z",
+          "url": "https://www.apple.com/dk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "es",
+          "local": 169,
+          "display": "169 € ",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:34:03.132Z",
+          "url": "https://www.apple.com/es/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "fi",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:34:11.191Z",
+          "url": "https://www.apple.com/fi/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "fr",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:34:19.143Z",
+          "url": "https://www.apple.com/fr/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "gb",
+          "local": 149,
+          "display": "£149",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:34:27.187Z",
+          "url": "https://www.apple.com/uk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "hk",
+          "local": 1099,
+          "display": "HK$1,099",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:34:35.162Z",
+          "url": "https://www.apple.com/hk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ie",
+          "local": 169,
+          "display": "€169",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:34:59.229Z",
+          "url": "https://www.apple.com/ie/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "in",
+          "local": 18900,
+          "display": "₹18900.00",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:35:07.205Z",
+          "url": "https://www.apple.com/in/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "it",
+          "local": 169,
+          "display": "€ 169 ",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:35:15.298Z",
+          "url": "https://www.apple.com/it/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "jp",
+          "local": 24800,
+          "display": "24,800円",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:35:23.205Z",
+          "url": "https://www.apple.com/jp/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "lu",
+          "local": 163.41,
+          "display": "163,41 €",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:35:47.275Z",
+          "url": "https://www.apple.com/lu/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "mx",
+          "local": 2999,
+          "display": "$2,999",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:35:55.247Z",
+          "url": "https://www.apple.com/mx/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "my",
+          "local": 649,
+          "display": "RM 649",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:36:03.244Z",
+          "url": "https://www.apple.com/my/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "nl",
+          "local": 169,
+          "display": "€ 169",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:36:11.308Z",
+          "url": "https://www.apple.com/nl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "no",
+          "local": 1790,
+          "display": "kr 1 790",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:36:19.301Z",
+          "url": "https://www.apple.com/no/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "nz",
+          "local": 299,
+          "display": "NZ$299",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:36:27.248Z",
+          "url": "https://www.apple.com/nz/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "se",
+          "local": 1895,
+          "display": "1 895 kr",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:37:39.369Z",
+          "url": "https://www.apple.com/se/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "sg",
+          "local": 199,
+          "display": "S$199",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:37:47.299Z",
+          "url": "https://www.apple.com/sg/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "th",
+          "local": 5200,
+          "display": "฿5,200",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:37:55.397Z",
+          "url": "https://www.apple.com/th/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "tr",
+          "local": 9999,
+          "display": "9.999 TL",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:38:03.554Z",
+          "url": "https://www.apple.com/tr/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "tw",
+          "local": 4790,
+          "display": "NT$4,790",
+          "part": "MGKR4",
+          "at": "2026-12-11T20:38:11.379Z",
+          "url": "https://www.apple.com/tw/shop/buy-homepod/homepod-mini"
+        }
+      ]
+    },
+    {
+      "id": "blue",
+      "part": "MGHM4",
+      "specs": {
+        "color": "blue"
+      },
+      "labels": {
+        "color": "Blue"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/homepod-mini-select-blue-202610_FV1?wid=1200&hei=1200&fmt=png-alpha",
+      "label": "Blue",
+      "prices": [
+        {
+          "code": "us",
+          "local": 149,
+          "display": "$149",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:32:02.933Z",
+          "url": "https://www.apple.com/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "at",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:32:27.485Z",
+          "url": "https://www.apple.com/at/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "au",
+          "local": 229,
+          "display": "A$229 ",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:32:35.082Z",
+          "url": "https://www.apple.com/au/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "be",
+          "local": 169,
+          "display": "€ 169",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:32:43.150Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ca",
+          "local": 199,
+          "display": "$199",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:33:07.463Z",
+          "url": "https://www.apple.com/ca/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ch",
+          "local": 139,
+          "display": "CHF 139.–",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:33:15.081Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "cl",
+          "local": 179990,
+          "display": "$179.990",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:33:23.163Z",
+          "url": "https://www.apple.com/cl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "de",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:33:53.396Z",
+          "url": "https://www.apple.com/de/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "dk",
+          "local": 1299,
+          "display": "1.299 kr.",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:33:55.178Z",
+          "url": "https://www.apple.com/dk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "es",
+          "local": 169,
+          "display": "169 € ",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:34:03.132Z",
+          "url": "https://www.apple.com/es/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "fi",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:34:11.191Z",
+          "url": "https://www.apple.com/fi/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "fr",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:34:19.143Z",
+          "url": "https://www.apple.com/fr/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "gb",
+          "local": 149,
+          "display": "£149",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:34:27.187Z",
+          "url": "https://www.apple.com/uk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "hk",
+          "local": 1099,
+          "display": "HK$1,099",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:34:35.162Z",
+          "url": "https://www.apple.com/hk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ie",
+          "local": 169,
+          "display": "€169",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:34:59.229Z",
+          "url": "https://www.apple.com/ie/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "in",
+          "local": 18900,
+          "display": "₹18900.00",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:35:07.205Z",
+          "url": "https://www.apple.com/in/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "it",
+          "local": 169,
+          "display": "€ 169 ",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:35:15.298Z",
+          "url": "https://www.apple.com/it/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "jp",
+          "local": 24800,
+          "display": "24,800円",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:35:23.205Z",
+          "url": "https://www.apple.com/jp/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "lu",
+          "local": 163.41,
+          "display": "163,41 €",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:35:47.275Z",
+          "url": "https://www.apple.com/lu/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "mx",
+          "local": 2999,
+          "display": "$2,999",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:35:55.247Z",
+          "url": "https://www.apple.com/mx/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "my",
+          "local": 649,
+          "display": "RM 649",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:36:03.244Z",
+          "url": "https://www.apple.com/my/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "nl",
+          "local": 169,
+          "display": "€ 169",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:36:11.308Z",
+          "url": "https://www.apple.com/nl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "no",
+          "local": 1790,
+          "display": "kr 1 790",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:36:19.301Z",
+          "url": "https://www.apple.com/no/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "nz",
+          "local": 299,
+          "display": "NZ$299",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:36:27.248Z",
+          "url": "https://www.apple.com/nz/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "se",
+          "local": 1895,
+          "display": "1 895 kr",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:37:39.369Z",
+          "url": "https://www.apple.com/se/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "sg",
+          "local": 199,
+          "display": "S$199",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:37:47.299Z",
+          "url": "https://www.apple.com/sg/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "th",
+          "local": 5200,
+          "display": "฿5,200",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:37:55.397Z",
+          "url": "https://www.apple.com/th/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "tr",
+          "local": 9999,
+          "display": "9.999 TL",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:38:03.554Z",
+          "url": "https://www.apple.com/tr/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "tw",
+          "local": 4790,
+          "display": "NT$4,790",
+          "part": "MGHM4",
+          "at": "2026-12-11T20:38:11.379Z",
+          "url": "https://www.apple.com/tw/shop/buy-homepod/homepod-mini"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "part": "MGHL4",
+      "specs": {
+        "color": "green"
+      },
+      "labels": {
+        "color": "Green"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/homepod-mini-select-green-202610_FV1?wid=1200&hei=1200&fmt=png-alpha",
+      "label": "Green",
+      "prices": [
+        {
+          "code": "us",
+          "local": 149,
+          "display": "$149",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:32:02.933Z",
+          "url": "https://www.apple.com/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "at",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:32:27.485Z",
+          "url": "https://www.apple.com/at/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "au",
+          "local": 229,
+          "display": "A$229 ",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:32:35.082Z",
+          "url": "https://www.apple.com/au/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "be",
+          "local": 169,
+          "display": "€ 169",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:32:43.150Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ca",
+          "local": 199,
+          "display": "$199",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:33:07.463Z",
+          "url": "https://www.apple.com/ca/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ch",
+          "local": 139,
+          "display": "CHF 139.–",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:33:15.081Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "cl",
+          "local": 179990,
+          "display": "$179.990",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:33:23.163Z",
+          "url": "https://www.apple.com/cl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "de",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:33:53.396Z",
+          "url": "https://www.apple.com/de/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "dk",
+          "local": 1299,
+          "display": "1.299 kr.",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:33:55.178Z",
+          "url": "https://www.apple.com/dk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "es",
+          "local": 169,
+          "display": "169 € ",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:34:03.132Z",
+          "url": "https://www.apple.com/es/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "fi",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:34:11.191Z",
+          "url": "https://www.apple.com/fi/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "fr",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:34:19.143Z",
+          "url": "https://www.apple.com/fr/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "gb",
+          "local": 149,
+          "display": "£149",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:34:27.187Z",
+          "url": "https://www.apple.com/uk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "hk",
+          "local": 1099,
+          "display": "HK$1,099",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:34:35.162Z",
+          "url": "https://www.apple.com/hk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ie",
+          "local": 169,
+          "display": "€169",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:34:59.229Z",
+          "url": "https://www.apple.com/ie/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "in",
+          "local": 18900,
+          "display": "₹18900.00",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:35:07.205Z",
+          "url": "https://www.apple.com/in/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "it",
+          "local": 169,
+          "display": "€ 169 ",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:35:15.298Z",
+          "url": "https://www.apple.com/it/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "jp",
+          "local": 24800,
+          "display": "24,800円",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:35:23.205Z",
+          "url": "https://www.apple.com/jp/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "lu",
+          "local": 163.41,
+          "display": "163,41 €",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:35:47.275Z",
+          "url": "https://www.apple.com/lu/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "mx",
+          "local": 2999,
+          "display": "$2,999",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:35:55.247Z",
+          "url": "https://www.apple.com/mx/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "my",
+          "local": 649,
+          "display": "RM 649",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:36:03.244Z",
+          "url": "https://www.apple.com/my/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "nl",
+          "local": 169,
+          "display": "€ 169",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:36:11.308Z",
+          "url": "https://www.apple.com/nl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "no",
+          "local": 1790,
+          "display": "kr 1 790",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:36:19.301Z",
+          "url": "https://www.apple.com/no/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "nz",
+          "local": 299,
+          "display": "NZ$299",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:36:27.248Z",
+          "url": "https://www.apple.com/nz/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "se",
+          "local": 1895,
+          "display": "1 895 kr",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:37:39.369Z",
+          "url": "https://www.apple.com/se/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "sg",
+          "local": 199,
+          "display": "S$199",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:37:47.299Z",
+          "url": "https://www.apple.com/sg/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "th",
+          "local": 5200,
+          "display": "฿5,200",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:37:55.397Z",
+          "url": "https://www.apple.com/th/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "tr",
+          "local": 9999,
+          "display": "9.999 TL",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:38:03.554Z",
+          "url": "https://www.apple.com/tr/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "tw",
+          "local": 4790,
+          "display": "NT$4,790",
+          "part": "MGHL4",
+          "at": "2026-12-11T20:38:11.379Z",
+          "url": "https://www.apple.com/tw/shop/buy-homepod/homepod-mini"
+        }
+      ]
+    },
+    {
+      "id": "midnight",
+      "part": "MGHJ4",
+      "specs": {
+        "color": "midnight"
+      },
+      "labels": {
+        "color": "Midnight"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/homepod-mini-select-midnight-202610_FV1?wid=1200&hei=1200&fmt=png-alpha",
+      "label": "Midnight",
+      "prices": [
+        {
+          "code": "us",
+          "local": 149,
+          "display": "$149",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:32:02.933Z",
+          "url": "https://www.apple.com/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "at",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:32:27.485Z",
+          "url": "https://www.apple.com/at/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "au",
+          "local": 229,
+          "display": "A$229 ",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:32:35.082Z",
+          "url": "https://www.apple.com/au/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "be",
+          "local": 169,
+          "display": "€ 169",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:32:43.150Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ca",
+          "local": 199,
+          "display": "$199",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:33:07.463Z",
+          "url": "https://www.apple.com/ca/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ch",
+          "local": 139,
+          "display": "CHF 139.–",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:33:15.081Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "cl",
+          "local": 179990,
+          "display": "$179.990",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:33:23.163Z",
+          "url": "https://www.apple.com/cl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "de",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:33:53.396Z",
+          "url": "https://www.apple.com/de/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "dk",
+          "local": 1299,
+          "display": "1.299 kr.",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:33:55.178Z",
+          "url": "https://www.apple.com/dk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "es",
+          "local": 169,
+          "display": "169 € ",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:34:03.132Z",
+          "url": "https://www.apple.com/es/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "fi",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:34:11.191Z",
+          "url": "https://www.apple.com/fi/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "fr",
+          "local": 169,
+          "display": "169 €",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:34:19.143Z",
+          "url": "https://www.apple.com/fr/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "gb",
+          "local": 149,
+          "display": "£149",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:34:27.187Z",
+          "url": "https://www.apple.com/uk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "hk",
+          "local": 1099,
+          "display": "HK$1,099",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:34:35.162Z",
+          "url": "https://www.apple.com/hk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ie",
+          "local": 169,
+          "display": "€169",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:34:59.229Z",
+          "url": "https://www.apple.com/ie/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "in",
+          "local": 18900,
+          "display": "₹18900.00",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:35:07.205Z",
+          "url": "https://www.apple.com/in/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "it",
+          "local": 169,
+          "display": "€ 169 ",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:35:15.298Z",
+          "url": "https://www.apple.com/it/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "jp",
+          "local": 24800,
+          "display": "24,800円",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:35:23.205Z",
+          "url": "https://www.apple.com/jp/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "lu",
+          "local": 163.41,
+          "display": "163,41 €",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:35:47.275Z",
+          "url": "https://www.apple.com/lu/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "mx",
+          "local": 2999,
+          "display": "$2,999",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:35:55.247Z",
+          "url": "https://www.apple.com/mx/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "my",
+          "local": 649,
+          "display": "RM 649",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:36:03.244Z",
+          "url": "https://www.apple.com/my/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "nl",
+          "local": 169,
+          "display": "€ 169",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:36:11.308Z",
+          "url": "https://www.apple.com/nl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "no",
+          "local": 1790,
+          "display": "kr 1 790",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:36:19.301Z",
+          "url": "https://www.apple.com/no/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "nz",
+          "local": 299,
+          "display": "NZ$299",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:36:27.248Z",
+          "url": "https://www.apple.com/nz/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "se",
+          "local": 1895,
+          "display": "1 895 kr",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:37:39.369Z",
+          "url": "https://www.apple.com/se/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "sg",
+          "local": 199,
+          "display": "S$199",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:37:47.299Z",
+          "url": "https://www.apple.com/sg/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "th",
+          "local": 5200,
+          "display": "฿5,200",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:37:55.397Z",
+          "url": "https://www.apple.com/th/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "tr",
+          "local": 9999,
+          "display": "9.999 TL",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:38:03.554Z",
+          "url": "https://www.apple.com/tr/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "tw",
+          "local": 4790,
+          "display": "NT$4,790",
+          "part": "MGHJ4",
+          "at": "2026-12-11T20:38:11.379Z",
+          "url": "https://www.apple.com/tw/shop/buy-homepod/homepod-mini"
+        }
+      ]
+    },
+    {
+      "id": "red",
+      "part": "ML5M4",
+      "specs": {
+        "color": "product_red"
+      },
+      "labels": {
+        "color": "Red"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/homepod-mini-select-red-202611_FV1?wid=1200&hei=1200&fmt=png-alpha",
+      "label": "Red",
+      "prices": [
+        {
+          "code": "us",
+          "local": 149,
+          "display": "$149",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:32:02.933Z",
+          "url": "https://www.apple.com/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "at",
+          "local": 169,
+          "display": "169 €",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:32:27.485Z",
+          "url": "https://www.apple.com/at/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "au",
+          "local": 229,
+          "display": "A$229 ",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:32:35.082Z",
+          "url": "https://www.apple.com/au/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "be",
+          "local": 169,
+          "display": "€ 169",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:32:43.150Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ca",
+          "local": 199,
+          "display": "$199",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:33:07.463Z",
+          "url": "https://www.apple.com/ca/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ch",
+          "local": 139,
+          "display": "CHF 139.–",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:33:15.081Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "cl",
+          "local": 179990,
+          "display": "$179.990",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:33:23.163Z",
+          "url": "https://www.apple.com/cl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "de",
+          "local": 169,
+          "display": "169 €",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:33:53.396Z",
+          "url": "https://www.apple.com/de/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "dk",
+          "local": 1299,
+          "display": "1.299 kr.",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:33:55.178Z",
+          "url": "https://www.apple.com/dk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "es",
+          "local": 169,
+          "display": "169 € ",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:34:03.132Z",
+          "url": "https://www.apple.com/es/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "fi",
+          "local": 169,
+          "display": "169 €",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:34:11.191Z",
+          "url": "https://www.apple.com/fi/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "fr",
+          "local": 169,
+          "display": "169 €",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:34:19.143Z",
+          "url": "https://www.apple.com/fr/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "gb",
+          "local": 149,
+          "display": "£149",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:34:27.187Z",
+          "url": "https://www.apple.com/uk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "hk",
+          "local": 1099,
+          "display": "HK$1,099",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:34:35.162Z",
+          "url": "https://www.apple.com/hk/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "ie",
+          "local": 169,
+          "display": "€169",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:34:59.229Z",
+          "url": "https://www.apple.com/ie/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "in",
+          "local": 18900,
+          "display": "₹18900.00",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:35:07.205Z",
+          "url": "https://www.apple.com/in/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "it",
+          "local": 169,
+          "display": "€ 169 ",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:35:15.298Z",
+          "url": "https://www.apple.com/it/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "jp",
+          "local": 24800,
+          "display": "24,800円",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:35:23.205Z",
+          "url": "https://www.apple.com/jp/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "lu",
+          "local": 163.41,
+          "display": "163,41 €",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:35:47.275Z",
+          "url": "https://www.apple.com/lu/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "mx",
+          "local": 2999,
+          "display": "$2,999",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:35:55.247Z",
+          "url": "https://www.apple.com/mx/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "my",
+          "local": 649,
+          "display": "RM 649",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:36:03.244Z",
+          "url": "https://www.apple.com/my/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "nl",
+          "local": 169,
+          "display": "€ 169",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:36:11.308Z",
+          "url": "https://www.apple.com/nl/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "no",
+          "local": 1790,
+          "display": "kr 1 790",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:36:19.301Z",
+          "url": "https://www.apple.com/no/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "nz",
+          "local": 299,
+          "display": "NZ$299",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:36:27.248Z",
+          "url": "https://www.apple.com/nz/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "se",
+          "local": 1895,
+          "display": "1 895 kr",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:37:39.369Z",
+          "url": "https://www.apple.com/se/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "sg",
+          "local": 199,
+          "display": "S$199",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:37:47.299Z",
+          "url": "https://www.apple.com/sg/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "th",
+          "local": 5200,
+          "display": "฿5,200",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:37:55.397Z",
+          "url": "https://www.apple.com/th/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "tr",
+          "local": 9999,
+          "display": "9.999 TL",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:38:03.554Z",
+          "url": "https://www.apple.com/tr/shop/buy-homepod/homepod-mini"
+        },
+        {
+          "code": "tw",
+          "local": 4790,
+          "display": "NT$4,790",
+          "part": "ML5M4",
+          "at": "2026-12-11T20:38:11.379Z",
+          "url": "https://www.apple.com/tw/shop/buy-homepod/homepod-mini"
+        }
+      ]
+    }
+  ],
+  "discoveredAt": "2026-12-11T20:32:02.932Z",
+  "defaultVariant": "white",
+  "pricedAt": "2026-12-11T20:38:35.653Z",
+  "failedStores": []
+}

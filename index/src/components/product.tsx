@@ -1,16 +1,31 @@
-import { useEffect, useState } from 'react';
-import { useNavigate } from '@tanstack/react-router';
-import { useProduct, useMeta } from '../api';
-import { configurationOptions } from '../configuration.ts';
-import { IndexLink, flag, usePreferences } from './layout';
-import { Art, PriceRows, RefundToggle, ago, fetchedAt, useNow, usePricing } from './prices';
-import type { Product as ProductData, Variant } from '../types';
-import { artwork } from '../../server/families';
-import { productCategory, site } from '../brand';
-export function ProductPage({ id, variantId }: { id: string; variantId?: string }) {
+import { addConfiguration } from "./bag";
+import { useEffect, useState } from "react";
+import { useNavigate } from "@tanstack/react-router";
+import { useProduct, useMeta } from "../api";
+import { configurationOptions } from "../configuration.ts";
+import { IndexLink, flag, usePreferences } from "./layout";
+import {
+  Art,
+  PriceRows,
+  RefundToggle,
+  ago,
+  fetchedAt,
+  useNow,
+  usePricing,
+} from "./prices";
+import type { Product as ProductData, Variant } from "../types";
+import { artwork } from "../../server/families";
+import { productCategory, site } from "../brand";
+export function ProductPage({
+  id,
+  variantId,
+}: {
+  id: string;
+  variantId?: string;
+}) {
   const query = useProduct();
   useEffect(() => {
-    if (query.data) document.title = `${query.data.name} — ${site.name}`;
+    if (query.data) document.title = `${query.data.name} · ${site.name}`;
     return () => {
       document.title = site.title;
     };
@@ -19,7 +34,7 @@ export function ProductPage({ id, variantId }: { id: string; variantId?: string 
   useEffect(() => {
     if (query.data && !variantId)
       void navigate({
-        to: '/products/$productId/$variantId',
+        to: "/products/$productId/$variantId",
         params: { productId: id, variantId: query.data.defaultVariant },
         replace: true,
       });
@@ -29,7 +44,10 @@ export function ProductPage({ id, variantId }: { id: string; variantId?: string 
       <>
         <IndexLink className="back">← All products</IndexLink>
         <div className="boot" role="alert">
-          <p>Prices for this product have not been collected yet. Please check again later.</p>
+          <p>
+            Prices for this product have not been collected yet. Please check
+            again later.
+          </p>
         </div>
       </>
     );
@@ -41,7 +59,8 @@ export function ProductPage({ id, variantId }: { id: string; variantId?: string 
       <div className="boot">
         <h1>Configuration not found</h1>
         <p>
-          This exact configuration isn’t in the current catalog. Your selection hasn’t been changed.
+          This exact configuration isn’t in the current catalog. Your selection
+          hasn’t been changed.
         </p>
         <IndexLink path={`/products/${id}`} className="primary">
           Choose a configuration
@@ -50,11 +69,17 @@ export function ProductPage({ id, variantId }: { id: string; variantId?: string 
     );
   return <ProductDetail product={query.data} variant={variant} />;
 }
-function ProductDetail({ product, variant }: { product: ProductData; variant: Variant }) {
+function ProductDetail({
+  product,
+  variant,
+}: {
+  product: ProductData;
+  variant: Variant;
+}) {
   const { data: meta } = useMeta();
   const { country } = usePreferences();
   const { rows, base, money, stores } = usePricing(variant.prices);
-  const [notice, setNotice] = useState({ variant: '', text: '' });
+  const [notice, setNotice] = useState({ variant: "", text: "" });
   const best = rows[0];
   const now = useNow();
   // A model may have collected prices for a different configuration. Use neutral coverage
@@ -70,14 +95,27 @@ function ProductDetail({ product, variant }: { product: ProductData; variant: Va
       <section className="detail-top">
         <div>
           <span className="eyebrow">
-            {product.brand || 'Apple'} / {productCategory(product)}
+            {product.brand || "Apple"} / {productCategory(product)}
           </span>
           <h1>{product.name}</h1>
           <p className="configuration">{variant.label}</p>
-          <div className="configuration-selector" aria-label="Product configuration">
+          {hasComparablePrices && (
+            <button
+              className="primary add-config"
+              onClick={() => addConfiguration(product.id, variant.id)}
+            >
+              Add to bag
+            </button>
+          )}
+          <div
+            className="configuration-selector"
+            aria-label="Product configuration"
+          >
             {configurationOptions(product, variant.id).map((group) => (
               <fieldset className="configuration-group" key={group.key}>
-                <legend>{group.name}</legend>
+                <legend>
+                  {group.name === "Color" ? "Colour" : group.name}
+                </legend>
                 <div className="configuration-options">
                   {group.values.map((option) => {
                     const changes = option.changes
@@ -85,8 +123,10 @@ function ProductDetail({ product, variant }: { product: ProductData; variant: Va
                         (c) =>
                           `${/^[A-Z]{2,}/.test(c.name) ? c.name : c.name.toLowerCase()} to ${c.label}`,
                       )
-                      .join(', ');
-                    const explanation = changes ? `Also changes ${changes}.` : '';
+                      .join(", ");
+                    const explanation = changes
+                      ? `Also changes ${changes}.`
+                      : "";
                     if (!option.target)
                       return (
                         <button
@@ -102,14 +142,19 @@ function ProductDetail({ product, variant }: { product: ProductData; variant: Va
                     return (
                       <IndexLink
                         key={option.key}
-                        className={`spec-button${changes && !option.selected ? ' shifts' : ''}`}
+                        className={`spec-button${changes && !option.selected ? " shifts" : ""}`}
                         path={`/products/${product.id}/${option.target}`}
                         resetScroll={false}
                         data-spec={group.name}
                         data-value={option.label}
-                        aria-current={option.selected ? 'true' : 'false'}
+                        aria-current={option.selected ? "true" : "false"}
                         title={explanation || undefined}
-                        onClick={() => setNotice({ variant: option.target!, text: explanation })}
+                        onClick={() =>
+                          setNotice({
+                            variant: option.target!,
+                            text: explanation,
+                          })
+                        }
                       >
                         {option.label}
                       </IndexLink>
@@ -119,8 +164,12 @@ function ProductDetail({ product, variant }: { product: ProductData; variant: Va
               </fieldset>
             ))}
           </div>
-          <p className="configuration-notice" role="status" id="configuration-notice">
-            {notice.variant === variant.id ? notice.text : ''}
+          <p
+            className="configuration-notice"
+            role="status"
+            id="configuration-notice"
+          >
+            {notice.variant === variant.id ? notice.text : ""}
           </p>
           {product.research && Object.keys(product.fixed).length > 0 && (
             <dl className="product-specs">
@@ -134,23 +183,28 @@ function ProductDetail({ product, variant }: { product: ProductData; variant: Va
           )}
         </div>
         <Art
-          name={product.name + ' ' + (variant.labels.color || '')}
+          name={product.name + " " + (variant.labels.color || "")}
+          deviceId={product.id}
+          finish={variant.labels.color}
           image={variant.image || product.image || artwork[product.id]}
           eager
         />
       </section>
       {!hasComparablePrices && product.research ? (
-        <section className="coverage-pending" aria-labelledby="coverage-heading">
+        <section
+          className="coverage-pending"
+          aria-labelledby="coverage-heading"
+        >
           <span className="eyebrow">PRICE COVERAGE</span>
           <h2 id="coverage-heading">
             {hasCollection
-              ? 'No current prices for this configuration'
-              : 'Price comparisons coming soon'}
+              ? "No current prices for this configuration"
+              : "Price comparisons coming soon"}
           </h2>
           <p>
             {hasCollection
-              ? 'No current, available prices can be compared for this configuration. Check the official store for its latest price and availability.'
-              : 'Specifications are available. Regional prices have not been collected for this configuration yet.'}
+              ? "No current, available prices can be compared for this configuration. Check the official store for its latest price and availability."
+              : "Specifications are available. Regional prices have not been collected for this configuration yet."}
           </p>
           <OfficialSources product={product} />
         </section>
@@ -158,9 +212,9 @@ function ProductDetail({ product, variant }: { product: ProductData; variant: Va
         <section className="comparison">
           <aside className="comparison-summary">
             <span className="eyebrow">
-              {rows.length === 1 ? 'CURRENT STORE PRICE' : 'THE LOWEST PRICE'}
+              {rows.length === 1 ? "CURRENT STORE PRICE" : "THE LOWEST PRICE"}
             </span>
-            <h2>{best ? money(best.usd) : '—'}</h2>
+            <h2>{best ? money(best.usd) : "·"}</h2>
             {best && (
               <p>
                 {flag(best.code)} {best.store.name}
@@ -170,7 +224,8 @@ function ProductDetail({ product, variant }: { product: ProductData; variant: Va
               <div className="savings-callout">
                 <strong>Save {money(base.usd - best.usd)}</strong>
                 <span>
-                  {((1 - best.usd / base.usd) * 100).toFixed(1)}% less than {stores[country]?.name}
+                  {((1 - best.usd / base.usd) * 100).toFixed(1)}% less than{" "}
+                  {stores[country]?.name}
                 </span>
               </div>
             )}
@@ -185,15 +240,20 @@ function ProductDetail({ product, variant }: { product: ProductData; variant: Va
               <RefundToggle id="refund" />
             )}
             <p className="selection-note">
-              Collected {ago(product.pricedAt, now)}. Each store’s link shows its original currency.
+              Collected {ago(product.pricedAt, now)}. Each store’s link shows
+              its original currency.
             </p>
           </aside>
           <div className="comparison-table">
             <div className="table-heading">
-              <h2>{product.research ? 'Available prices' : 'Prices around the world'}</h2>
+              <h2>
+                {product.research
+                  ? "Available prices"
+                  : "Prices around the world"}
+              </h2>
               <span>
-                {rows.length} {rows.length === 1 ? 'country' : 'countries'}
-                {rows.length > 1 ? ' · lowest first' : ''}
+                {rows.length} {rows.length === 1 ? "country" : "countries"}
+                {rows.length > 1 ? " · lowest first" : ""}
               </span>
             </div>
             {rows.length ? (
@@ -203,25 +263,31 @@ function ProductDetail({ product, variant }: { product: ProductData; variant: Va
             )}
             {product.research ? (
               <p className="selection-note">
-                Current price coverage: {rows.map((row) => row.store.name).join(', ')}. Other
-                markets are pending. Regional models and warranties may differ.
+                Current price coverage:{" "}
+                {rows.map((row) => row.store.name).join(", ")}. Other markets
+                are pending. Regional models and warranties may differ.
               </p>
             ) : (
               unavailable.length > 0 && (
                 <p className="selection-note">
-                  Prices unavailable in {unavailable.map((s) => s.name).join(', ')}.{' '}
+                  Prices unavailable in{" "}
+                  {unavailable.map((s) => s.name).join(", ")}.{" "}
                   {product.failedStores?.length > 0
-                    ? 'Some stores could not be checked in the latest collection.'
-                    : 'This does not necessarily mean the configuration is unavailable to buy.'}
+                    ? "Some stores could not be checked in the latest collection."
+                    : "This does not necessarily mean the configuration is unavailable to buy."}
                 </p>
               )
             )}
           </div>
         </section>
       )}
-      {hasComparablePrices && product.research && <OfficialSources product={product} />}
+      {hasComparablePrices && product.research && (
+        <OfficialSources product={product} />
+      )}
       {product.pricedAt && (
-        <p className="last-fetched">Last fetched {fetchedAt(product.pricedAt, now)}</p>
+        <p className="last-fetched">
+          Last fetched {fetchedAt(product.pricedAt, now)}
+        </p>
       )}
     </>
   );
@@ -244,9 +310,11 @@ function OfficialSources({ product }: { product: ProductData }) {
         ))}
       </ul>
       <p className="selection-note">
-        Specifications checked{' '}
-        {new Date(research.checkedAt).toLocaleDateString('en-GB', { timeZone: 'UTC' })}.{' '}
-        Availability, regional hardware and warranty vary by market.
+        Specifications checked{" "}
+        {new Date(research.checkedAt).toLocaleDateString("en-AU", {
+          timeZone: "UTC",
+        })}
+        . Availability, regional hardware and warranty vary by market.
       </p>
     </div>
   );

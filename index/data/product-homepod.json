@@ -1,0 +1,523 @@
+{
+  "id": "homepod",
+  "name": "HomePod",
+  "category": "TV & Home",
+  "path": "buy-homepod/homepod",
+  "url": "https://www.apple.com/shop/buy-homepod/homepod",
+  "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/homepod-og-202301?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1670391082906",
+  "dimensions": [
+    {
+      "key": "color",
+      "name": "Color",
+      "values": [
+        {
+          "key": "midnight",
+          "label": "Midnight"
+        },
+        {
+          "key": "white",
+          "label": "White"
+        }
+      ]
+    }
+  ],
+  "fixed": {},
+  "variants": [
+    {
+      "id": "midnight",
+      "part": "MDEW4",
+      "specs": {
+        "color": "midnight"
+      },
+      "labels": {
+        "color": "Midnight"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/homepod-select-midnight-202610?wid=1200&hei=1200&fmt=png-alpha",
+      "label": "Midnight",
+      "prices": [
+        {
+          "code": "us",
+          "local": 349,
+          "display": "$349",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:25:22.793Z",
+          "url": "https://www.apple.com/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "at",
+          "local": 399,
+          "display": "399 €",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:25:46.883Z",
+          "url": "https://www.apple.com/at/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "au",
+          "local": 549,
+          "display": "A$549 ",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:25:54.737Z",
+          "url": "https://www.apple.com/au/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "be",
+          "local": 399,
+          "display": "€ 399",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:26:02.750Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "ca",
+          "local": 479,
+          "display": "$479",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:26:27.013Z",
+          "url": "https://www.apple.com/ca/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "ch",
+          "local": 329,
+          "display": "CHF 329.–",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:26:34.784Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "cl",
+          "local": 399990,
+          "display": "$399.990",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:26:42.766Z",
+          "url": "https://www.apple.com/cl/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "de",
+          "local": 399,
+          "display": "399 €",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:07.237Z",
+          "url": "https://www.apple.com/de/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "dk",
+          "local": 2999,
+          "display": "2.999 kr.",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:14.811Z",
+          "url": "https://www.apple.com/dk/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "es",
+          "local": 399,
+          "display": "399 € ",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:22.860Z",
+          "url": "https://www.apple.com/es/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "fi",
+          "local": 399,
+          "display": "399 €",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:30.827Z",
+          "url": "https://www.apple.com/fi/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "fr",
+          "local": 399,
+          "display": "399 €",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:38.805Z",
+          "url": "https://www.apple.com/fr/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "gb",
+          "local": 349,
+          "display": "£349",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:46.820Z",
+          "url": "https://www.apple.com/uk/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "hk",
+          "local": 2699,
+          "display": "HK$2,699",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:27:54.819Z",
+          "url": "https://www.apple.com/hk/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "ie",
+          "local": 399,
+          "display": "€399",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:28:22.015Z",
+          "url": "https://www.apple.com/ie/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "in",
+          "local": 44900,
+          "display": "₹44900.00",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:28:26.840Z",
+          "url": "https://www.apple.com/in/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "it",
+          "local": 399,
+          "display": "€ 399 ",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:28:34.933Z",
+          "url": "https://www.apple.com/it/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "jp",
+          "local": 59800,
+          "display": "59,800円",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:28:42.869Z",
+          "url": "https://www.apple.com/jp/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "lu",
+          "local": 385.81,
+          "display": "385,81 €",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:29:06.985Z",
+          "url": "https://www.apple.com/lu/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "mx",
+          "local": 7499,
+          "display": "$7,499",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:29:14.899Z",
+          "url": "https://www.apple.com/mx/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "my",
+          "local": 1499,
+          "display": "RM 1,499",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:29:22.953Z",
+          "url": "https://www.apple.com/my/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "nl",
+          "local": 399,
+          "display": "€ 399",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:29:30.957Z",
+          "url": "https://www.apple.com/nl/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "no",
+          "local": 4490,
+          "display": "kr 4 490",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:29:38.918Z",
+          "url": "https://www.apple.com/no/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "nz",
+          "local": 679,
+          "display": "NZ$679",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:29:47.058Z",
+          "url": "https://www.apple.com/nz/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "se",
+          "local": 4695,
+          "display": "4 695 kr",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:30:59.123Z",
+          "url": "https://www.apple.com/se/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "sg",
+          "local": 499,
+          "display": "S$499",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:31:07.053Z",
+          "url": "https://www.apple.com/sg/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "th",
+          "local": 12900,
+          "display": "฿12,900",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:31:15.006Z",
+          "url": "https://www.apple.com/th/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "tr",
+          "local": 22299,
+          "display": "22.299 TL",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:31:23.041Z",
+          "url": "https://www.apple.com/tr/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "tw",
+          "local": 10990,
+          "display": "NT$10,990",
+          "part": "MDEW4",
+          "at": "2026-12-11T20:31:30.980Z",
+          "url": "https://www.apple.com/tw/shop/buy-homepod/homepod"
+        }
+      ]
+    },
+    {
+      "id": "white",
+      "part": "MDEY4",
+      "specs": {
+        "color": "white"
+      },
+      "labels": {
+        "color": "White"
+      },
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/homepod-select-white-202610?wid=1200&hei=1200&fmt=png-alpha",
+      "label": "White",
+      "prices": [
+        {
+          "code": "us",
+          "local": 349,
+          "display": "$349",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:25:22.793Z",
+          "url": "https://www.apple.com/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "at",
+          "local": 399,
+          "display": "399 €",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:25:46.883Z",
+          "url": "https://www.apple.com/at/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "au",
+          "local": 549,
+          "display": "A$549 ",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:25:54.737Z",
+          "url": "https://www.apple.com/au/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "be",
+          "local": 399,
+          "display": "€ 399",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:26:02.750Z",
+          "url": "https://www.apple.com/be-nl/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "ca",
+          "local": 479,
+          "display": "$479",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:26:27.013Z",
+          "url": "https://www.apple.com/ca/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "ch",
+          "local": 329,
+          "display": "CHF 329.–",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:26:34.784Z",
+          "url": "https://www.apple.com/ch-de/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "cl",
+          "local": 399990,
+          "display": "$399.990",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:26:42.766Z",
+          "url": "https://www.apple.com/cl/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "de",
+          "local": 399,
+          "display": "399 €",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:27:07.237Z",
+          "url": "https://www.apple.com/de/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "dk",
+          "local": 2999,
+          "display": "2.999 kr.",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:27:14.811Z",
+          "url": "https://www.apple.com/dk/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "es",
+          "local": 399,
+          "display": "399 € ",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:27:22.860Z",
+          "url": "https://www.apple.com/es/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "fi",
+          "local": 399,
+          "display": "399 €",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:27:30.827Z",
+          "url": "https://www.apple.com/fi/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "fr",
+          "local": 399,
+          "display": "399 €",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:27:38.805Z",
+          "url": "https://www.apple.com/fr/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "gb",
+          "local": 349,
+          "display": "£349",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:27:46.820Z",
+          "url": "https://www.apple.com/uk/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "hk",
+          "local": 2699,
+          "display": "HK$2,699",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:27:54.819Z",
+          "url": "https://www.apple.com/hk/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "ie",
+          "local": 399,
+          "display": "€399",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:28:22.015Z",
+          "url": "https://www.apple.com/ie/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "in",
+          "local": 44900,
+          "display": "₹44900.00",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:28:26.840Z",
+          "url": "https://www.apple.com/in/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "it",
+          "local": 399,
+          "display": "€ 399 ",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:28:34.933Z",
+          "url": "https://www.apple.com/it/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "jp",
+          "local": 59800,
+          "display": "59,800円",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:28:42.869Z",
+          "url": "https://www.apple.com/jp/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "lu",
+          "local": 385.81,
+          "display": "385,81 €",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:29:06.985Z",
+          "url": "https://www.apple.com/lu/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "mx",
+          "local": 7499,
+          "display": "$7,499",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:29:14.899Z",
+          "url": "https://www.apple.com/mx/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "my",
+          "local": 1499,
+          "display": "RM 1,499",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:29:22.953Z",
+          "url": "https://www.apple.com/my/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "nl",
+          "local": 399,
+          "display": "€ 399",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:29:30.957Z",
+          "url": "https://www.apple.com/nl/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "no",
+          "local": 4490,
+          "display": "kr 4 490",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:29:38.918Z",
+          "url": "https://www.apple.com/no/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "nz",
+          "local": 679,
+          "display": "NZ$679",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:29:47.058Z",
+          "url": "https://www.apple.com/nz/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "se",
+          "local": 4695,
+          "display": "4 695 kr",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:30:59.123Z",
+          "url": "https://www.apple.com/se/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "sg",
+          "local": 499,
+          "display": "S$499",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:31:07.053Z",
+          "url": "https://www.apple.com/sg/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "th",
+          "local": 12900,
+          "display": "฿12,900",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:31:15.006Z",
+          "url": "https://www.apple.com/th/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "tr",
+          "local": 22299,
+          "display": "22.299 TL",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:31:23.041Z",
+          "url": "https://www.apple.com/tr/shop/buy-homepod/homepod"
+        },
+        {
+          "code": "tw",
+          "local": 10990,
+          "display": "NT$10,990",
+          "part": "MDEY4",
+          "at": "2026-12-11T20:31:30.980Z",
+          "url": "https://www.apple.com/tw/shop/buy-homepod/homepod"
+        }
+      ]
+    }
+  ],
+  "discoveredAt": "2026-12-11T20:25:22.792Z",
+  "defaultVariant": "midnight",
+  "pricedAt": "2026-12-11T20:31:55.185Z",
+  "failedStores": []
+}
