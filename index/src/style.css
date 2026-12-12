@@ -72,7 +72,7 @@ button {
   pointer-events: none;
 }
 header {
-  background: #ffffffed;
+  background: #faf9f5f2;
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(16px);
   padding-top: env(safe-area-inset-top);
@@ -257,7 +257,7 @@ h1 em {
   min-height: 48px;
 }
 .primary:hover {
-  background: #16553d;
+  background: #8c4026;
 }
 .hero-note {
   position: relative;
@@ -1304,8 +1304,8 @@ h1,
 }
 
 .deal-product .product-art {
-  width: clamp(95px, 12vw, 155px);
-  height: 110px;
+  width: clamp(100px, 14vw, 178px);
+  height: clamp(128px, 13vw, 168px);
 }
 .basket-link {
   color: inherit;
@@ -1323,7 +1323,8 @@ h1,
   margin: auto;
   max-height: 85dvh;
   width: min(520px, 94vw);
-  padding: clamp(16px, 3vw, 28px);
+  --inset: clamp(16px, 3vw, 28px);
+  padding:0 var(--inset) var(--inset);
   border: 1px solid var(--line);
   background: #faf9f5;
   color: #2c2b28;
@@ -1376,7 +1377,8 @@ h1,
 }
 .bag-heading button {
   font-size: 29px;
-  min-width: 40px;
+  min-width: 44px;
+  min-height: 44px;
 }
 .atlas-bag small {
   display: block;
@@ -1411,3 +1413,13 @@ h1,
   cursor: pointer;
   font-weight: 600;
 }
+
+html:has(.atlas-bag[open]) {overflow:hidden}
+.bag-heading {position:sticky;top:0;z-index:2;background:#faf9f5;padding:12px 0 8px;border-bottom:1px solid var(--line)}
+.bag-heading h2 {margin:0}
+.bag-heading button {background:var(--surface-green);border-radius:50%;line-height:1}
+.fee-pair label {flex:1}
+.deal-product .product-art img {transition:transform .22s ease-out}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.deal:hover .product-art img{transform:scale(1.04)}}
+@media(max-width:700px){.deal-product{padding-bottom:12px;margin-bottom:16px}.hero{gap:26px}.hero-note{--note-pad:20px}}
+@media(max-height:480px){.header-space{position:static}html{scroll-padding-top:8px}}

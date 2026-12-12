@@ -13,6 +13,12 @@ export function addConfiguration(id: string, variant: string) {
 }
 export function Bag() {
   const dialog = useRef<HTMLDialogElement>(null);
+  function openBag() {
+    const el = dialog.current;
+    if (!el) return;
+    el.showModal();
+    el.scrollTop = 0;
+  }
   const { country, currency, refund } = usePreferences();
   const { data } = useMeta();
   const [ids, update] = useState<string[]>([]);
@@ -35,7 +41,7 @@ export function Bag() {
     function add(e: Event) {
       const id = (e as CustomEvent<string>).detail;
       update((prev) => [...new Set([...prev, id])]);
-      dialog.current?.showModal();
+      openBag();
     }
     window.addEventListener(event, add);
     return () => window.removeEventListener(event, add);
@@ -128,7 +134,7 @@ export function Bag() {
     <>
       <button
         className="basket-link"
-        onClick={() => dialog.current?.showModal()}
+        onClick={openBag}
       >
         Bag ({ids.length})
       </button>
