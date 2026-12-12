@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Price Atlas · Global tech prices</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#index">Skip to products</a>
+    <header>
+      <div class="wrap row">
+        <a class="brand" href="#"
+          ><svg
+            width="27"
+            height="27"
+            viewBox="0 0 28 28"
+            stroke="currentColor"
+            stroke-width="1.7"
+            fill="none"
+          >
+            <circle cx="14" cy="14" r="12" />
+            <ellipse cx="14" cy="14" rx="5.5" ry="12" />
+            <path d="M2 14h24M5 6q9 5 18 0M5 22q9 -5 18 0" />
+          </svg>
+          Price Atlas</a
+        ><a href="#index" class="browse">Explore</a><a href="#bag" id="bag">Bag (0)</a
+        ><select aria-label="Comparison country" id="market"></select>
+      </div>
+    </header>
+    <main class="wrap"></main>
+    <footer class="wrap">
+      Sample prices and exchange rates · 12 Dec 2026 · Tourist refunds are estimates. Check local
+      eligibility and import fees before purchase.<br />Product imagery and AU starting prices from
+      <a href="https://www.apple.com/au/store">Apple Australia</a>. Rates by
+      <a href="https://www.exchangerate-api.com">ExchangeRate-API</a> ·
+      <a href="https://github.com/yuvkun10/price-atlas">Source on GitHub</a>
+    </footer>
+    <script src="store.js"></script>
+    <script src="data.js"></script>
+    <script src="pricing.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
